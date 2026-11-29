@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-11-29T13:07:29.369176+00:00",
+    "event": "seed_page_changed",
+    "conference_id": "ieee-case",
+    "conference": "IEEE CASE",
+    "url": "https://2026.ieeecase.org/",
+    "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"
+  },
+  {
+    "timestamp": "2026-11-29T13:07:29.369176+00:00",
+    "event": "seed_page_changed",
+    "conference_id": "marcon",
+    "conference": "MARCON",
+    "url": "https://marcon.utk.edu/homepage/call-for-abstracts/",
+    "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"
+  },
+  {
     "timestamp": "2026-11-28T13:07:11.875355+00:00",
     "event": "seed_page_changed",
     "conference_id": "ieee-case",
@@ -1318,17 +1334,5 @@
     "event": "added",
     "conference_id": "inlg2026",
     "conference": "INLG 2026"
-  },
-  {
-    "timestamp": "2026-10-05T10:59:00.341922+00:00",
-    "event": "added",
-    "conference_id": "emnlp26sys",
-    "conference": "EMNLP (System Demonstrations Track) 2026"
-  },
-  {
-    "timestamp": "2026-10-05T10:59:00.341922+00:00",
-    "event": "added",
-    "conference_id": "wacv27",
-    "conference": "WACV 2027"
   }
 ]
