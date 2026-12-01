@@ -1,25 +1,72 @@
-"""Pull conference/deadline data from the huggingface/ai-deadlines aggregator.
+"""Pull conference/deadline data from external conference deadline aggregators.
 
-That repo is an actively-maintained, community-curated dataset (one YAML file
-per conference, one entry per year) covering CS/AI venues, each already
-carrying a CORE/CCF/THCPL ranking string and a Google Scholar h-index. We
-treat it as a read-only upstream source: never edited here, just normalized
-into our own schema.
+Sources:
+  - huggingface/ai-deadlines YAML conference files
+  - ACM Upcoming Submission Deadlines calendar page
 """
+import html
+import re
 import sys
 import time
+from datetime import date, datetime, timezone
+from pathlib import Path
 
 import requests
 import yaml
 
-from common import normalize_tag, parse_when
+from common import load_json, normalize_tag, parse_when, save_json
 
 TREE_API = "https://api.github.com/repos/huggingface/ai-deadlines/git/trees/main?recursive=1"
 RAW_BASE = "https://raw.githubusercontent.com/huggingface/ai-deadlines/main/"
 DATA_PREFIX = "src/data/conferences/"
-SOURCE_NAME = "ai-deadlines"
+AI_DEADLINES_SOURCE = "ai-deadlines"
+ACM_SOURCE = "acm-upcoming-submission-deadlines"
+ACM_CALENDAR_URL = "https://www.acm.org/conferences/upcoming-submission-deadlines/upcoming-submission-deadlines"
+ACM_DEADLINE_MONTHS_AHEAD = 12
+ACM_CACHE_PATH = Path(__file__).resolve().parent.parent / "data" / "acm_deadlines_cache.json"
 
 HEADERS = {"User-Agent": "ConferenceWatcher/1.0 (+https://github.com/)"}
+MONTH_LOOKUP = {
+    "january": 1,
+    "february": 2,
+    "march": 3,
+    "april": 4,
+    "may": 5,
+    "june": 6,
+    "july": 7,
+    "august": 8,
+    "september": 9,
+    "october": 10,
+    "november": 11,
+    "december": 12,
+}
+
+_ACM_HEADING_RE = re.compile(
+    r"Upcoming Submission Deadlines \| (?P<month>[A-Za-z]+),\s*(?P<year>\d{4})",
+    re.IGNORECASE,
+)
+_ACM_DAY_RE = re.compile(
+    r'<li class="day(?P<classes>[^"]*)">(?P<body>.*?)</li>',
+    re.DOTALL | re.IGNORECASE,
+)
+_ACM_DAY_NUMBER_RE = re.compile(
+    r'<div class="date">\s*(?P<day>\d{1,2})\s*</div>',
+    re.IGNORECASE,
+)
+_ACM_INTRAMONTH_RE = re.compile(
+    r'<div class="intra-month-header">\s*(?P<month>[A-Za-z]+)\s*</div>',
+    re.IGNORECASE,
+)
+_ACM_EVENT_RE = re.compile(
+    r'<div[^>]*class="event-time"[^>]*>\s*(?P<event_time>.*?)\s*</div>\s*'
+    r'<div[^>]*class="event-desc"[^>]*>\s*<a(?P<attrs>[^>]*)>(?P<link_text>.*?)</a>\s*</div>',
+    re.DOTALL | re.IGNORECASE,
+)
+_HREF_RE = re.compile(r'href="(?P<href>[^"]+)"', re.IGNORECASE)
+_TITLE_RE = re.compile(r'title="(?P<title>[^"]+)"', re.IGNORECASE)
+_ACM_SHORT_TITLE_RE = re.compile(r"^(?P<title>.+?)\s*'\d{2}\b")
+_ACM_YEAR2_RE = re.compile(r"'(?P<year2>\d{2})\b")
+_YEAR4_RE = re.compile(r"\b(?P<year4>20\d{2})\b")
 
 
 def list_conference_files() -> list[str]:
@@ -100,12 +147,182 @@ def normalize_entry(entry: dict) -> dict | None:
         },
         "deadlines": _normalize_deadlines(entry),
         "tags": sorted({normalize_tag(t) for t in (entry.get("tags") or [])}),
-        "sources": [SOURCE_NAME],
+        "sources": [AI_DEADLINES_SOURCE],
         "basis": "computed",
         "rankings": _parse_rankings(entry.get("rankings")),
         "hindex": entry.get("hindex"),
         "note": entry.get("note"),
     }
+
+
+def _month_starts(start: date, months: int) -> list[date]:
+    cur = date(start.year, start.month, 1)
+    out = []
+    for _ in range(months):
+        out.append(cur)
+        if cur.month == 12:
+            cur = date(cur.year + 1, 1, 1)
+        else:
+            cur = date(cur.year, cur.month + 1, 1)
+    return out
+
+
+def _acm_request_month(start: date) -> str:
+    params = {
+        "startDate0": start.strftime("%Y%m%d"),
+        "eventType0": "CallsForPapers",
+        "view0": "month",
+    }
+    resp = requests.get(ACM_CALENDAR_URL, params=params, headers=HEADERS, timeout=30)
+    resp.raise_for_status()
+    return resp.text
+
+
+def _slugify(value: str) -> str:
+    slug = re.sub(r"[^a-z0-9]+", "-", value.lower()).strip("-")
+    return slug or "conference"
+
+
+def _normalize_name_for_match(name: str | None) -> str:
+    if not name:
+        return ""
+    return re.sub(r"[^a-z0-9]+", "", name.lower())
+
+
+def _parse_acm_conference_year(event_time: str, link_title: str, fallback_year: int) -> int:
+    m = _ACM_YEAR2_RE.search(event_time)
+    if m:
+        return 2000 + int(m.group("year2"))
+    for text in (link_title, event_time):
+        m = _YEAR4_RE.search(text)
+        if m:
+            return int(m.group("year4"))
+    return fallback_year
+
+
+def _sanitize_link(raw_href: str | None) -> str | None:
+    if not raw_href:
+        return None
+    href = html.unescape(raw_href).strip()
+    if not href.startswith("http"):
+        return None
+    if "not active yet" in href.lower():
+        return href.split(" (", 1)[0].strip()
+    if "under construction" in href.lower():
+        return None
+    return href
+
+
+def _parse_acm_month_html(page_html: str) -> list[dict]:
+    heading = _ACM_HEADING_RE.search(page_html)
+    if not heading:
+        return []
+
+    month_name = heading.group("month").strip().lower()
+    base_month = MONTH_LOOKUP.get(month_name)
+    if base_month is None:
+        return []
+    base_year = int(heading.group("year"))
+
+    records = []
+    for day_match in _ACM_DAY_RE.finditer(page_html):
+        classes = day_match.group("classes") or ""
+        body = day_match.group("body") or ""
+        day_m = _ACM_DAY_NUMBER_RE.search(body)
+        if not day_m:
+            continue
+        day = int(day_m.group("day"))
+
+        month = base_month
+        year = base_year
+        if "other-month" in classes:
+            override_m = _ACM_INTRAMONTH_RE.search(body)
+            if override_m:
+                override_month = MONTH_LOOKUP.get(override_m.group("month").strip().lower())
+                if override_month:
+                    month = override_month
+                    year = base_year + 1 if override_month < base_month else base_year
+            else:
+                month = 12 if base_month == 1 else base_month - 1
+                year = base_year - 1 if base_month == 1 else base_year
+
+        try:
+            deadline_date = date(year, month, day)
+        except ValueError:
+            continue
+
+        for event_m in _ACM_EVENT_RE.finditer(body):
+            event_time_raw = html.unescape(re.sub(r"\s+", " ", event_m.group("event_time"))).strip()
+            attrs = event_m.group("attrs") or ""
+            link_text = html.unescape(re.sub(r"\s+", " ", event_m.group("link_text") or "")).strip()
+
+            title_attr_m = _TITLE_RE.search(attrs)
+            link_title = html.unescape(title_attr_m.group("title")).strip() if title_attr_m else link_text
+            href_m = _HREF_RE.search(attrs)
+            link = _sanitize_link(href_m.group("href") if href_m else None)
+
+            short_title_m = _ACM_SHORT_TITLE_RE.match(event_time_raw)
+            short_title = short_title_m.group("title").strip() if short_title_m else link_title
+            conf_year = _parse_acm_conference_year(event_time_raw, link_title, deadline_date.year)
+            deadline_when = datetime(
+                deadline_date.year, deadline_date.month, deadline_date.day, 23, 59, 59, tzinfo=timezone.utc
+            ).isoformat()
+
+            records.append(
+                {
+                    "id": f"acm-{_slugify(short_title)}-{conf_year}",
+                    "title": short_title,
+                    "full_name": link_title,
+                    "year": conf_year,
+                    "link": link,
+                    "place": None,
+                    "date": {"start": None, "end": None},
+                    "deadlines": [
+                        {
+                            "type": "paper",
+                            "label": "submission deadline (ACM calendar)",
+                            "when": deadline_when,
+                            "timezone_source": "UTC",
+                        }
+                    ],
+                    "tags": ["computer-science"],
+                    "sources": [ACM_SOURCE],
+                    "basis": "computed",
+                    "rankings": {},
+                    "hindex": None,
+                    "note": f"From ACM Upcoming Submission Deadlines calendar ({deadline_date.isoformat()}).",
+                }
+            )
+    return records
+
+
+def fetch_acm_deadlines(months_ahead: int = ACM_DEADLINE_MONTHS_AHEAD) -> list[dict]:
+    months = _month_starts(date.today(), months_ahead)
+    dedup = {}
+    for month_start in months:
+        html_text = _acm_request_month(month_start)
+        for record in _parse_acm_month_html(html_text):
+            deadline_key = tuple((d["type"], d["when"]) for d in (record.get("deadlines") or []))
+            key = (record["id"], deadline_key)
+            dedup[key] = record
+    return list(dedup.values())
+
+
+def _read_acm_cache() -> list[dict]:
+    cached = load_json(ACM_CACHE_PATH, default=None)
+    if isinstance(cached, dict) and isinstance(cached.get("records"), list):
+        return cached["records"]
+    if isinstance(cached, list):
+        return cached
+    return []
+
+
+def _write_acm_cache(records: list[dict]) -> None:
+    payload = {
+        "fetched_at": datetime.now(timezone.utc).isoformat(),
+        "records": records,
+    }
+    save_json(ACM_CACHE_PATH, payload)
 
 
 def fetch_all(sleep_between: float = 0.0) -> list[dict]:
@@ -122,9 +339,43 @@ def fetch_all(sleep_between: float = 0.0) -> list[dict]:
                 records.append(norm)
         if sleep_between:
             time.sleep(sleep_between)
+
+    try:
+        acm_records = fetch_acm_deadlines()
+        if acm_records:
+            _write_acm_cache(acm_records)
+    except requests.RequestException as exc:
+        print(f"warning: failed to fetch ACM deadlines: {exc}", file=sys.stderr)
+        acm_records = _read_acm_cache()
+        if acm_records:
+            print(
+                f"warning: using cached ACM deadlines from {ACM_CACHE_PATH}",
+                file=sys.stderr,
+            )
+        else:
+            print("warning: ACM cache is empty/unavailable", file=sys.stderr)
+
+    existing_name_keys_by_year = {}
+    for r in records:
+        year = r.get("year")
+        existing_name_keys_by_year.setdefault(year, set()).update(
+            {_normalize_name_for_match(r.get("title")), _normalize_name_for_match(r.get("full_name"))}
+        )
+
+    for r in acm_records:
+        year = r.get("year")
+        existing_keys = existing_name_keys_by_year.get(year, set())
+        name_keys = {
+            _normalize_name_for_match(r.get("title")),
+            _normalize_name_for_match(r.get("full_name")),
+        }
+        name_keys.discard("")
+        if name_keys and name_keys.intersection(existing_keys):
+            continue
+        records.append(r)
     return records
 
 
 if __name__ == "__main__":
     recs = fetch_all()
-    print(f"fetched {len(recs)} conference-year records from {SOURCE_NAME}")
+    print(f"fetched {len(recs)} conference-year records from aggregators")
