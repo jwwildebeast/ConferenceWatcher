@@ -280,6 +280,219 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
 LOCATION:Dublin\, Ireland
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:CODASPY 2027 — submission deadline (ACM calendar)
+DTSTART:20261201T235959Z
+DTEND:20261201T235959Z
+DTSTAMP:20261201T235959Z
+UID:acm-codaspy-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://www.codaspy.org/2027/\nReputation sco
+ re: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Middleware 2027 — submission deadline (ACM calendar)
+DTSTART:20261203T235959Z
+DTEND:20261203T235959Z
+DTSTAMP:20261203T235959Z
+UID:acm-middleware-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://middleware-conf.github.io/2027/\nRepu
+ tation score: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MobiSys 2027 — submission deadline (ACM calendar)
+DTSTART:20261205T235959Z
+DTEND:20261205T235959Z
+DTSTAMP:20261205T235959Z
+UID:acm-mobisys-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://www.sigmobile.org/mobisys/2027/\nRepu
+ tation score: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CODASPY 2026 — submission deadline (ACM calendar)
+DTSTART:20261207T235959Z
+DTEND:20261207T235959Z
+DTSTAMP:20261207T235959Z
+UID:acm-codaspy-2026-paper@conferencewatcher
+DESCRIPTION:Conference site: https://codaspy.org/2026/\nReputation score: 
+ 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ICS 2027 — submission deadline (ACM calendar)
+DTSTART:20261208T235959Z
+DTEND:20261208T235959Z
+DTSTAMP:20261208T235959Z
+UID:acm-ics-2027-paper@conferencewatcher
+DESCRIPTION:Reputation score: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WebSci 2027 — submission deadline (ACM calendar)
+DTSTART:20261215T235959Z
+DTEND:20261215T235959Z
+DTSTAMP:20261215T235959Z
+UID:acm-websci-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://websci27.webscience.org\nReputation s
+ core: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ETRA 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-etra-2027-paper@conferencewatcher
+DESCRIPTION:Reputation score: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FCRC 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-fcrc-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://fcrc.acm.org/\nReputation score: 21/1
+ 00\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EC 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-ec-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://ec27.sigecom.org/\nReputation score: 
+ 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MMSys 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-mmsys-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://2027.acmmmsys.org/\nReputation score:
+  21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CGO 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-cgo-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://conf.researchr.org/home/cgo-2027\nRep
+ utation score: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DigiPro 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-digipro-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: http://digiproconf.org\nReputation score: 21/
+ 100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PLMW@POPL 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-plmw-popl-2027-paper@conferencewatcher
+DESCRIPTION:Reputation score: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ICFP 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-icfp-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: http://icfpconference.org\nReputation score: 
+ 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PLMW@SPLASH 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-plmw-splash-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://2027.splashcon.org/track/splash-2027-
+ PLMW\nReputation score: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DocEng 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-doceng-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://doceng.org/doceng2027\nReputation sco
+ re: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HT 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-ht-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://ht.acm.org/ht2027/\nReputation score:
+  21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SPAA 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-spaa-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://spaa.acm.org/\nReputation score: 21/1
+ 00\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SIGMIS-CPR 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-sigmis-cpr-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: http://SIGMIS.ORG\nReputation score: 21/100\n
+ Topics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ASSETS 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-assets-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://assets27.sigaccess.org/\nReputation s
+ core: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CF 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-cf-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://www.computingfrontiers.org/\nReputati
+ on score: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VRST 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-vrst-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://vrst.acm.org/vrst2027/\nReputation sc
+ ore: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SOSP 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-sosp-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://sigops.org/s/conferences/sosp/\nReput
+ ation score: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FOGA 2027 — submission deadline (ACM calendar)
+DTSTART:20270101T235959Z
+DTEND:20270101T235959Z
+DTSTAMP:20270101T235959Z
+UID:acm-foga-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: http://foga2027.dei.uc.pt\nReputation score: 
+ 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:CEC 2027 — Paper submission deadline
 DTSTART:20270116T115959Z
 DTEND:20270116T115959Z
@@ -289,5 +502,94 @@ DESCRIPTION:Conference site: http://ieeecec.org\nReputation score: 46/100
  \nTopics: computer science\, machine learning\, neural networks\, transfor
  mer models\, multi-modal models
 LOCATION:Edinburgh\, United Kingdom
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:IWQOS 2027 — submission deadline (ACM calendar)
+DTSTART:20270201T235959Z
+DTEND:20270201T235959Z
+DTSTAMP:20270201T235959Z
+UID:acm-iwqos-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://iwqos2027.ieee-iwqos.org/\nReputation
+  score: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HOTOS 2027 — submission deadline (ACM calendar)
+DTSTART:20270201T235959Z
+DTEND:20270201T235959Z
+DTSTAMP:20270201T235959Z
+UID:acm-hotos-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://sigops.org/s/conferences/hotos/2027/
+ \nReputation score: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PODC 2027 — submission deadline (ACM calendar)
+DTSTART:20270205T235959Z
+DTEND:20270205T235959Z
+DTSTAMP:20270205T235959Z
+UID:acm-podc-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://www.podc.org/podc2027\nReputation sco
+ re: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SACMAT 2027 — submission deadline (ACM calendar)
+DTSTART:20270205T235959Z
+DTEND:20270205T235959Z
+DTSTAMP:20270205T235959Z
+UID:acm-sacmat-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: http://www.sacmat.org\nReputation score: 21/1
+ 00\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ISS 2027 — submission deadline (ACM calendar)
+DTSTART:20270212T235959Z
+DTEND:20270212T235959Z
+DTSTAMP:20270212T235959Z
+UID:acm-iss-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://iss.acm.org/\nReputation score: 21/10
+ 0\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:IH&MMSec 2027 — submission deadline (ACM calendar)
+DTSTART:20270215T235959Z
+DTEND:20270215T235959Z
+DTSTAMP:20270215T235959Z
+UID:acm-ih-mmsec-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://www.ihmmsec.org/\nReputation score: 2
+ 1/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CHASE 2027 — submission deadline (ACM calendar)
+DTSTART:20270216T235959Z
+DTEND:20270216T235959Z
+DTSTAMP:20270216T235959Z
+UID:acm-chase-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://conferences.computer.org/chase2027/\n
+ Reputation score: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DEBS 2027 — submission deadline (ACM calendar)
+DTSTART:20270216T235959Z
+DTEND:20270216T235959Z
+DTSTAMP:20270216T235959Z
+UID:acm-debs-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://2027.debs.org/\nReputation score: 21/
+ 100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:IH 2027 — submission deadline (ACM calendar)
+DTSTART:20270228T235959Z
+DTEND:20270228T235959Z
+DTSTAMP:20270228T235959Z
+UID:acm-ih-2027-paper@conferencewatcher
+DESCRIPTION:Reputation score: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TEI 2028 — submission deadline (ACM calendar)
+DTSTART:20270301T235959Z
+DTEND:20270301T235959Z
+DTSTAMP:20270301T235959Z
+UID:acm-tei-2028-paper@conferencewatcher
+DESCRIPTION:Conference site: http://www.tei.acm.org\nReputation score: 21/
+ 100\nTopics: computer science
 END:VEVENT
 END:VCALENDAR

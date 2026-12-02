@@ -309,3 +309,39 @@
 {"timestamp": "2026-11-29T13:07:29.369176+00:00", "event": "seed_page_changed", "conference_id": "marcon", "conference": "MARCON", "url": "https://marcon.utk.edu/homepage/call-for-abstracts/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
 {"timestamp": "2026-11-29T13:07:29.369176+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
 {"timestamp": "2026-11-30T13:10:08.117670+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-codaspy-2027", "conference": "CODASPY 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-middleware-2027", "conference": "Middleware 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-mobisys-2027", "conference": "MobiSys 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-codaspy-2026", "conference": "CODASPY 2026"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-ics-2027", "conference": "ICS 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-websci-2027", "conference": "WebSci 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-etra-2027", "conference": "ETRA 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-fcrc-2027", "conference": "FCRC 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-ec-2027", "conference": "EC 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-mmsys-2027", "conference": "MMSys 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-cgo-2027", "conference": "CGO 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-digipro-2027", "conference": "DigiPro 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-plmw-popl-2027", "conference": "PLMW@POPL 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-icfp-2027", "conference": "ICFP 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-plmw-splash-2027", "conference": "PLMW@SPLASH 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-doceng-2027", "conference": "DocEng 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-ht-2027", "conference": "HT 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-spaa-2027", "conference": "SPAA 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-sigmis-cpr-2027", "conference": "SIGMIS-CPR 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-assets-2027", "conference": "ASSETS 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-cf-2027", "conference": "CF 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-vrst-2027", "conference": "VRST 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-sosp-2027", "conference": "SOSP 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-foga-2027", "conference": "FOGA 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-iwqos-2027", "conference": "IWQOS 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-hotos-2027", "conference": "HOTOS 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-podc-2027", "conference": "PODC 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-sacmat-2027", "conference": "SACMAT 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-iss-2027", "conference": "ISS 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-ih-mmsec-2027", "conference": "IH&MMSec 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-chase-2027", "conference": "CHASE 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-debs-2027", "conference": "DEBS 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-ih-2027", "conference": "IH 2027"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-tei-2028", "conference": "TEI 2028"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "seed_page_changed", "conference_id": "iise-annual", "conference": "IISE Annual Conference & Expo", "url": "https://www.iise.org/annual/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}

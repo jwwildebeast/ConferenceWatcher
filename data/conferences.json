@@ -1127,6 +1127,1062 @@
     ]
   },
   {
+    "id": "acm-codaspy-2027",
+    "title": "CODASPY",
+    "full_name": "Seventeenth ACM Conference on Data and Application Security and Privacy",
+    "year": 2027,
+    "link": "https://www.codaspy.org/2027/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2026-12-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2026-12-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-middleware-2027",
+    "title": "Middleware",
+    "full_name": "28th International Middleware Conference",
+    "year": 2027,
+    "link": "https://middleware-conf.github.io/2027/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2026-12-03T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2026-12-03).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-mobisys-2027",
+    "title": "MobiSys",
+    "full_name": "The 25th Annual International Conference on Mobile Systems, Applications and Services",
+    "year": 2027,
+    "link": "https://www.sigmobile.org/mobisys/2027/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2026-12-05T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2026-12-05).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-codaspy-2026",
+    "title": "CODASPY",
+    "full_name": "Sixteenth ACM Conference on Data and Application Security and Privacy",
+    "year": 2026,
+    "link": "https://codaspy.org/2026/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2026-12-07T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2026-12-07).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-ics-2027",
+    "title": "ICS",
+    "full_name": "2027 International Conference on Supercomputing",
+    "year": 2027,
+    "link": null,
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2026-12-08T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2026-12-08).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-websci-2027",
+    "title": "WebSci",
+    "full_name": "19th ACM Web Science Conference",
+    "year": 2027,
+    "link": "https://websci27.webscience.org",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2026-12-15T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2026-12-15).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-etra-2027",
+    "title": "ETRA",
+    "full_name": "2027 Symposium on Eye Tracking Research and Applications",
+    "year": 2027,
+    "link": null,
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-fcrc-2027",
+    "title": "FCRC",
+    "full_name": "2027 Federated Computing Research Conference",
+    "year": 2027,
+    "link": "https://fcrc.acm.org/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-ec-2027",
+    "title": "EC",
+    "full_name": "The 26th ACM Conference on Economics and Computation",
+    "year": 2027,
+    "link": "https://ec27.sigecom.org/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-mmsys-2027",
+    "title": "MMSys",
+    "full_name": "ACM Multimedia Systems Conference 2027",
+    "year": 2027,
+    "link": "https://2027.acmmmsys.org/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-cgo-2027",
+    "title": "CGO",
+    "full_name": "25th ACM/IEEE International Symposium on Code Generation and Optimization",
+    "year": 2027,
+    "link": "https://conf.researchr.org/home/cgo-2027",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-digipro-2027",
+    "title": "DigiPro",
+    "full_name": "The Digital Production Symposium",
+    "year": 2027,
+    "link": "http://digiproconf.org",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-plmw-popl-2027",
+    "title": "PLMW@POPL",
+    "full_name": "Programming Languages Mentoring Workshop at POPL 2027",
+    "year": 2027,
+    "link": null,
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-icfp-2027",
+    "title": "ICFP",
+    "full_name": "ACM SIGPLAN International Conference on Functional Programming",
+    "year": 2027,
+    "link": "http://icfpconference.org",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-plmw-splash-2027",
+    "title": "PLMW@SPLASH",
+    "full_name": "Programming Languages Mentoring Workshop at SPLASH",
+    "year": 2027,
+    "link": "https://2027.splashcon.org/track/splash-2027-PLMW",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-doceng-2027",
+    "title": "DocEng",
+    "full_name": "The 27th ACM Symposium on Document Engineering",
+    "year": 2027,
+    "link": "https://doceng.org/doceng2027",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-ht-2027",
+    "title": "HT",
+    "full_name": "38th ACM Conference on Hypertext and Social Media",
+    "year": 2027,
+    "link": "https://ht.acm.org/ht2027/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-spaa-2027",
+    "title": "SPAA",
+    "full_name": "39th ACM Symposium on Parallelism in Algorithms and Architectures",
+    "year": 2027,
+    "link": "https://spaa.acm.org/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-sigmis-cpr-2027",
+    "title": "SIGMIS-CPR",
+    "full_name": "ACM SIGMIS Conference on Computers and People Research 2026",
+    "year": 2027,
+    "link": "http://SIGMIS.ORG",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-assets-2027",
+    "title": "ASSETS",
+    "full_name": "The 29th International ACM SIGACCESS Conference on Computers and Accessibility",
+    "year": 2027,
+    "link": "https://assets27.sigaccess.org/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-cf-2027",
+    "title": "CF",
+    "full_name": "24th ACM International Conference on Computing Frontiers",
+    "year": 2027,
+    "link": "https://www.computingfrontiers.org/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-vrst-2027",
+    "title": "VRST",
+    "full_name": "33rd ACM Symposium on Virtual Reality Software and Technology",
+    "year": 2027,
+    "link": "https://vrst.acm.org/vrst2027/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-sosp-2027",
+    "title": "SOSP",
+    "full_name": "ACM SIGOPS 33rd Symposium on Operating Systems Principles",
+    "year": 2027,
+    "link": "https://sigops.org/s/conferences/sosp/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-foga-2027",
+    "title": "FOGA",
+    "full_name": "Foundations of Genetic Algorithms XVIII",
+    "year": 2027,
+    "link": "http://foga2027.dei.uc.pt",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-01-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-01-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
     "id": "cec2027",
     "title": "CEC",
     "full_name": "IEEE Congress on Evolutionary Computation",
@@ -1176,6 +2232,446 @@
       "neural networks",
       "transformer models",
       "multi-modal models"
+    ]
+  },
+  {
+    "id": "acm-iwqos-2027",
+    "title": "IWQOS",
+    "full_name": "IEEE/ACM International Symposium on Quality of Service",
+    "year": 2027,
+    "link": "https://iwqos2027.ieee-iwqos.org/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-02-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-02-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-hotos-2027",
+    "title": "HOTOS",
+    "full_name": "Workshop on Hot Topics in Operating Systems",
+    "year": 2027,
+    "link": "https://sigops.org/s/conferences/hotos/2027/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-02-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-02-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-podc-2027",
+    "title": "PODC",
+    "full_name": "ACM Symposium on Principles of Distributed Computing",
+    "year": 2027,
+    "link": "https://www.podc.org/podc2027",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-02-05T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-02-05).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-sacmat-2027",
+    "title": "SACMAT",
+    "full_name": "The 32nd ACM Symposium on Access Control Models and Technologies",
+    "year": 2027,
+    "link": "http://www.sacmat.org",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-02-05T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-02-05).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-iss-2027",
+    "title": "ISS",
+    "full_name": "Conference on Interactive Surfaces and Spaces",
+    "year": 2027,
+    "link": "https://iss.acm.org/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-02-12T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-02-12).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-ih-mmsec-2027",
+    "title": "IH&MMSec",
+    "full_name": "ACM Workshop on Information Hiding and Multimedia Security",
+    "year": 2027,
+    "link": "https://www.ihmmsec.org/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-02-15T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-02-15).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-chase-2027",
+    "title": "CHASE",
+    "full_name": "ACM/IEEE International Conference on Connected Health: Applications, Systems and Engineering Technologies",
+    "year": 2027,
+    "link": "https://conferences.computer.org/chase2027/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-02-16T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-02-16).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-debs-2027",
+    "title": "DEBS",
+    "full_name": "The 20th ACM International Conference on Distributed and Event-based Systems",
+    "year": 2027,
+    "link": "https://2027.debs.org/",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-02-16T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-02-16).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-ih-2027",
+    "title": "IH",
+    "full_name": "Interactive Health Conference",
+    "year": 2027,
+    "link": null,
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-02-28T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-02-28).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "acm-tei-2028",
+    "title": "TEI",
+    "full_name": "Twenty-first International Conference on Tangible, Embedded, and Embodied Interaction",
+    "year": 2028,
+    "link": "http://www.tei.acm.org",
+    "place": null,
+    "date": {
+      "start": null,
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (ACM calendar)",
+        "when": "2027-03-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "acm-upcoming-submission-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From ACM Upcoming Submission Deadlines calendar (2027-03-01).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
     ]
   },
   {
