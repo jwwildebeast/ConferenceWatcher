@@ -345,3 +345,4 @@
 {"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "added", "conference_id": "acm-tei-2028", "conference": "TEI 2028"}
 {"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "seed_page_changed", "conference_id": "iise-annual", "conference": "IISE Annual Conference & Expo", "url": "https://www.iise.org/annual/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
 {"timestamp": "2026-12-02T13:11:41.111611+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2026-12-03T13:11:19.083534+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}

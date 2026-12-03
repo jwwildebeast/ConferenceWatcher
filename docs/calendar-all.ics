@@ -4,18 +4,6 @@ PRODID:-//ConferenceWatcher//conferencewatcher//
 X-WR-CALNAME:ConferenceWatcher -- All Tracked Deadlines
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-SUMMARY:AAAI 2027 — Final acceptance/rejection notices
-DTSTART:20261201T115959Z
-DTEND:20261201T115959Z
-DTSTAMP:20261201T115959Z
-UID:aaai27-notification@conferencewatcher
-DESCRIPTION:Conference site: https://aaai.org/conference/aaai/aaai-27/\nRe
- putation score: 92/100\nTopics: computer science\, machine learning\, big 
- data\, large language models\, neural networks\, transformer models\, mult
- i-modal models
-LOCATION:Montréal\, Canada
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:AAAI 2027 — Camera-ready deadline
 DTSTART:20261215T115959Z
 DTEND:20261215T115959Z
@@ -150,16 +138,6 @@ DESCRIPTION:Conference site: https://iclr.cc/Conferences/2027\nReputation
  score: 51/100\nTopics: computer science\, machine learning\, large languag
  e models\, neural networks\, transformer models\, multi-modal models
 LOCATION:San Francisco\, United States
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Eurographics 2027 — Rebuttal due
-DTSTART:20261130T235959Z
-DTEND:20261130T235959Z
-DTSTAMP:20261130T235959Z
-UID:eurographics27-rebuttal@conferencewatcher
-DESCRIPTION:Conference site: https://eg2027.isti.cnr.it/\nReputation score
- : 21/100\nTopics: computer science
-LOCATION:Lucca\, Italy
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eurographics 2027 — Conditional acceptance or rejection notifica
