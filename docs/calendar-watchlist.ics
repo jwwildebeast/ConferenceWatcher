@@ -258,15 +258,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
 LOCATION:Dublin\, Ireland
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CODASPY 2027 — submission deadline (ACM calendar)
-DTSTART:20261201T235959Z
-DTEND:20261201T235959Z
-DTSTAMP:20261201T235959Z
-UID:acm-codaspy-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://www.codaspy.org/2027/\nReputation sco
- re: 21/100\nTopics: computer science
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Middleware 2027 — submission deadline (ACM calendar)
 DTSTART:20261203T235959Z
 DTEND:20261203T235959Z

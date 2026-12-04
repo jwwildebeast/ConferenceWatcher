@@ -1127,50 +1127,6 @@
     ]
   },
   {
-    "id": "acm-codaspy-2027",
-    "title": "CODASPY",
-    "full_name": "Seventeenth ACM Conference on Data and Application Security and Privacy",
-    "year": 2027,
-    "link": "https://www.codaspy.org/2027/",
-    "place": null,
-    "date": {
-      "start": null,
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (ACM calendar)",
-        "when": "2026-12-01T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "computer-science"
-    ],
-    "sources": [
-      "acm-upcoming-submission-deadlines"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From ACM Upcoming Submission Deadlines calendar (2026-12-01).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": [
-      "computer science"
-    ]
-  },
-  {
     "id": "acm-middleware-2027",
     "title": "Middleware",
     "full_name": "28th International Middleware Conference",
