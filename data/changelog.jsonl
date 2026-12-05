@@ -348,3 +348,4 @@
 {"timestamp": "2026-12-03T13:11:19.083534+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
 {"timestamp": "2026-12-04T13:08:48.584701+00:00", "event": "removed", "conference_id": "acm-codaspy-2027", "conference": "CODASPY 2027"}
 {"timestamp": "2026-12-04T13:08:48.584701+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2026-12-05T13:07:17.602909+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
