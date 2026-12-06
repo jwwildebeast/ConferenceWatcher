@@ -66,16 +66,6 @@ DESCRIPTION:Conference site: https://www.ecir2027.co.uk/\nReputation score
 LOCATION:Southampton\, United Kingdom
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CHI 2027 — Resubmission Due
-DTSTART:20261204T115959Z
-DTEND:20261204T115959Z
-DTSTAMP:20261204T115959Z
-UID:chi27-rebuttal_and_revision@conferencewatcher
-DESCRIPTION:Conference site: https://chi2027.acm.org/\nReputation score: 3
- 4/100\nTopics: computer science
-LOCATION:Pittsburgh\, United States
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:CHI 2027 — Decisions Notification
 DTSTART:20261218T115959Z
 DTEND:20261218T115959Z
@@ -245,15 +235,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
  core: 21/100\nTopics: computer science\, machine learning\, big data\, neu
  ral networks\, transformer models\, multi-modal models
 LOCATION:Dublin\, Ireland
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Middleware 2027 — submission deadline (ACM calendar)
-DTSTART:20261203T235959Z
-DTEND:20261203T235959Z
-DTSTAMP:20261203T235959Z
-UID:acm-middleware-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://middleware-conf.github.io/2027/\nRepu
- tation score: 21/100\nTopics: computer science
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MobiSys 2027 — submission deadline (ACM calendar)
