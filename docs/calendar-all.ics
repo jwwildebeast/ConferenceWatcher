@@ -237,15 +237,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
 LOCATION:Dublin\, Ireland
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:MobiSys 2027 — submission deadline (ACM calendar)
-DTSTART:20261205T235959Z
-DTEND:20261205T235959Z
-DTSTAMP:20261205T235959Z
-UID:acm-mobisys-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://www.sigmobile.org/mobisys/2027/\nRepu
- tation score: 21/100\nTopics: computer science
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:CODASPY 2026 — submission deadline (ACM calendar)
 DTSTART:20261207T235959Z
 DTEND:20261207T235959Z
