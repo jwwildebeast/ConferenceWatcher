@@ -1127,50 +1127,6 @@
     ]
   },
   {
-    "id": "acm-codaspy-2026",
-    "title": "CODASPY",
-    "full_name": "Sixteenth ACM Conference on Data and Application Security and Privacy",
-    "year": 2026,
-    "link": "https://codaspy.org/2026/",
-    "place": null,
-    "date": {
-      "start": null,
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (ACM calendar)",
-        "when": "2026-12-07T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "computer-science"
-    ],
-    "sources": [
-      "acm-upcoming-submission-deadlines"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From ACM Upcoming Submission Deadlines calendar (2026-12-07).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": [
-      "computer science"
-    ]
-  },
-  {
     "id": "acm-ics-2027",
     "title": "ICS",
     "full_name": "2027 International Conference on Supercomputing",

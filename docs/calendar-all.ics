@@ -26,16 +26,6 @@ DESCRIPTION:Conference site: https://www.wsdm-conference.org/2027/\nReputa
 LOCATION:Hong Kong\, Hong Kong
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ECIR 2027 — Notification of acceptance
-DTSTART:20261208T115959Z
-DTEND:20261208T115959Z
-DTSTAMP:20261208T115959Z
-UID:ecir27-notification@conferencewatcher
-DESCRIPTION:Conference site: https://www.ecir2027.co.uk/\nReputation score
- : 21/100\nTopics: computer science\, big data
-LOCATION:Southampton\, United Kingdom
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ECIR 2027 — Author and early registration deadline
 DTSTART:20261222T115959Z
 DTEND:20261222T115959Z
@@ -235,15 +225,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
  core: 21/100\nTopics: computer science\, machine learning\, big data\, neu
  ral networks\, transformer models\, multi-modal models
 LOCATION:Dublin\, Ireland
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CODASPY 2026 — submission deadline (ACM calendar)
-DTSTART:20261207T235959Z
-DTEND:20261207T235959Z
-DTSTAMP:20261207T235959Z
-UID:acm-codaspy-2026-paper@conferencewatcher
-DESCRIPTION:Conference site: https://codaspy.org/2026/\nReputation score: 
- 21/100\nTopics: computer science
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ICS 2027 — submission deadline (ACM calendar)
