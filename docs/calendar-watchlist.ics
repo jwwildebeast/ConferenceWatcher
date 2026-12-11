@@ -247,16 +247,6 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/MICETC-26-1\nReputa
 LOCATION:Karachi\, Pakistan
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ICMERR 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261210T235959Z
-DTEND:20261210T235959Z
-DTSTAMP:20261210T235959Z
-UID:easychair-icmerr-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICMERR2027\nReputat
- ion score: 21/100\nTopics: computer science
-LOCATION:Paris\, France
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:SCSN27-AI 2027 — submission deadline (EasyChair)
 DTSTART:20261210T235959Z
 DTEND:20261210T235959Z
@@ -277,16 +267,6 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/SPRA2027\nReputatio
  n score: 21/100\nTopics: computer science\, machine learning\, neural netw
  orks\, transformer models\, multi-modal models
 LOCATION:Tokyo\, Japan
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:EECR 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261210T235959Z
-DTEND:20261210T235959Z
-DTSTAMP:20261210T235959Z
-UID:easychair-eecr-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/EECR2027\nReputatio
- n score: 21/100\nTopics: computer science
-LOCATION:Shenzhen\, China
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ICIGP2027 2027 — submission deadline (EasyChair)
@@ -747,16 +727,6 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/aamas-dc27\nReputat
 LOCATION:Hanoi\, Viet Nam
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:MAgiCS2027 2027 — submission deadline (EasyChair)
-DTSTART:20270110T235959Z
-DTEND:20270110T235959Z
-DTSTAMP:20270110T235959Z
-UID:easychair-magics2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/MAgiCS2027\nReputat
- ion score: 21/100\nTopics: computer science
-LOCATION:Eindhoven\, Netherlands
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:BIS 2027 2027 — submission deadline (EasyChair)
 DTSTART:20270110T235959Z
 DTEND:20270110T235959Z
@@ -849,6 +819,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/ARCI_2027\nReputati
 LOCATION:Geneva\, Switzerland
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:EECR 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270115T235959Z
+DTEND:20270115T235959Z
+DTSTAMP:20270115T235959Z
+UID:easychair-eecr-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/EECR2027\nReputatio
+ n score: 21/100\nTopics: computer science
+LOCATION:Shenzhen\, China
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:CEC 2027 — Paper submission deadline
 DTSTART:20270116T115959Z
 DTEND:20270116T115959Z
@@ -858,6 +838,16 @@ DESCRIPTION:Conference site: http://ieeecec.org\nReputation score: 46/100
  \nTopics: computer science\, machine learning\, neural networks\, transfor
  mer models\, multi-modal models
 LOCATION:Edinburgh\, United Kingdom
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MAgiCS2027 2027 — submission deadline (EasyChair)
+DTSTART:20270117T235959Z
+DTEND:20270117T235959Z
+DTSTAMP:20270117T235959Z
+UID:easychair-magics2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/MAgiCS2027\nReputat
+ ion score: 21/100\nTopics: computer science
+LOCATION:Eindhoven\, Netherlands
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:IEECSC 2027 2027 — submission deadline (EasyChair)
@@ -929,6 +919,16 @@ UID:easychair-iccrt-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/ICCRT2027\nReputati
  on score: 21/100\nTopics: computer science
 LOCATION:Urumqi\, China
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ICMERR 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270120T235959Z
+DTEND:20270120T235959Z
+DTSTAMP:20270120T235959Z
+UID:easychair-icmerr-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/ICMERR2027\nReputat
+ ion score: 21/100\nTopics: computer science
+LOCATION:Paris\, France
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nordic DiGRA 2027 2027 — submission deadline (EasyChair)

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T03:05:51.093674+00:00",
+  "fetched_at": "2026-12-11T13:10:19.195363+00:00",
   "records": [
     {
       "id": "easychair-acm-capwic-2027-2027",
@@ -301,7 +301,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2027-01-10T23:59:59+00:00",
+          "when": "2027-01-17T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -314,7 +314,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2027-01-10 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-17 submission deadline)."
     },
     {
       "id": "easychair-smartcomp-2027-2027",
@@ -637,39 +637,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2027-06-30 submission deadline)."
-    },
-    {
-      "id": "easychair-icbbe-27-2027",
-      "title": "ICBBE 27",
-      "full_name": "International Conference in Biotechnology and Biochemical Engineering-Equilibria 27",
-      "year": 2027,
-      "link": "https://easychair.org/cfp/ICBBE27",
-      "place": "Trivandrum, India",
-      "date": {
-        "start": "2027-01-28",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-12-14T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "advanced-materials-and-engineering-technologies",
-        "artificial-intelligence-intelligent-technologies",
-        "biotechnology-and-biomedical-sciences",
-        "environmental-sustainability-and-emerging-technologies"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-14 submission deadline)."
     },
     {
       "id": "easychair-rssrail2027-2027",
@@ -8258,7 +8225,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-10T23:59:59+00:00",
+          "when": "2027-01-20T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -8274,7 +8241,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-10 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-20 submission deadline)."
     },
     {
       "id": "easychair-icoias2027-2027",
@@ -15393,7 +15360,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-10T23:59:59+00:00",
+          "when": "2027-01-25T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -15409,7 +15376,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-10 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-25 submission deadline)."
     },
     {
       "id": "easychair-psce-2027-2027",
@@ -17037,7 +17004,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-10T23:59:59+00:00",
+          "when": "2027-01-10T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -17053,7 +17020,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-10 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-10 submission deadline)."
     },
     {
       "id": "easychair-ceepe2027-2027",
@@ -18270,7 +18237,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-10T23:59:59+00:00",
+          "when": "2027-01-10T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -18286,7 +18253,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-10 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-10 submission deadline)."
     },
     {
       "id": "easychair-icet-2027-2027",
@@ -18753,7 +18720,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-10T23:59:59+00:00",
+          "when": "2027-01-20T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -18769,7 +18736,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-10 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-20 submission deadline)."
     },
     {
       "id": "easychair-airc-2027-2027",
@@ -19692,7 +19659,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-10T23:59:59+00:00",
+          "when": "2027-01-15T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -19708,7 +19675,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-10 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-15 submission deadline)."
     },
     {
       "id": "easychair-icmlc-2027-2027",
@@ -25872,7 +25839,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-10T23:59:59+00:00",
+          "when": "2027-01-05T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -25888,7 +25855,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-10 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-05 submission deadline)."
     },
     {
       "id": "easychair-v-ciii-ulima-2026-2026",
