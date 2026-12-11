@@ -13,6 +13,7 @@ from pathlib import Path
 
 import requests
 import yaml
+from bs4 import BeautifulSoup
 
 from common import load_json, normalize_tag, parse_when, save_json
 
@@ -24,6 +25,9 @@ ACM_SOURCE = "acm-upcoming-submission-deadlines"
 ACM_CALENDAR_URL = "https://www.acm.org/conferences/upcoming-submission-deadlines/upcoming-submission-deadlines"
 ACM_DEADLINE_MONTHS_AHEAD = 12
 ACM_CACHE_PATH = Path(__file__).resolve().parent.parent / "data" / "acm_deadlines_cache.json"
+EASYCHAIR_SOURCE = "easychair-smart-cfp"
+EASYCHAIR_CFP_URL = "https://easychair.org/cfp"
+EASYCHAIR_CACHE_PATH = Path(__file__).resolve().parent.parent / "data" / "easychair_deadlines_cache.json"
 
 HEADERS = {"User-Agent": "ConferenceWatcher/1.0 (+https://github.com/)"}
 MONTH_LOOKUP = {
@@ -325,6 +329,122 @@ def _write_acm_cache(records: list[dict]) -> None:
     save_json(ACM_CACHE_PATH, payload)
 
 
+def _parse_easychair_date(value: str | None) -> date | None:
+    if not value:
+        return None
+    value = re.sub(r"\s+", " ", html.unescape(value)).strip()
+    for fmt in ("%b %d, %Y", "%B %d, %Y"):
+        try:
+            return datetime.strptime(value, fmt).date()
+        except ValueError:
+            continue
+    return None
+
+
+def _parse_easychair_page(page_html: str) -> list[dict]:
+    soup = BeautifulSoup(page_html, "html.parser")
+    table = soup.select_one("table.ct_table[data-kind='new']")
+    if table is None:
+        return []
+
+    records = []
+    for row in table.select("tbody tr"):
+        cells = row.find_all("td", recursive=False)
+        if len(cells) < 6:
+            continue
+
+        values = [" ".join(cell.get_text(" ", strip=True).split()) for cell in cells[:6]]
+        acronym = values[0].strip()
+        full_name = values[1].strip()
+        place = values[2].strip() or None
+        deadline = _parse_easychair_date(values[3])
+        start = _parse_easychair_date(values[4])
+        if not acronym or not deadline:
+            continue
+
+        title_link = row.find("a", href=re.compile(r"^/cfp/[^?]+"))
+        detail_path = title_link.get("href") if title_link else None
+        link = f"https://easychair.org{detail_path}" if detail_path else EASYCHAIR_CFP_URL
+
+        topic_cell = cells[5]
+        tags = sorted(
+            {
+                normalize_tag(topic)
+                for topic in (
+                    " ".join(a.get_text(" ", strip=True).split()).strip()
+                    for a in topic_cell.find_all("a", href=True)
+                )
+                if topic
+            }
+        )
+        if not tags:
+            tags = ["computer-science"]
+
+        year = start.year if start else deadline.year
+        deadline_when = datetime(
+            deadline.year, deadline.month, deadline.day, 23, 59, 59, tzinfo=timezone.utc
+        ).isoformat()
+        records.append(
+            {
+                "id": f"easychair-{_slugify(acronym)}-{year}",
+                "title": acronym,
+                "full_name": full_name or acronym,
+                "year": year,
+                "link": link,
+                "place": place,
+                "date": {
+                    "start": start.isoformat() if start else None,
+                    "end": None,
+                },
+                "deadlines": [
+                    {
+                        "type": "paper",
+                        "label": "submission deadline (EasyChair)",
+                        "when": deadline_when,
+                        "timezone_source": "UTC",
+                    }
+                ],
+                "tags": tags,
+                "sources": [EASYCHAIR_SOURCE],
+                "basis": "computed",
+                "rankings": {},
+                "hindex": None,
+                "note": f"From EasyChair Smart CFP ({deadline.isoformat()} submission deadline).",
+            }
+        )
+    return records
+
+
+def fetch_easychair_deadlines() -> list[dict]:
+    resp = requests.get(EASYCHAIR_CFP_URL, headers=HEADERS, timeout=30)
+    resp.raise_for_status()
+    records = _parse_easychair_page(resp.text)
+    dedup = {}
+    for record in records:
+        deadline_key = tuple((d["type"], d["when"]) for d in record["deadlines"])
+        dedup[(record["id"], deadline_key)] = record
+    return list(dedup.values())
+
+
+def _read_easychair_cache() -> list[dict]:
+    cached = load_json(EASYCHAIR_CACHE_PATH, default=None)
+    if isinstance(cached, dict) and isinstance(cached.get("records"), list):
+        return cached["records"]
+    if isinstance(cached, list):
+        return cached
+    return []
+
+
+def _write_easychair_cache(records: list[dict]) -> None:
+    save_json(
+        EASYCHAIR_CACHE_PATH,
+        {
+            "fetched_at": datetime.now(timezone.utc).isoformat(),
+            "records": records,
+        },
+    )
+
+
 def fetch_all(sleep_between: float = 0.0) -> list[dict]:
     records = []
     for path in list_conference_files():
@@ -355,6 +475,21 @@ def fetch_all(sleep_between: float = 0.0) -> list[dict]:
         else:
             print("warning: ACM cache is empty/unavailable", file=sys.stderr)
 
+    try:
+        easychair_records = fetch_easychair_deadlines()
+        if easychair_records:
+            _write_easychair_cache(easychair_records)
+    except requests.RequestException as exc:
+        print(f"warning: failed to fetch EasyChair CFP: {exc}", file=sys.stderr)
+        easychair_records = _read_easychair_cache()
+        if easychair_records:
+            print(
+                f"warning: using cached EasyChair CFP deadlines from {EASYCHAIR_CACHE_PATH}",
+                file=sys.stderr,
+            )
+        else:
+            print("warning: EasyChair cache is empty/unavailable", file=sys.stderr)
+
     existing_name_keys_by_year = {}
     for r in records:
         year = r.get("year")
@@ -362,17 +497,19 @@ def fetch_all(sleep_between: float = 0.0) -> list[dict]:
             {_normalize_name_for_match(r.get("title")), _normalize_name_for_match(r.get("full_name"))}
         )
 
-    for r in acm_records:
-        year = r.get("year")
-        existing_keys = existing_name_keys_by_year.get(year, set())
-        name_keys = {
-            _normalize_name_for_match(r.get("title")),
-            _normalize_name_for_match(r.get("full_name")),
-        }
-        name_keys.discard("")
-        if name_keys and name_keys.intersection(existing_keys):
-            continue
-        records.append(r)
+    for external_records in (acm_records, easychair_records):
+        for r in external_records:
+            year = r.get("year")
+            existing_keys = existing_name_keys_by_year.get(year, set())
+            name_keys = {
+                _normalize_name_for_match(r.get("title")),
+                _normalize_name_for_match(r.get("full_name")),
+            }
+            name_keys.discard("")
+            if name_keys and name_keys.intersection(existing_keys):
+                continue
+            records.append(r)
+            existing_name_keys_by_year.setdefault(year, set()).update(name_keys)
     return records
 
 

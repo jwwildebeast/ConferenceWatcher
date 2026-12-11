@@ -5,5 +5,6 @@ awsaf49.github.io 	()
 https://awsaf49.github.io/paperrush/
 conferencealert.com	()
 deadlines.sse.in.tum.de	()
+https://easychair.org/cfp	()
 
 
