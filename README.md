@@ -14,6 +14,7 @@ site with subscribable `.ics` calendar feeds.
 - **Data sources**
   - [`huggingface/ai-deadlines`](https://github.com/huggingface/ai-deadlines) — actively-maintained, community-curated CS/AI conference deadlines, with CORE/CCF rank and h-index already attached per conference.
   - [ACM Upcoming Submission Deadlines](https://www.acm.org/conferences/upcoming-submission-deadlines) — ACM calendar entries for CFP deadlines (parsed as date-level "paper/submission" deadlines). If ACM blocks a run, the pipeline falls back to the last successful snapshot in `data/acm_deadlines_cache.json`.
+  - [EasyChair Smart CFP](https://easychair.org/cfp) — conference CFP listings with submission deadlines, conference locations, start dates, and topics. If EasyChair blocks a run, the pipeline falls back to `data/easychair_deadlines_cache.json`.
   - `data/seed_conferences.yml` — hand-curated industrial/systems engineering & OR conferences (IISE, MARCON, INFORMS, WSC, POMS, IEEE CASE) that no aggregator covers. Their deadlines are entered by hand; `scrape_seed.py` just flags when a conference's page text has changed so you know to go check it.
 - **Topic tracking**: `data/topic_map.yml` maps plain-English topics (from `topics_domains_fields.txt`) to the underlying tag vocabulary, so you track "machine learning" or "industrial and systems engineering" instead of memorizing acronyms. You can also track specific conferences by name directly in `watchlist.yml`.
 - **Multiple deadlines per conference**: each conference-year record carries a list of typed deadlines (abstract, paper/submission, notification, registration, camera-ready, rebuttal windows, etc.), not just one. The list view shows the nearest upcoming one with the rest expandable below it; the calendar shows every one, dimming any that have already passed.
@@ -30,6 +31,7 @@ data/seed_conferences.yml    curated IE/OR/simulation conferences + manual score
 data/topic_map.yml           topic -> tag/seed_id mapping
 data/changelog.jsonl         append-only structured change log
 data/acm_deadlines_cache.json last successful ACM deadline snapshot (fallback cache)
+data/easychair_deadlines_cache.json last successful EasyChair CFP snapshot (fallback cache)
 watchlist.yml                your topics + specific conferences to track
 scripts/pipeline.py          run the whole thing: fetch -> merge -> score -> diff -> write
 docs/                        GitHub Pages site root (index.html, calendar-*.ics, conferences.json)
