@@ -784,3 +784,6 @@
 {"timestamp": "2026-12-11T13:10:21.507846+00:00", "event": "deadline_changed", "conference_id": "easychair-iccms-2027-2027", "conference": "ICCMS 2027 2027", "deadline_type": "paper", "old": "2026-12-10T23:59:59+00:00", "new": "2027-01-25T23:59:59+00:00"}
 {"timestamp": "2026-12-11T13:10:21.507846+00:00", "event": "removed", "conference_id": "easychair-icbbe-27-2027", "conference": "ICBBE 27 2027"}
 {"timestamp": "2026-12-11T13:10:21.507846+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2026-12-12T13:08:37.501909+00:00", "event": "removed", "conference_id": "easychair-aviose-27-2027", "conference": "AvioSE'27 2027"}
+{"timestamp": "2026-12-12T13:08:37.501909+00:00", "event": "removed", "conference_id": "easychair-camos-2027-2027", "conference": "CAMoS 2027 2027"}
+{"timestamp": "2026-12-12T13:08:37.501909+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}

@@ -227,16 +227,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
 LOCATION:Dublin\, Ireland
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:AvioSE'27 2027 — submission deadline (EasyChair)
-DTSTART:20261209T235959Z
-DTEND:20261209T235959Z
-DTSTAMP:20261209T235959Z
-UID:easychair-aviose-27-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/AvioSE27\nReputatio
- n score: 21/100
-LOCATION:Dortmund\, Germany
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ICA India 2027 2027 — submission deadline (EasyChair)
 DTSTART:20261210T235959Z
 DTEND:20261210T235959Z
@@ -3473,16 +3463,6 @@ UID:easychair-viperc-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/VIPERC2027\nReputat
  ion score: 21/100\nTopics: computer science
 LOCATION:Pescara\, Italy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CAMoS 2027 2027 — submission deadline (EasyChair)
-DTSTART:20270315T235959Z
-DTEND:20270315T235959Z
-DTSTAMP:20270315T235959Z
-UID:easychair-camos-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/camos2027\nReputati
- on score: 21/100
-LOCATION:Split\, Croatia
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TARK 2027 2027 — submission deadline (EasyChair)

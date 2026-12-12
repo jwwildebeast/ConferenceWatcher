@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2026-12-12T13:08:37.501909+00:00",
+    "event": "seed_page_changed",
+    "conference_id": "ieee-case",
+    "conference": "IEEE CASE",
+    "url": "https://2026.ieeecase.org/",
+    "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"
+  },
+  {
+    "timestamp": "2026-12-12T13:08:37.501909+00:00",
+    "event": "removed",
+    "conference_id": "easychair-camos-2027-2027",
+    "conference": "CAMoS 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-12T13:08:37.501909+00:00",
+    "event": "removed",
+    "conference_id": "easychair-aviose-27-2027",
+    "conference": "AvioSE'27 2027"
+  },
+  {
     "timestamp": "2026-12-11T13:10:21.507846+00:00",
     "event": "seed_page_changed",
     "conference_id": "ieee-case",
@@ -1212,23 +1232,5 @@
     "event": "added",
     "conference_id": "easychair-reqai-27-2027",
     "conference": "REQAI'27 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-i3d-27-2027",
-    "conference": "I3D '27 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-safe-ml-2027-2027",
-    "conference": "SAFE-ML 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-apacchrie-2027-youth-2027",
-    "conference": "APacCHRIE 2027 Youth 2027"
   }
 ]

@@ -1127,51 +1127,6 @@
     ]
   },
   {
-    "id": "easychair-aviose-27-2027",
-    "title": "AvioSE'27",
-    "full_name": "Workshop on Avionics Systems and Software Engineering 2027",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/AvioSE27",
-    "place": "Dortmund, Germany",
-    "date": {
-      "start": "2027-02-22",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-09T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "artificial-intelligence",
-      "avionics-platforms-and-technologies",
-      "development-and-software-technologies",
-      "quality-assurance-safety-and-security"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-09 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
     "id": "easychair-ica-india-2027-2027",
     "title": "ICA India 2027",
     "full_name": "Rethinking Communication in Regional Media: Platformisation, Labour, and Digital Publics",
@@ -15831,50 +15786,6 @@
     "topics": [
       "computer science"
     ]
-  },
-  {
-    "id": "easychair-camos-2027-2027",
-    "title": "CAMoS 2027",
-    "full_name": "International Conference on Connectivity, Automation and Mobile Systems",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/camos2027",
-    "place": "Split, Croatia",
-    "date": {
-      "start": "2027-08-02",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2027-03-15T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "automation",
-      "connectivity",
-      "mobility"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2027-03-15 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
   },
   {
     "id": "easychair-tark-2027-2027",

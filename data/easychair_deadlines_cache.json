@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T13:10:19.195363+00:00",
+  "fetched_at": "2026-12-12T13:08:32.057592+00:00",
   "records": [
     {
       "id": "easychair-acm-capwic-2027-2027",
@@ -8631,39 +8631,6 @@
       "note": "From EasyChair Smart CFP (2026-11-15 submission deadline)."
     },
     {
-      "id": "easychair-aide26-2026",
-      "title": "AIDE26",
-      "full_name": "Digital Education in India: Towards Inclusive and Responsible Digital/AI Ecosystem",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/AIDE26",
-      "place": "Kalapet, Puducherry, India",
-      "date": {
-        "start": "2026-11-11",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-11-05T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "ai-and-inclusive-education",
-        "ai-ethics-&-governance",
-        "ai-in-education",
-        "epistemic-inequalities-in-knowledge-production"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-11-05 submission deadline)."
-    },
-    {
       "id": "easychair-fscd-2027-2027",
       "title": "FSCD 2027",
       "full_name": "12th International Conference on Formal Structures for Computation and Deduction",
@@ -10763,38 +10730,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-11-27 submission deadline)."
-    },
-    {
-      "id": "easychair-camos-2027-2027",
-      "title": "CAMoS 2027",
-      "full_name": "International Conference on Connectivity, Automation and Mobile Systems",
-      "year": 2027,
-      "link": "https://easychair.org/cfp/camos2027",
-      "place": "Split, Croatia",
-      "date": {
-        "start": "2027-08-02",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2027-03-15T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "automation",
-        "connectivity",
-        "mobility"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2027-03-15 submission deadline)."
     },
     {
       "id": "easychair-icps26-2026",
@@ -15511,39 +15446,6 @@
       "note": "From EasyChair Smart CFP (2027-03-05 submission deadline)."
     },
     {
-      "id": "easychair-acirconf-2026-2026",
-      "title": "ACIRConf-2026",
-      "full_name": "ACIR Interdisciplinary Conference 2026",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ACIRConf2026",
-      "place": "Indianapolis, Indiana, United States",
-      "date": {
-        "start": "2026-11-12",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-09-15T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "cross-disciplinary-intersections",
-        "humanities-&-public-life",
-        "innovation-entrepreneurship-and-social-impact",
-        "stem-society-&-public-interest"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-09-15 submission deadline)."
-    },
-    {
       "id": "easychair-evomusart-2027-2027",
       "title": "EvoMusArt 2027",
       "full_name": "16th International Conference on Artificial Intelligence in Music, Sound, Art and Design",
@@ -17798,38 +17700,6 @@
       "note": "From EasyChair Smart CFP (2026-11-11 submission deadline)."
     },
     {
-      "id": "easychair-saphe2026-2026",
-      "title": "SAPHE2026",
-      "full_name": "SAPHE 2026",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/SAPHE2026",
-      "place": "Johannesburg, South Africa",
-      "date": {
-        "start": "2026-11-11",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-08-14T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "community-engagement",
-        "research-and-innovation",
-        "teaching-and-learning"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-08-14 submission deadline)."
-    },
-    {
       "id": "easychair-ucc-2026-2026",
       "title": "UCC 2026",
       "full_name": "19th IEEE/ACM International Conference on Utility and Cloud Computing",
@@ -19354,38 +19224,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-10-15 submission deadline)."
-    },
-    {
-      "id": "easychair-nordsec-26-2026",
-      "title": "Nordsec'26",
-      "full_name": "31st Nordic Conference on Secure IT Systems",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/nordsec26",
-      "place": "Aarhus, Denmark",
-      "date": {
-        "start": "2026-11-11",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-08-17T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "agentic-ai",
-        "privacy",
-        "security"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-08-17 submission deadline)."
     },
     {
       "id": "easychair-ictdse2026-2026",
@@ -21838,39 +21676,6 @@
       "note": "From EasyChair Smart CFP (2026-10-15 submission deadline)."
     },
     {
-      "id": "easychair-hais2026-2026",
-      "title": "HAIS2026",
-      "full_name": "2026 Heartland AI Symposium",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/HAIS-2026",
-      "place": "Manhattan, Kansas, United States",
-      "date": {
-        "start": "2026-11-10",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-07-01T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "ai-in-society",
-        "ai-in-the-disciplines",
-        "ai-literacy-and-workshops",
-        "artificial-intelligence"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-07-01 submission deadline)."
-    },
-    {
       "id": "easychair-nlp4call-2026-2026",
       "title": "NLP4CALL-2026",
       "full_name": "Natural Language Processing for Computer-Assisted language Learning",
@@ -22638,39 +22443,6 @@
       "note": "From EasyChair Smart CFP (2026-07-15 submission deadline)."
     },
     {
-      "id": "easychair-hw-haii2026-2026",
-      "title": "HW&HAII2026",
-      "full_name": "Workshop on Health, Wellbeing and Human-AI Interaction",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/HWHAII2026",
-      "place": "Brussels, Belgium",
-      "date": {
-        "start": "2026-07-06",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-05-11T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "ai",
-        "hci",
-        "health-and-wellbeing",
-        "human-ai-interaction"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-05-11 submission deadline)."
-    },
-    {
       "id": "easychair-csps-2026-2026",
       "title": "CSPS 2026",
       "full_name": "2026 the 13th International Conference on Communications, Signal Processing, and Systems",
@@ -22768,36 +22540,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-10-15 submission deadline)."
-    },
-    {
-      "id": "easychair-acter26-2026",
-      "title": "ACTER26",
-      "full_name": "CTE Research and Professional Development Conference",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ACTER26",
-      "place": "San Marcos, Texas, United States",
-      "date": {
-        "start": "2026-11-10",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-07-19T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "computer-science"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-07-19 submission deadline)."
     },
     {
       "id": "easychair-icl2027-2027",
@@ -23473,39 +23215,6 @@
       "note": "From EasyChair Smart CFP (2026-10-01 submission deadline)."
     },
     {
-      "id": "easychair-ropec26-2026",
-      "title": "ropec26",
-      "full_name": "2026 IEEE Autumn Meeting on Power, Electronics and Computing",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ropec26",
-      "place": "Morelia, Mexico",
-      "date": {
-        "start": "2026-11-09",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-07-06T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "computer-science",
-        "computing",
-        "electronics",
-        "power-systems"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-07-06 submission deadline)."
-    },
-    {
       "id": "easychair-ais2026-2026",
       "title": "AIS2026",
       "full_name": "The 12th International Artificial Intelligence Symposium",
@@ -23567,39 +23276,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-06-01 submission deadline)."
-    },
-    {
-      "id": "easychair-cascon-2026-2026",
-      "title": "CASCON 2026",
-      "full_name": "36th IEEE International Conference on Collaborative Advances in Software and Computing",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/cascon-2026",
-      "place": "Toronto, Canada",
-      "date": {
-        "start": "2026-11-09",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-06-29T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "cybersecurity-and-fintech",
-        "intelligent-systems-and-generative-ai",
-        "quantum-computing",
-        "software-systems-and-infrastructure"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-06-29 submission deadline)."
     },
     {
       "id": "easychair-icsise-2026-2026",
@@ -27002,39 +26678,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-10-30 submission deadline)."
-    },
-    {
-      "id": "easychair-apcc-2026-2026",
-      "title": "APCC 2026",
-      "full_name": "The 31st Asia-Pacific Conference on Communications",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/APCC2026",
-      "place": "Xi'an, China",
-      "date": {
-        "start": "2026-11-10",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-09-20T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "emerging-technologies",
-        "networking",
-        "signal-processing",
-        "wireless-communications"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-09-20 submission deadline)."
     },
     {
       "id": "easychair-odysseus-2027-2027",
