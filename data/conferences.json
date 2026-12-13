@@ -1127,338 +1127,6 @@
     ]
   },
   {
-    "id": "easychair-ica-india-2027-2027",
-    "title": "ICA India 2027",
-    "full_name": "Rethinking Communication in Regional Media: Platformisation, Labour, and Digital Publics",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/icaindia2027",
-    "place": "Bengaluru, India",
-    "date": {
-      "start": "2027-01-21",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-10T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "computer-science"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-10 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": [
-      "computer science"
-    ]
-  },
-  {
-    "id": "easychair-micetc-26-1-2026",
-    "title": "MICETC-26-1",
-    "full_name": "3rd MiTE International Conference on Evolving Technologies in Computing",
-    "year": 2026,
-    "link": "https://easychair.org/cfp/MICETC-26-1",
-    "place": "Karachi, Pakistan",
-    "date": {
-      "start": "2026-12-18",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-10T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "artificial-intelligence",
-      "cloud-computing",
-      "cybersecurity",
-      "information-systems"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-10 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": [
-      "computer science",
-      "big data"
-    ]
-  },
-  {
-    "id": "easychair-ccfl-2027-2027",
-    "title": "CCFL 2027",
-    "full_name": "Contemporary Challenges and the Future of Law: Artificial Intelligence, Technology, and Cybersecurity",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/CCFL2027",
-    "place": "Al Khobar, Saudi Arabia",
-    "date": {
-      "start": "2027-02-02",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-10T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "ai-governance-and-regulation",
-      "cybersecurity-law-compliance",
-      "data-protection-privacy",
-      "digital-security-and-cybercrime"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-10 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-scsn27-ai-2027",
-    "title": "SCSN27-AI",
-    "full_name": "15th International Workshop on Semantic Computing and AI for Social Networks and Organizational Knowledge - From User Information to Collective Intelligence in the Age of AI Agents",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/SCSN-AI27",
-    "place": "Laguna Hills, California, United States",
-    "date": {
-      "start": "2027-02-01",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-10T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "artificial-intelligence",
-      "data-mining",
-      "machine-learning",
-      "social-networks"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-10 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": [
-      "computer science",
-      "machine learning",
-      "big data",
-      "neural networks",
-      "transformer models",
-      "multi-modal models"
-    ]
-  },
-  {
-    "id": "easychair-irret-2027-2027",
-    "title": "IRRET-2027",
-    "full_name": "7th International Conference on Innovative Research in Renewable Energy Technologies",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/IRRET-2027",
-    "place": "Malda, India",
-    "date": {
-      "start": "2027-02-21",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-10T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "antenna",
-      "electronic-device",
-      "energy-technologies",
-      "material-science"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-10 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-spra-2027-2027",
-    "title": "SPRA 2027",
-    "full_name": "7th Symposium on Pattern Recognition and Applications",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/SPRA2027",
-    "place": "Tokyo, Japan",
-    "date": {
-      "start": "2027-03-03",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-10T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "computer-vision",
-      "image-analysis",
-      "machine-learning",
-      "video-processing"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-10 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": [
-      "computer science",
-      "machine learning",
-      "neural networks",
-      "transformer models",
-      "multi-modal models"
-    ]
-  },
-  {
-    "id": "easychair-icigp2027-2027",
-    "title": "ICIGP2027",
-    "full_name": "2027 10th International Conference on Image and Graphics Processing",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/ICIGP2027",
-    "place": "Shenzhen, China",
-    "date": {
-      "start": "2027-01-15",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-10T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "computer-graphics",
-      "image-processing",
-      "interface-design",
-      "pattern-recognition"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-10 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": [
-      "computer science"
-    ]
-  },
-  {
     "id": "easychair-ws-t-2027-2027",
     "title": "WS&T-2027",
     "full_name": "RAeS Weapons Systems & Technology Conference: Long Range Attack",
@@ -1679,51 +1347,6 @@
     "rankings": {},
     "hindex": null,
     "note": "From EasyChair Smart CFP (2026-12-11 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-engineering-advances-2026-2026",
-    "title": "Engineering Advances 2026",
-    "full_name": "Engineering Advances 2026: Third International Conference",
-    "year": 2026,
-    "link": "https://easychair.org/cfp/engineeringadvances2026",
-    "place": "Loni, Ahilyanagar, India",
-    "date": {
-      "start": "2026-12-30",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-12T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "computer-engineering",
-      "energy",
-      "engineering",
-      "materials"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-12 submission deadline).",
     "reputation": {
       "score": 21,
       "basis": "computed",
@@ -3325,6 +2948,51 @@
       "geogame-design-technology-and-evaluation",
       "geogames-across-application-areas",
       "geogames-cultural-heritage-and-place"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2026-12-20 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": []
+  },
+  {
+    "id": "easychair-engineering-advances-2026-2026",
+    "title": "Engineering Advances 2026",
+    "full_name": "Engineering Advances 2026: Third International Conference",
+    "year": 2026,
+    "link": "https://easychair.org/cfp/engineeringadvances2026",
+    "place": "Loni, Ahilyanagar, India",
+    "date": {
+      "start": "2026-12-30",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2026-12-20T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-engineering",
+      "energy",
+      "engineering",
+      "materials"
     ],
     "sources": [
       "easychair-smart-cfp"

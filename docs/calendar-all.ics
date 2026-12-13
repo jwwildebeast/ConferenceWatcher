@@ -227,78 +227,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
 LOCATION:Dublin\, Ireland
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ICA India 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261210T235959Z
-DTEND:20261210T235959Z
-DTSTAMP:20261210T235959Z
-UID:easychair-ica-india-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/icaindia2027\nReput
- ation score: 21/100\nTopics: computer science
-LOCATION:Bengaluru\, India
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MICETC-26-1 2026 — submission deadline (EasyChair)
-DTSTART:20261210T235959Z
-DTEND:20261210T235959Z
-DTSTAMP:20261210T235959Z
-UID:easychair-micetc-26-1-2026-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/MICETC-26-1\nReputa
- tion score: 21/100\nTopics: computer science\, big data
-LOCATION:Karachi\, Pakistan
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CCFL 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261210T235959Z
-DTEND:20261210T235959Z
-DTSTAMP:20261210T235959Z
-UID:easychair-ccfl-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/CCFL2027\nReputatio
- n score: 21/100
-LOCATION:Al Khobar\, Saudi Arabia
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SCSN27-AI 2027 — submission deadline (EasyChair)
-DTSTART:20261210T235959Z
-DTEND:20261210T235959Z
-DTSTAMP:20261210T235959Z
-UID:easychair-scsn27-ai-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/SCSN-AI27\nReputati
- on score: 21/100\nTopics: computer science\, machine learning\, big data\,
-  neural networks\, transformer models\, multi-modal models
-LOCATION:Laguna Hills\, California\, United States
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:IRRET-2027 2027 — submission deadline (EasyChair)
-DTSTART:20261210T235959Z
-DTEND:20261210T235959Z
-DTSTAMP:20261210T235959Z
-UID:easychair-irret-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/IRRET-2027\nReputat
- ion score: 21/100
-LOCATION:Malda\, India
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SPRA 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261210T235959Z
-DTEND:20261210T235959Z
-DTSTAMP:20261210T235959Z
-UID:easychair-spra-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/SPRA2027\nReputatio
- n score: 21/100\nTopics: computer science\, machine learning\, neural netw
- orks\, transformer models\, multi-modal models
-LOCATION:Tokyo\, Japan
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICIGP2027 2027 — submission deadline (EasyChair)
-DTSTART:20261210T235959Z
-DTEND:20261210T235959Z
-DTSTAMP:20261210T235959Z
-UID:easychair-icigp2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICIGP2027\nReputati
- on score: 21/100\nTopics: computer science
-LOCATION:Shenzhen\, China
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:WS&T-2027 2027 — submission deadline (EasyChair)
 DTSTART:20261211T235959Z
 DTEND:20261211T235959Z
@@ -350,16 +278,6 @@ UID:easychair-ocwic-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/ocwic2027\nReputati
  on score: 21/100
 LOCATION:Huron\, Ohio\, United States
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Engineering Advances 2026 2026 — submission deadline (EasyChair)
-DTSTART:20261212T235959Z
-DTEND:20261212T235959Z
-DTSTAMP:20261212T235959Z
-UID:easychair-engineering-advances-2026-2026-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/engineeringadvances
- 2026\nReputation score: 21/100
-LOCATION:Loni\, Ahilyanagar\, India
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ICSUF 2027 2027 — submission deadline (EasyChair)
@@ -719,6 +637,16 @@ UID:easychair-4ggs-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/4GGS\nReputation sc
  ore: 21/100
 LOCATION:Goiás\, Brazil
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Engineering Advances 2026 2026 — submission deadline (EasyChair)
+DTSTART:20261220T235959Z
+DTEND:20261220T235959Z
+DTSTAMP:20261220T235959Z
+UID:easychair-engineering-advances-2026-2026-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/engineeringadvances
+ 2026\nReputation score: 21/100
+LOCATION:Loni\, Ahilyanagar\, India
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AIMCE'27 2027 — submission deadline (EasyChair)

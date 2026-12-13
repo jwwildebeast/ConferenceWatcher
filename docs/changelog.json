@@ -1,5 +1,64 @@
 [
   {
+    "timestamp": "2026-12-13T13:08:17.872517+00:00",
+    "event": "seed_page_changed",
+    "conference_id": "ieee-case",
+    "conference": "IEEE CASE",
+    "url": "https://2026.ieeecase.org/",
+    "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"
+  },
+  {
+    "timestamp": "2026-12-13T13:08:17.872517+00:00",
+    "event": "removed",
+    "conference_id": "easychair-icigp2027-2027",
+    "conference": "ICIGP2027 2027"
+  },
+  {
+    "timestamp": "2026-12-13T13:08:17.872517+00:00",
+    "event": "removed",
+    "conference_id": "easychair-spra-2027-2027",
+    "conference": "SPRA 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-13T13:08:17.872517+00:00",
+    "event": "removed",
+    "conference_id": "easychair-irret-2027-2027",
+    "conference": "IRRET-2027 2027"
+  },
+  {
+    "timestamp": "2026-12-13T13:08:17.872517+00:00",
+    "event": "removed",
+    "conference_id": "easychair-scsn27-ai-2027",
+    "conference": "SCSN27-AI 2027"
+  },
+  {
+    "timestamp": "2026-12-13T13:08:17.872517+00:00",
+    "event": "removed",
+    "conference_id": "easychair-ccfl-2027-2027",
+    "conference": "CCFL 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-13T13:08:17.872517+00:00",
+    "event": "removed",
+    "conference_id": "easychair-micetc-26-1-2026",
+    "conference": "MICETC-26-1 2026"
+  },
+  {
+    "timestamp": "2026-12-13T13:08:17.872517+00:00",
+    "event": "removed",
+    "conference_id": "easychair-ica-india-2027-2027",
+    "conference": "ICA India 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-13T13:08:17.872517+00:00",
+    "event": "deadline_changed",
+    "conference_id": "easychair-engineering-advances-2026-2026",
+    "conference": "Engineering Advances 2026 2026",
+    "deadline_type": "paper",
+    "old": "2026-12-12T23:59:59+00:00",
+    "new": "2026-12-20T23:59:59+00:00"
+  },
+  {
     "timestamp": "2026-12-12T13:08:37.501909+00:00",
     "event": "seed_page_changed",
     "conference_id": "ieee-case",
@@ -1178,59 +1237,5 @@
     "event": "added",
     "conference_id": "easychair-gd2027-2027",
     "conference": "GD2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-icsip-2027-2027",
-    "conference": "ICSIP 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-conferencia-internacional-ascolfa-2027-2027",
-    "conference": "CONFERENCIA INTERNACIONAL ASCOLFA 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-axis-2027-2027",
-    "conference": "AXIS 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "acm-sacmat-2027",
-    "conference": "SACMAT 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "acm-podc-2027",
-    "conference": "PODC 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-casaxr-2027-2027",
-    "conference": "CASAXR 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-coordination27-2027",
-    "conference": "Coordination27 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-secute-2027-2027",
-    "conference": "SECUTE 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-reqai-27-2027",
-    "conference": "REQAI'27 2027"
   }
 ]
