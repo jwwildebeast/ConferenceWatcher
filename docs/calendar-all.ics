@@ -227,59 +227,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
 LOCATION:Dublin\, Ireland
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:WS&T-2027 2027 — submission deadline (EasyChair)
-DTSTART:20261211T235959Z
-DTEND:20261211T235959Z
-DTSTAMP:20261211T235959Z
-UID:easychair-ws-t-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/raesweaponsystemsan
- dtechnology2027\nReputation score: 21/100\nTopics: computer science
-LOCATION:London\, UK
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:IXPUG Workshop at HPC Asia 2027 2027 — submission deadline (Easy
- Chair)
-DTSTART:20261211T235959Z
-DTEND:20261211T235959Z
-DTSTAMP:20261211T235959Z
-UID:easychair-ixpug-workshop-at-hpc-asia-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ixpugworkshopathpca
- sia2027\nReputation score: 21/100\nTopics: computer science\, machine lear
- ning\, neural networks\, transformer models\, multi-modal models
-LOCATION:Seoul\, South Korea
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CAIR 2027 2026 — submission deadline (EasyChair)
-DTSTART:20261211T235959Z
-DTEND:20261211T235959Z
-DTSTAMP:20261211T235959Z
-UID:easychair-cair-2027-2026-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/cair2027\nReputatio
- n score: 21/100
-LOCATION:Lisbon\, Portugal
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ATLAS 2026 2026 — submission deadline (EasyChair)
-DTSTART:20261211T235959Z
-DTEND:20261211T235959Z
-DTSTAMP:20261211T235959Z
-UID:easychair-atlas-2026-2026-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ATLAS-2026\nReputat
- ion score: 21/100\nTopics: computer science\, machine learning\, neural ne
- tworks\, transformer models\, multi-modal models
-LOCATION:Seoul\, South Korea
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:OCWiC 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261211T235959Z
-DTEND:20261211T235959Z
-DTSTAMP:20261211T235959Z
-UID:easychair-ocwic-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ocwic2027\nReputati
- on score: 21/100
-LOCATION:Huron\, Ohio\, United States
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ICSUF 2027 2027 — submission deadline (EasyChair)
 DTSTART:20261213T235959Z
 DTEND:20261213T235959Z
@@ -300,6 +247,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/MixHAI-XR2027\nRepu
 LOCATION:Helsinki\, Finland
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:CAIR 2027 2026 — submission deadline (EasyChair)
+DTSTART:20261214T235959Z
+DTEND:20261214T235959Z
+DTSTAMP:20261214T235959Z
+UID:easychair-cair-2027-2026-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/cair2027\nReputatio
+ n score: 21/100
+LOCATION:Lisbon\, Portugal
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:VIMPL 2027 2027 — submission deadline (EasyChair)
 DTSTART:20261214T235959Z
 DTEND:20261214T235959Z
@@ -317,6 +274,16 @@ DTSTAMP:20261215T235959Z
 UID:acm-websci-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://websci27.webscience.org\nReputation s
  core: 21/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SDI2027 2026 — submission deadline (EasyChair)
+DTSTART:20261215T235959Z
+DTEND:20261215T235959Z
+DTSTAMP:20261215T235959Z
+UID:easychair-sdi2027-2026-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/SDI2027\nReputation
+  score: 21/100\nTopics: computer science
+LOCATION:Laguna Hills\, California\, United States
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:IFIP SEC 2027 2027 — submission deadline (EasyChair)
@@ -569,6 +536,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/norma2027\nReputati
 LOCATION:Tallinn\, Estonia
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Emp.Meth. 26/27 2027 — submission deadline (EasyChair)
+DTSTART:20261218T235959Z
+DTEND:20261218T235959Z
+DTSTAMP:20261218T235959Z
+UID:easychair-emp-meth-26-27-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/empmeth2627\nReputa
+ tion score: 21/100
+LOCATION:Mönchengladbach\, Germany
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:IN2COP2027 2027 — submission deadline (EasyChair)
 DTSTART:20261218T235959Z
 DTEND:20261218T235959Z
@@ -597,16 +574,6 @@ UID:easychair-iccabs-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/ICCABS2027\nReputat
  ion score: 21/100
 LOCATION:Philadelphia\, Pennsylvania\, United States
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SHO 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261218T235959Z
-DTEND:20261218T235959Z
-DTSTAMP:20261218T235959Z
-UID:easychair-sho-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/SHO2027\nReputation
-  score: 21/100
-LOCATION:Porto\, Portugal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SCCS2027 2027 — submission deadline (EasyChair)
@@ -767,6 +734,26 @@ UID:easychair-viicpsp-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/VIICPSP_2027\nReput
  ation score: 21/100
 LOCATION:San Juan\, Puerto Rico
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FMF-AI 2027 2027 — submission deadline (EasyChair)
+DTSTART:20261222T235959Z
+DTEND:20261222T235959Z
+DTSTAMP:20261222T235959Z
+UID:easychair-fmf-ai-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/fmfai-2027\nReputat
+ ion score: 21/100
+LOCATION:Eger\, Hungary
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WISTP 2027 2027 — submission deadline (EasyChair)
+DTSTART:20261223T235959Z
+DTEND:20261223T235959Z
+DTSTAMP:20261223T235959Z
+UID:easychair-wistp-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/WISTP2027\nReputati
+ on score: 21/100
+LOCATION:Djerba\, Tunisia
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:EMC2 2027 — submission deadline (EasyChair)
@@ -970,6 +957,26 @@ UID:easychair-icccs2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/ICCCS2027\nReputati
  on score: 21/100
 LOCATION:Shenzhen\, China
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ICAMS 2027 2027 — submission deadline (EasyChair)
+DTSTART:20261231T235959Z
+DTEND:20261231T235959Z
+DTSTAMP:20261231T235959Z
+UID:easychair-icams-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/icams2027\nReputati
+ on score: 21/100
+LOCATION:Ahilyanagar\, India
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PsyCon 2027 2027 — submission deadline (EasyChair)
+DTSTART:20261231T235959Z
+DTEND:20261231T235959Z
+DTSTAMP:20261231T235959Z
+UID:easychair-psycon-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/PsyCon2027\nReputat
+ ion score: 21/100
+LOCATION:Pune\, India
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:automation 2027 2027 — submission deadline (EasyChair)
@@ -1264,6 +1271,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/ICCAE-27\nReputatio
 LOCATION:Melbourne\, Australia
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:NOA2027 2027 — submission deadline (EasyChair)
+DTSTART:20270104T235959Z
+DTEND:20270104T235959Z
+DTSTAMP:20270104T235959Z
+UID:easychair-noa2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/noa2027\nReputation
+  score: 21/100\nTopics: computer science
+LOCATION:Bergen\, Norway
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:MEA'27 2027 — submission deadline (EasyChair)
 DTSTART:20270104T235959Z
 DTEND:20270104T235959Z
@@ -1375,6 +1392,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/ciredii2027\nReputa
 LOCATION:Colima\, Mexico
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:doors 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270110T235959Z
+DTEND:20270110T235959Z
+DTSTAMP:20270110T235959Z
+UID:easychair-doors-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/doors2027\nReputati
+ on score: 21/100
+LOCATION:Zhytomyr\, Ukraine
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:EEMS 2027 2027 — submission deadline (EasyChair)
 DTSTART:20270110T235959Z
 DTEND:20270110T235959Z
@@ -1393,6 +1420,16 @@ UID:easychair-bis-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/bis2027\nReputation
   score: 21/100\nTopics: computer science\, big data
 LOCATION:Poznań\, Poland
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SHO 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270110T235959Z
+DTEND:20270110T235959Z
+DTSTAMP:20270110T235959Z
+UID:easychair-sho-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/SHO2027\nReputation
+  score: 21/100
+LOCATION:Porto\, Portugal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CCAI2027 2027 — submission deadline (EasyChair)
@@ -1423,6 +1460,17 @@ UID:easychair-iciet-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/ICIET2027\nReputati
  on score: 21/100
 LOCATION:Osaka\, Japan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SPRA 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270110T235959Z
+DTEND:20270110T235959Z
+DTSTAMP:20270110T235959Z
+UID:easychair-spra-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/SPRA2027\nReputatio
+ n score: 21/100\nTopics: computer science\, machine learning\, neural netw
+ orks\, transformer models\, multi-modal models
+LOCATION:Tokyo\, Japan
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DFC Americas 2027 2027 — submission deadline (EasyChair)
@@ -1463,6 +1511,16 @@ UID:easychair-patentsemtech2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/PatentSemTech2027\n
  Reputation score: 21/100\nTopics: computer science
 LOCATION:Southampton\, UK
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SMSIF2027 2027 — submission deadline (EasyChair)
+DTSTART:20270115T235959Z
+DTEND:20270115T235959Z
+DTSTAMP:20270115T235959Z
+UID:easychair-smsif2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/xx123\nReputation s
+ core: 21/100
+LOCATION:Kashipur\, Udham Singh Nagar\, India
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CIMEGS-IC 2027 2027 — submission deadline (EasyChair)
@@ -1699,6 +1757,16 @@ DESCRIPTION:Conference site: http://ieeecec.org\nReputation score: 46/100
 LOCATION:Edinburgh\, United Kingdom
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:EvolveIR 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270117T235959Z
+DTEND:20270117T235959Z
+DTSTAMP:20270117T235959Z
+UID:easychair-evolveir-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/EvolveIR-2027\nRepu
+ tation score: 21/100
+LOCATION:UK
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:MAgiCS2027 2027 — submission deadline (EasyChair)
 DTSTART:20270117T235959Z
 DTEND:20270117T235959Z
@@ -1778,6 +1846,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/cibse-2027\nReputat
  ion score: 21/100\nTopics: computer science\, software development and arc
  hitecture
 LOCATION:Vina del Mar\, Chile
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CEE2027 2027 — submission deadline (EasyChair)
+DTSTART:20270120T235959Z
+DTEND:20270120T235959Z
+DTSTAMP:20270120T235959Z
+UID:easychair-cee2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/CEE-2027\nReputatio
+ n score: 21/100\nTopics: computer science
+LOCATION:Algiers\, Algeria
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shodh Shikhar 2027 2027 — submission deadline (EasyChair)
@@ -1930,6 +2008,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/ARITH2027\nReputati
 LOCATION:Nanjing\, China
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:CLaRAMAS-2027 2027 — submission deadline (EasyChair)
+DTSTART:20270124T235959Z
+DTEND:20270124T235959Z
+DTSTAMP:20270124T235959Z
+UID:easychair-claramas-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/CLaRAMAS-2027\nRepu
+ tation score: 21/100
+LOCATION:Hanoi\, Viet Nam
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:IHFW2027 2027 — submission deadline (EasyChair)
 DTSTART:20270124T235959Z
 DTEND:20270124T235959Z
@@ -1998,6 +2086,26 @@ UID:easychair-icet-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/ICET2027\nReputatio
  n score: 21/100\nTopics: computer science\, neural networks
 LOCATION:Chengdu\, China
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:IVPAI 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270126T235959Z
+DTEND:20270126T235959Z
+DTSTAMP:20270126T235959Z
+UID:easychair-ivpai-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/IVPAI2027\nReputati
+ on score: 21/100
+LOCATION:Singapore\, Singapore
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SMAM 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270126T235959Z
+DTEND:20270126T235959Z
+DTSTAMP:20270126T235959Z
+UID:easychair-smam-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/SMAM2027\nReputatio
+ n score: 21/100
+LOCATION:Kuala Lumpur\, Malaysia
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ECoH-CONF4 2027 — submission deadline (EasyChair)
@@ -2268,6 +2376,27 @@ DESCRIPTION:Conference site: https://sigops.org/s/conferences/hotos/2027/
  \nReputation score: 21/100\nTopics: computer science
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SoSy 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270201T235959Z
+DTEND:20270201T235959Z
+DTSTAMP:20270201T235959Z
+UID:easychair-sosy-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/SoSy2027\nReputatio
+ n score: 21/100
+LOCATION:St.Gallen\, Switzerland
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AI & EL/PL 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270201T235959Z
+DTEND:20270201T235959Z
+DTSTAMP:20270201T235959Z
+UID:easychair-ai-el-pl-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/aielpl2027\nReputat
+ ion score: 21/100\nTopics: computer science\, large language models\, neur
+ al networks\, transformer models\, multi-modal models
+LOCATION:Barcelona\, Spain
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:TITE–1 2027 — submission deadline (EasyChair)
 DTSTART:20270201T235959Z
 DTEND:20270201T235959Z
@@ -2408,6 +2537,17 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/APacCHRIE2027Youth
 LOCATION:Macao SAR\, China
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:NICOInt2027 2027 — submission deadline (EasyChair)
+DTSTART:20270203T235959Z
+DTEND:20270203T235959Z
+DTSTAMP:20270203T235959Z
+UID:easychair-nicoint2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/NICOInt2027\nReputa
+ tion score: 21/100\nTopics: computer science\, neural networks\, multi-mod
+ al models
+LOCATION:Iizuka\, Japan
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SAFE-ML 2027 2027 — submission deadline (EasyChair)
 DTSTART:20270204T235959Z
 DTEND:20270204T235959Z
@@ -2486,6 +2626,16 @@ DTSTAMP:20270205T235959Z
 UID:acm-sacmat-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: http://www.sacmat.org\nReputation score: 21/1
  00\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Horizons2027 2027 — submission deadline (EasyChair)
+DTSTART:20270205T235959Z
+DTEND:20270205T235959Z
+DTSTAMP:20270205T235959Z
+UID:easychair-horizons2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/horizons2027\nReput
+ ation score: 21/100\nTopics: computer science
+LOCATION:Bath\, UK
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AXIS 2027 2027 — submission deadline (EasyChair)
@@ -2630,6 +2780,16 @@ DESCRIPTION:Conference site: https://iss.acm.org/\nReputation score: 21/10
  0\nTopics: computer science
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:JFSMA 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270212T235959Z
+DTEND:20270212T235959Z
+DTSTAMP:20270212T235959Z
+UID:easychair-jfsma-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/jfsma2027\nReputati
+ on score: 21/100
+LOCATION:Montpellier\, France
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:RSSRAIL2027 2027 — submission deadline (EasyChair)
 DTSTART:20270212T235959Z
 DTEND:20270212T235959Z
@@ -2688,6 +2848,16 @@ DTSTAMP:20270215T235959Z
 UID:acm-ih-mmsec-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://www.ihmmsec.org/\nReputation score: 2
  1/100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ICMIST – 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270215T235959Z
+DTEND:20270215T235959Z
+DTSTAMP:20270215T235959Z
+UID:easychair-icmist-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/ICMIST-2027\nReputa
+ tion score: 21/100\nTopics: computer science
+LOCATION:Vapi\, India
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:IWOCA 2027 2027 — submission deadline (EasyChair)
@@ -2976,6 +3146,28 @@ UID:acm-ih-2027-paper@conferencewatcher
 DESCRIPTION:Reputation score: 21/100\nTopics: computer science
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ICCI 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270228T235959Z
+DTEND:20270228T235959Z
+DTSTAMP:20270228T235959Z
+UID:easychair-icci-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/ICCI2027\nReputatio
+ n score: 21/100\nTopics: computer science\, machine learning\, large langu
+ age models\, neural networks\, transformer models\, multi-modal models
+LOCATION:Chonburi\, Thailand
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GITT 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270228T235959Z
+DTEND:20270228T235959Z
+DTSTAMP:20270228T235959Z
+UID:easychair-gitt-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/gitt2027\nReputatio
+ n score: 21/100\nTopics: computer science\, large language models\, neural
+  networks\, transformer models\, multi-modal models
+LOCATION:Barcelona\, Spain
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SMT 2027 2027 — submission deadline (EasyChair)
 DTSTART:20270228T235959Z
 DTEND:20270228T235959Z
@@ -3094,6 +3286,27 @@ DTSTAMP:20270301T235959Z
 UID:acm-tei-2028-paper@conferencewatcher
 DESCRIPTION:Conference site: http://www.tei.acm.org\nReputation score: 21/
  100\nTopics: computer science
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EAI MobiCase 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270301T235959Z
+DTEND:20270301T235959Z
+DTSTAMP:20270301T235959Z
+UID:easychair-eai-mobicase-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/mobicase27\nReputat
+ ion score: 21/100
+LOCATION:Portland\, Maine\, United States
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SIYL 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270301T235959Z
+DTEND:20270301T235959Z
+DTSTAMP:20270301T235959Z
+UID:easychair-siyl-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/siyl2027\nReputatio
+ n score: 21/100\nTopics: computer science\, large language models\, neural
+  networks\, transformer models\, multi-modal models
+LOCATION:Barcelona\, Spain
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:EMISA 2027 2027 — submission deadline (EasyChair)
@@ -3352,6 +3565,17 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/bei_2027\nReputatio
 LOCATION:Vancouver\, Canada
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ICISS 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270315T235959Z
+DTEND:20270315T235959Z
+DTSTAMP:20270315T235959Z
+UID:easychair-iciss-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/ICISS2027\nReputati
+ on score: 21/100\nTopics: computer science\, machine learning\, neural net
+ works\, transformer models\, multi-modal models
+LOCATION:Paris\, France
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:PRAI 2027 2027 — submission deadline (EasyChair)
 DTSTART:20270315T235959Z
 DTEND:20270315T235959Z
@@ -3434,6 +3658,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/AI-HCD2027\nReputat
 LOCATION:SAP Labs Munich\, Garching near by Munich\, Germany
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:LOGIC 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270324T235959Z
+DTEND:20270324T235959Z
+DTSTAMP:20270324T235959Z
+UID:easychair-logic-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/LOGIC_2027\nReputat
+ ion score: 21/100
+LOCATION:Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:CCET 2027 2027 — submission deadline (EasyChair)
 DTSTART:20270325T235959Z
 DTEND:20270325T235959Z
@@ -3484,6 +3718,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/AIC2027\nReputation
 LOCATION:Valencia\, Spain
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ICEER 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270330T235959Z
+DTEND:20270330T235959Z
+DTSTAMP:20270330T235959Z
+UID:easychair-iceer-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/ICEER2027\nReputati
+ on score: 21/100
+LOCATION:Vienna\, Australia
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:AAAC 2027 2027 — submission deadline (EasyChair)
 DTSTART:20270330T235959Z
 DTEND:20270330T235959Z
@@ -3512,6 +3756,26 @@ UID:easychair-atigb2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/ATiGb2027\nReputati
  on score: 21/100\nTopics: computer science
 LOCATION:Danang\, Viet Nam
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:APF27 2027 — submission deadline (EasyChair)
+DTSTART:20270331T235959Z
+DTEND:20270331T235959Z
+DTSTAMP:20270331T235959Z
+UID:easychair-apf27-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/APF27\nReputation s
+ core: 21/100
+LOCATION:Tilburg\, Netherlands
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CTST 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270331T235959Z
+DTEND:20270331T235959Z
+DTSTAMP:20270331T235959Z
+UID:easychair-ctst-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/CTST2027\nReputatio
+ n score: 21/100
+LOCATION:Ho Chi Minh\, Viet Nam
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:IASPES27 2027 — submission deadline (EasyChair)
@@ -3768,6 +4032,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/AICAS2027\nReputati
 LOCATION:Hangzhou\, China
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:TIMTED 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270415T235959Z
+DTEND:20270415T235959Z
+DTSTAMP:20270415T235959Z
+UID:easychair-timted-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/TIMTED-2027\nReputa
+ tion score: 21/100\nTopics: computer science
+LOCATION:Timisoara\, Romania
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ICIT27 2027 — submission deadline (EasyChair)
 DTSTART:20270415T235959Z
 DTEND:20270415T235959Z
@@ -3856,6 +4130,27 @@ UID:easychair-apccas-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/APCCAS2027\nReputat
  ion score: 21/100\nTopics: computer science
 LOCATION:Hangzhou\, China
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ICICSP 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270425T235959Z
+DTEND:20270425T235959Z
+DTSTAMP:20270425T235959Z
+UID:easychair-icicsp-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/ICICSP2027\nReputat
+ ion score: 21/100\nTopics: computer science\, neural networks
+LOCATION:Xi'an\, China
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CAIT 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270425T235959Z
+DTEND:20270425T235959Z
+DTSTAMP:20270425T235959Z
+UID:easychair-cait-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/CAIT2027\nReputatio
+ n score: 21/100\nTopics: computer science\, machine learning\, neural netw
+ orks\, transformer models\, multi-modal models
+LOCATION:Lanzhou\, China
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CPESE 2027 2027 — submission deadline (EasyChair)
@@ -4151,6 +4446,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/ofbc2027\nReputatio
  orks\, transformer models\, multi-modal models
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ICEPT 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270520T235959Z
+DTEND:20270520T235959Z
+DTSTAMP:20270520T235959Z
+UID:easychair-icept-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/icept-2027\nReputat
+ ion score: 21/100
+LOCATION:Shenzhen\, China
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:GTFIN 2027 2027 — submission deadline (EasyChair)
 DTSTART:20270530T235959Z
 DTEND:20270530T235959Z
@@ -4171,6 +4476,17 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/ismds2027\nReputati
 LOCATION:Taipei\, Taiwan
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:2027 RAPDASA-AMI Conference 2027 — submission deadline (EasyChai
+ r)
+DTSTART:20270531T235959Z
+DTEND:20270531T235959Z
+DTSTAMP:20270531T235959Z
+UID:easychair-2027-rapdasa-ami-conference-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/RAPDASA-AMI-27\nRep
+ utation score: 21/100\nTopics: computer science
+LOCATION:Bloemfontein\, South Africa
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:EAMCON 2027 2027 — submission deadline (EasyChair)
 DTSTART:20270531T235959Z
 DTEND:20270531T235959Z
@@ -4179,6 +4495,16 @@ UID:easychair-eamcon-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/eamcon_2027\nReputa
  tion score: 21/100
 LOCATION:Thailand\, Thailand
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ICEHTMC2027 2027 — submission deadline (EasyChair)
+DTSTART:20270601T235959Z
+DTEND:20270601T235959Z
+DTSTAMP:20270601T235959Z
+UID:easychair-icehtmc2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/icehtmc2027\nReputa
+ tion score: 21/100
+LOCATION:Thessaloniki\, Greece
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BDAI 2027 2027 — submission deadline (EasyChair)
@@ -4260,6 +4586,16 @@ UID:easychair-ogc2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/OGC2027\nReputation
   score: 21/100\nTopics: computer science
 LOCATION:Shenzhen\, China
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HAP'27 2027 — submission deadline (EasyChair)
+DTSTART:20270731T235959Z
+DTEND:20270731T235959Z
+DTSTAMP:20270731T235959Z
+UID:easychair-hap-27-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/hap27\nReputation s
+ core: 21/100
+LOCATION:Lisbon\, Portugal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:iMRI 2028 2028 — submission deadline (EasyChair)

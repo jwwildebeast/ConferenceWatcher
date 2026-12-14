@@ -1,5 +1,283 @@
 [
   {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "seed_page_changed",
+    "conference_id": "ieee-case",
+    "conference": "IEEE CASE",
+    "url": "https://2026.ieeecase.org/",
+    "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "removed",
+    "conference_id": "easychair-ocwic-2027-2027",
+    "conference": "OCWiC 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "removed",
+    "conference_id": "easychair-atlas-2026-2026",
+    "conference": "ATLAS 2026 2026"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "removed",
+    "conference_id": "easychair-ixpug-workshop-at-hpc-asia-2027-2027",
+    "conference": "IXPUG Workshop at HPC Asia 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "removed",
+    "conference_id": "easychair-ws-t-2027-2027",
+    "conference": "WS&T-2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "removed",
+    "conference_id": "neurips26",
+    "conference": "NeurIPS 2026"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-hap-27-2027",
+    "conference": "HAP'27 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-icehtmc2027-2027",
+    "conference": "ICEHTMC2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-2027-rapdasa-ami-conference-2027",
+    "conference": "2027 RAPDASA-AMI Conference 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-icept-2027-2027",
+    "conference": "ICEPT 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-cait-2027-2027",
+    "conference": "CAIT 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-icicsp-2027-2027",
+    "conference": "ICICSP 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-timted-2027-2027",
+    "conference": "TIMTED 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-ctst-2027-2027",
+    "conference": "CTST 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-apf27-2027",
+    "conference": "APF27 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-iceer-2027-2027",
+    "conference": "ICEER 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-logic-2027-2027",
+    "conference": "LOGIC 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-iciss-2027-2027",
+    "conference": "ICISS 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-siyl-2027-2027",
+    "conference": "SIYL 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-eai-mobicase-2027-2027",
+    "conference": "EAI MobiCase 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-gitt-2027-2027",
+    "conference": "GITT 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-icci-2027-2027",
+    "conference": "ICCI 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-icmist-2027-2027",
+    "conference": "ICMIST – 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-jfsma-2027-2027",
+    "conference": "JFSMA 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-horizons2027-2027",
+    "conference": "Horizons2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-nicoint2027-2027",
+    "conference": "NICOInt2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-ai-el-pl-2027-2027",
+    "conference": "AI & EL/PL 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-sosy-2027-2027",
+    "conference": "SoSy 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-smam-2027-2027",
+    "conference": "SMAM 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-ivpai-2027-2027",
+    "conference": "IVPAI 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-claramas-2027-2027",
+    "conference": "CLaRAMAS-2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-cee2027-2027",
+    "conference": "CEE2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-evolveir-2027-2027",
+    "conference": "EvolveIR 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-smsif2027-2027",
+    "conference": "SMSIF2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-spra-2027-2027",
+    "conference": "SPRA 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "deadline_changed",
+    "conference_id": "easychair-sho-2027-2027",
+    "conference": "SHO 2027 2027",
+    "deadline_type": "paper",
+    "old": "2026-12-18T23:59:59+00:00",
+    "new": "2027-01-10T23:59:59+00:00"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-doors-2027-2027",
+    "conference": "doors 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-noa2027-2027",
+    "conference": "NOA2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-psycon-2027-2027",
+    "conference": "PsyCon 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-icams-2027-2027",
+    "conference": "ICAMS 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-wistp-2027-2027",
+    "conference": "WISTP 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-fmf-ai-2027-2027",
+    "conference": "FMF-AI 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-emp-meth-26-27-2027",
+    "conference": "Emp.Meth. 26/27 2027"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "added",
+    "conference_id": "easychair-sdi2027-2026",
+    "conference": "SDI2027 2026"
+  },
+  {
+    "timestamp": "2026-12-14T13:11:03.570179+00:00",
+    "event": "deadline_changed",
+    "conference_id": "easychair-cair-2027-2026",
+    "conference": "CAIR 2027 2026",
+    "deadline_type": "paper",
+    "old": "2026-12-11T23:59:59+00:00",
+    "new": "2026-12-14T23:59:59+00:00"
+  },
+  {
     "timestamp": "2026-12-13T13:08:17.872517+00:00",
     "event": "seed_page_changed",
     "conference_id": "ieee-case",
@@ -967,275 +1245,5 @@
     "event": "added",
     "conference_id": "acm-ih-2027",
     "conference": "IH 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-beacon-2027-2027",
-    "conference": "BEACON 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-innrf-2027-2027",
-    "conference": "INNRF 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-csee-t-2027-2027",
-    "conference": "CSEE&T 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-ispdc-2027-2027",
-    "conference": "ISPDC 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-tase-2027-2027",
-    "conference": "TASE 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-si-dl2027-2027",
-    "conference": "SI&DL2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-icpet-2027-2027",
-    "conference": "ICPET 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-icmae2027-2027",
-    "conference": "ICMAE2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-iwpe2027-2027",
-    "conference": "IWPE2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-ffl2027-2027",
-    "conference": "FFL2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-circh2027-2027",
-    "conference": "CIRCH2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-ecscw-2027-2027",
-    "conference": "ECSCW 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-eunis-2027-2027",
-    "conference": "EUNIS 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-incte-27-2027",
-    "conference": "INCTE'27 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-iceasre-2027-2027",
-    "conference": "ICEASRE-2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-icaigc-2027-2027",
-    "conference": "ICAIGC 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-simla-27-2027",
-    "conference": "SiMLA'27 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "acm-debs-2027",
-    "conference": "DEBS 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "acm-chase-2027",
-    "conference": "CHASE 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-sip-2027-2027",
-    "conference": "SIP 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-cyber-science-2027-2027",
-    "conference": "Cyber Science 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-wbc-2027-2027",
-    "conference": "WBC 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-abz-2027-2027",
-    "conference": "ABZ 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-famac-2027-2027",
-    "conference": "FAMAC 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-iccc-2027-2027",
-    "conference": "ICCC 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-eurosoi-ulis-2027-2027",
-    "conference": "EUROSOI-ULIS 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-icwe-2027-2027",
-    "conference": "ICWE 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-iwoca-2027-2027",
-    "conference": "IWOCA 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "acm-ih-mmsec-2027",
-    "conference": "IH&MMSec 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-odysseus-2027-2027",
-    "conference": "Odysseus 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-ifsa-eusflat-2027-2027",
-    "conference": "IFSA-EUSFLAT 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-st-d-2027-2027",
-    "conference": "ST&D 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-sea2027-2027",
-    "conference": "SEA2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-rssrail2027-2027",
-    "conference": "RSSRAIL2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "acm-iss-2027",
-    "conference": "ISS 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-iikssdtt27-2027",
-    "conference": "IIKSSDTT27 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-iccsn-2027-2027",
-    "conference": "ICCSN 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-icladis-2027-2027",
-    "conference": "ICLADIS 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-icon-masted-2027-2027",
-    "conference": "ICon-MaSTEd 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-acm-capwic-2027-2027",
-    "conference": "ACM CAPWIC 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-explora-2027-2027",
-    "conference": "EXPLORA 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-ditrare-symposium-2027-2027",
-    "conference": "DiTraRe Symposium 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-aime-2027-2027",
-    "conference": "AIME 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-spm-2027-2027",
-    "conference": "SPM 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-gd2027-2027",
-    "conference": "GD2027 2027"
   }
 ]
