@@ -1442,93 +1442,6 @@
     "topics": []
   },
   {
-    "id": "easychair-airc06-2027",
-    "title": "AIRC06",
-    "full_name": "6th Annual International Research Conference",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/airc06",
-    "place": "Lucknow, India",
-    "date": {
-      "start": "2027-02-25",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-15T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "business-and-management"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-15 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-cdrf2027-2027",
-    "title": "CDRF2027",
-    "full_name": "2027 International Conference on Computational Design and Robotic Fabrication",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/CDRF2027",
-    "place": "London, UK",
-    "date": {
-      "start": "2027-07-07",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-15T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "architecture",
-      "computational-design",
-      "digital-construction",
-      "robotic-fabrication"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-15 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
     "id": "easychair-icp2027-2027",
     "title": "ICP2027",
     "full_name": "The 2nd ICP International Conference on SolarEV City",
@@ -1732,51 +1645,6 @@
       "constitution-persistence-grounding",
       "languages-artworks-fictional-works-characters",
       "social-and-institutional-kinds"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-15 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-gccce-2027-2027",
-    "title": "GCCCE 2027",
-    "full_name": "The 31st Global Chinese Conference on Computers in Education",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/gccce2027",
-    "place": "Singapore, Singapore",
-    "date": {
-      "start": "2027-05-31",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-15T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "computers-in-education",
-      "learning-sciences",
-      "mobile-learning",
-      "technology-enhanced-learning"
     ],
     "sources": [
       "easychair-smart-cfp"
@@ -3243,6 +3111,93 @@
     "topics": [
       "computer science"
     ]
+  },
+  {
+    "id": "easychair-airc06-2027",
+    "title": "AIRC06",
+    "full_name": "6th Annual International Research Conference",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/airc06",
+    "place": "Lucknow, India",
+    "date": {
+      "start": "2027-02-25",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2026-12-21T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "business-and-management"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2026-12-21 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": []
+  },
+  {
+    "id": "easychair-cdrf2027-2027",
+    "title": "CDRF2027",
+    "full_name": "2027 International Conference on Computational Design and Robotic Fabrication",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/CDRF2027",
+    "place": "London, UK",
+    "date": {
+      "start": "2027-07-07",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2026-12-21T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "architecture",
+      "computational-design",
+      "digital-construction",
+      "robotic-fabrication"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2026-12-21 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": []
   },
   {
     "id": "easychair-pdsf-2027-2027",
@@ -6123,6 +6078,51 @@
     "rankings": {},
     "hindex": null,
     "note": "From EasyChair Smart CFP (2027-01-05 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": []
+  },
+  {
+    "id": "easychair-gccce-2027-2027",
+    "title": "GCCCE 2027",
+    "full_name": "The 31st Global Chinese Conference on Computers in Education",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/gccce2027",
+    "place": "Singapore, Singapore",
+    "date": {
+      "start": "2027-05-31",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-01-06T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computers-in-education",
+      "learning-sciences",
+      "mobile-learning",
+      "technology-enhanced-learning"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-01-06 submission deadline).",
     "reputation": {
       "score": 21,
       "basis": "computed",
@@ -17222,7 +17222,7 @@
     ],
     "tags": [
       "artificial-intelligence",
-      "big-data",
+      "computer-science",
       "intelligent-systems",
       "machine-learning"
     ],

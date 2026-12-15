@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T13:11:01.567784+00:00",
+  "fetched_at": "2026-12-15T13:10:18.163086+00:00",
   "records": [
     {
       "id": "easychair-emp-meth-26-27-2027",
@@ -3604,7 +3604,7 @@
       ],
       "tags": [
         "artificial-intelligence",
-        "big-data",
+        "computer-science",
         "intelligent-systems",
         "machine-learning"
       ],
@@ -6798,7 +6798,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-15T23:59:59+00:00",
+          "when": "2026-12-21T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -6811,7 +6811,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-15 submission deadline)."
+      "note": "From EasyChair Smart CFP (2026-12-21 submission deadline)."
     },
     {
       "id": "easychair-coordination27-2027",
@@ -8057,7 +8057,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-15T23:59:59+00:00",
+          "when": "2026-12-21T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -8073,7 +8073,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-15 submission deadline)."
+      "note": "From EasyChair Smart CFP (2026-12-21 submission deadline)."
     },
     {
       "id": "easychair-iwbbio2027-2027",
@@ -12464,7 +12464,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-15T23:59:59+00:00",
+          "when": "2027-01-06T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -12480,7 +12480,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-15 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-06 submission deadline)."
     },
     {
       "id": "easychair-euroma-forum2027-2027",
@@ -14542,38 +14542,6 @@
       "note": "From EasyChair Smart CFP (2027-04-05 submission deadline)."
     },
     {
-      "id": "easychair-qai4fin-2026-2026",
-      "title": "QAI4Fin 2026",
-      "full_name": "Quantum-Enhanced AI for Financial Decision-Making",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/qai4fin",
-      "place": "Milan, Italy",
-      "date": {
-        "start": "2026-11-14",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-09-30T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "artificial-intelligence",
-        "finance",
-        "quantum-computing"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-09-30 submission deadline)."
-    },
-    {
       "id": "easychair-sabec2027-2027",
       "title": "SABEC2027",
       "full_name": "Southern African Biomedical Engineering Conference 2027",
@@ -16149,39 +16117,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-11-01 submission deadline)."
-    },
-    {
-      "id": "easychair-isds-2026-2026",
-      "title": "ISDS 2026",
-      "full_name": "International Conference on Intelligent Systems and Data Science",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/isds2026",
-      "place": "Taoyuan, Taiwan",
-      "date": {
-        "start": "2026-11-14",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-08-14T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "data-science-&-machine-learing",
-        "image-processing-&-pattern-recognition",
-        "intelligent-systems-&-recommender-systems",
-        "natural-language-processing"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-08-14 submission deadline)."
     },
     {
       "id": "easychair-cyber-science-2027-2027",
@@ -17797,39 +17732,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-09-19 submission deadline)."
-    },
-    {
-      "id": "easychair-icaisit-2026-2026",
-      "title": "ICAISIT 2026",
-      "full_name": "Artificial Intelligence and Smart Industrial Technologies Conference",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ICAISIT2026",
-      "place": "Hong Kong, Hong Kong",
-      "date": {
-        "start": "2026-11-13",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-09-15T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "ai-in-industrial-systems",
-        "data-analytics",
-        "extended-reality-(xr)",
-        "smart-manufacturing"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-09-15 submission deadline)."
     },
     {
       "id": "easychair-ascat-2027-2027",
@@ -23198,36 +23100,6 @@
       "note": "From EasyChair Smart CFP (2027-01-31 submission deadline)."
     },
     {
-      "id": "easychair-swps-2026-2026",
-      "title": "SWPS 2026",
-      "full_name": "Southwestern Philosophical Society Conference 2026",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/SWPS2026",
-      "place": "El Paso, Texas, United States",
-      "date": {
-        "start": "2026-11-13",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-07-15T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "philosophy"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-07-15 submission deadline)."
-    },
-    {
       "id": "easychair-csps-2026-2026",
       "title": "CSPS 2026",
       "full_name": "2026 the 13th International Conference on Communications, Signal Processing, and Systems",
@@ -23292,39 +23164,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-06-15 submission deadline)."
-    },
-    {
-      "id": "easychair-pcce-2026-2026",
-      "title": "PCCE 2026",
-      "full_name": "2026 The 2nd International Conference on Power Conversion and Control Engineering",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/PCCE2026",
-      "place": "Guangzhou, China",
-      "date": {
-        "start": "2026-11-13",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-10-15T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "control-systems",
-        "energy-storage",
-        "power-electronics",
-        "smart-grids"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-10-15 submission deadline)."
     },
     {
       "id": "easychair-icl2027-2027",
@@ -24345,39 +24184,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-12-05 submission deadline)."
-    },
-    {
-      "id": "easychair-cait-2026-2026",
-      "title": "CAIT 2026",
-      "full_name": "2026 7th International Conference on Computers and Artificial Intelligence Technology",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/CAIT2026",
-      "place": "Guiyang, China",
-      "date": {
-        "start": "2026-11-13",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-10-05T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "artificial-intelligence",
-        "computer-vision",
-        "machine-learning",
-        "robotics"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-10-05 submission deadline)."
     },
     {
       "id": "easychair-icara-2027-2027",
@@ -26447,39 +26253,6 @@
       "note": "From EasyChair Smart CFP (2026-07-15 submission deadline)."
     },
     {
-      "id": "easychair-dsai-2026-2026",
-      "title": "DSAI 2026",
-      "full_name": "Internation Conference on Data Science and Artificial Intelligence 2026",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/DSAI2026",
-      "place": "Kuala Lumpur, Malaysia",
-      "date": {
-        "start": "2026-11-12",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-06-29T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "artificial-intelligence",
-        "data-science",
-        "deep-learning",
-        "large-language-models"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-06-29 submission deadline)."
-    },
-    {
       "id": "easychair-hkn-2026-2026",
       "title": "HKN 2026",
       "full_name": "Innovating the Future: HKN's First Papers Conference",
@@ -27656,39 +27429,6 @@
       "note": "From EasyChair Smart CFP (2026-08-31 submission deadline)."
     },
     {
-      "id": "easychair-cgi-2026-2026",
-      "title": "CGI 2026",
-      "full_name": "Computer Graphics International 2026",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/CGI2026",
-      "place": "London, UK",
-      "date": {
-        "start": "2026-07-06",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-03-02T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "ai/machine-learning-for-cg",
-        "computer-vision-and-computer-graphics",
-        "image-and-video-processing",
-        "modelling-simulation-and-visualization"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-03-02 submission deadline)."
-    },
-    {
       "id": "easychair-cas2026-2026",
       "title": "CAS2026",
       "full_name": "Complex Adaptive Systems 2026",
@@ -27781,39 +27521,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-05-15 submission deadline)."
-    },
-    {
-      "id": "easychair-pesa2026-2026",
-      "title": "PESA2026",
-      "full_name": "The International Conference on Power Electronics Systems and Applications",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/PESA2026",
-      "place": "Singapore, Singapore",
-      "date": {
-        "start": "2026-11-13",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-10-05T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "machine-learning",
-        "power-systems",
-        "smart-grids",
-        "system-integration"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-10-05 submission deadline)."
     },
     {
       "id": "easychair-iwac2026-2026",

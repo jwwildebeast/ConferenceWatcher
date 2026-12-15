@@ -316,26 +316,6 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/uyeice2026\nReputat
 LOCATION:Bilaspur\, India
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:AIRC06 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-airc06-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/airc06\nReputation 
- score: 21/100
-LOCATION:Lucknow\, India
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CDRF2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-cdrf2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/CDRF2027\nReputatio
- n score: 21/100
-LOCATION:London\, UK
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ICP2027 2027 — submission deadline (EasyChair)
 DTSTART:20261215T235959Z
 DTEND:20261215T235959Z
@@ -384,16 +364,6 @@ UID:easychair-bw13-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/BW13\nReputation sc
  ore: 21/100
 LOCATION:Barcelona\, Spain
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:GCCCE 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-gccce-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/gccce2027\nReputati
- on score: 21/100
-LOCATION:Singapore\, Singapore
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SAND 2027 2027 — submission deadline (EasyChair)
@@ -714,6 +684,26 @@ UID:easychair-mipro-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/mipro2027\nReputati
  on score: 21/100\nTopics: computer science
 LOCATION:Opatija\, Croatia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AIRC06 2027 — submission deadline (EasyChair)
+DTSTART:20261221T235959Z
+DTEND:20261221T235959Z
+DTSTAMP:20261221T235959Z
+UID:easychair-airc06-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/airc06\nReputation 
+ score: 21/100
+LOCATION:Lucknow\, India
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CDRF2027 2027 — submission deadline (EasyChair)
+DTSTART:20261221T235959Z
+DTEND:20261221T235959Z
+DTSTAMP:20261221T235959Z
+UID:easychair-cdrf2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/CDRF2027\nReputatio
+ n score: 21/100
+LOCATION:London\, UK
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:PDSF 2027 2027 — submission deadline (EasyChair)
@@ -1340,6 +1330,16 @@ UID:easychair-aipe-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/AIPE2026\nReputatio
  n score: 21/100
 LOCATION:Nanjing\, China
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GCCCE 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270106T235959Z
+DTEND:20270106T235959Z
+DTSTAMP:20270106T235959Z
+UID:easychair-gccce-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/gccce2027\nReputati
+ on score: 21/100
+LOCATION:Singapore\, Singapore
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CyCon 2027 2027 — submission deadline (EasyChair)

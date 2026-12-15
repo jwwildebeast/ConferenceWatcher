@@ -1,5 +1,40 @@
 [
   {
+    "timestamp": "2026-12-15T13:10:22.699887+00:00",
+    "event": "seed_page_changed",
+    "conference_id": "ieee-case",
+    "conference": "IEEE CASE",
+    "url": "https://2026.ieeecase.org/",
+    "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"
+  },
+  {
+    "timestamp": "2026-12-15T13:10:22.699887+00:00",
+    "event": "deadline_changed",
+    "conference_id": "easychair-gccce-2027-2027",
+    "conference": "GCCCE 2027 2027",
+    "deadline_type": "paper",
+    "old": "2026-12-15T23:59:59+00:00",
+    "new": "2027-01-06T23:59:59+00:00"
+  },
+  {
+    "timestamp": "2026-12-15T13:10:22.699887+00:00",
+    "event": "deadline_changed",
+    "conference_id": "easychair-cdrf2027-2027",
+    "conference": "CDRF2027 2027",
+    "deadline_type": "paper",
+    "old": "2026-12-15T23:59:59+00:00",
+    "new": "2026-12-21T23:59:59+00:00"
+  },
+  {
+    "timestamp": "2026-12-15T13:10:22.699887+00:00",
+    "event": "deadline_changed",
+    "conference_id": "easychair-airc06-2027",
+    "conference": "AIRC06 2027",
+    "deadline_type": "paper",
+    "old": "2026-12-15T23:59:59+00:00",
+    "new": "2026-12-21T23:59:59+00:00"
+  },
+  {
     "timestamp": "2026-12-14T13:11:03.570179+00:00",
     "event": "seed_page_changed",
     "conference_id": "ieee-case",
@@ -1221,29 +1256,5 @@
     "event": "added",
     "conference_id": "easychair-rappid27-2027",
     "conference": "RAPPID27 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-nustarc-2027-2027",
-    "conference": "NUSTARC 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-i3cts-2027",
-    "conference": "I3CTS 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-smt-2027-2027",
-    "conference": "SMT 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "acm-ih-2027",
-    "conference": "IH 2027"
   }
 ]
