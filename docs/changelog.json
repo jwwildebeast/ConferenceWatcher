@@ -1,5 +1,82 @@
 [
   {
+    "timestamp": "2026-12-16T13:07:42.494607+00:00",
+    "event": "seed_page_changed",
+    "conference_id": "ieee-case",
+    "conference": "IEEE CASE",
+    "url": "https://2026.ieeecase.org/",
+    "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"
+  },
+  {
+    "timestamp": "2026-12-16T13:07:42.494607+00:00",
+    "event": "removed",
+    "conference_id": "easychair-icsuf-2027-2027",
+    "conference": "ICSUF 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-16T13:07:42.494607+00:00",
+    "event": "deadline_changed",
+    "conference_id": "easychair-citc-16-2027",
+    "conference": "CITC-16 2027",
+    "deadline_type": "paper",
+    "old": "2027-01-15T23:59:59+00:00",
+    "new": "2027-05-15T23:59:59+00:00"
+  },
+  {
+    "timestamp": "2026-12-16T13:07:42.494607+00:00",
+    "event": "deadline_changed",
+    "conference_id": "easychair-apbjc-2027-2027",
+    "conference": "APBJC 2027 2027",
+    "deadline_type": "paper",
+    "old": "2027-05-03T23:59:59+00:00",
+    "new": "2027-04-22T23:59:59+00:00"
+  },
+  {
+    "timestamp": "2026-12-16T13:07:42.494607+00:00",
+    "event": "added",
+    "conference_id": "easychair-ocwic-2027-2027",
+    "conference": "OCWiC 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-16T13:07:42.494607+00:00",
+    "event": "deadline_changed",
+    "conference_id": "easychair-cpeee-2027-2027",
+    "conference": "CPEEE 2027 2027",
+    "deadline_type": "paper",
+    "old": "2026-12-15T23:59:59+00:00",
+    "new": "2027-01-10T23:59:59+00:00"
+  },
+  {
+    "timestamp": "2026-12-16T13:07:42.494607+00:00",
+    "event": "deadline_changed",
+    "conference_id": "easychair-kgmlaaai2027-2027",
+    "conference": "kgmlaaai2027 2027",
+    "deadline_type": "paper",
+    "old": "2026-12-21T23:59:59+00:00",
+    "new": "2027-01-02T23:59:59+00:00"
+  },
+  {
+    "timestamp": "2026-12-16T13:07:42.494607+00:00",
+    "event": "deadline_changed",
+    "conference_id": "easychair-mode2027-2027",
+    "conference": "MODE2027 2027",
+    "deadline_type": "paper",
+    "old": "2026-12-15T23:59:59+00:00",
+    "new": "2026-12-31T23:59:59+00:00"
+  },
+  {
+    "timestamp": "2026-12-16T13:07:42.494607+00:00",
+    "event": "added",
+    "conference_id": "easychair-mlcc-2027-2027",
+    "conference": "MLCC 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-16T13:07:42.494607+00:00",
+    "event": "added",
+    "conference_id": "easychair-iwcn-2027-2027",
+    "conference": "IWCN 2027 2027"
+  },
+  {
     "timestamp": "2026-12-15T13:10:22.699887+00:00",
     "event": "seed_page_changed",
     "conference_id": "ieee-case",
@@ -1196,65 +1273,5 @@
     "event": "added",
     "conference_id": "easychair-3rd-gbsp-2027",
     "conference": "3rd GBSP 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-emisa-2027-2027",
-    "conference": "EMISA 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "acm-tei-2028",
-    "conference": "TEI 2028"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-since-2027-2027",
-    "conference": "SINCE 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-aspai-2027-2027",
-    "conference": "ASPAI' 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-aimh-2027-2027",
-    "conference": "AiMH' 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-set-iv-2027-2027",
-    "conference": "SET-IV-2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-2027-icger-4th-smpm-2027",
-    "conference": "2027 ICGER - 4th SMPM 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-saxsim2027-2027",
-    "conference": "SAXSIM2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-eia-nordic-2027-2027",
-    "conference": "EIA Nordic 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-rappid27-2027",
-    "conference": "RAPPID27 2027"
   }
 ]

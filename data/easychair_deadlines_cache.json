@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T13:10:18.163086+00:00",
+  "fetched_at": "2026-12-16T13:07:40.278257+00:00",
   "records": [
     {
       "id": "easychair-emp-meth-26-27-2027",
@@ -2148,7 +2148,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-21T23:59:59+00:00",
+          "when": "2027-01-02T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -2164,7 +2164,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-21 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-02 submission deadline)."
     },
     {
       "id": "easychair-etna2027-2027",
@@ -4562,7 +4562,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2027-05-03T23:59:59+00:00",
+          "when": "2027-04-22T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -4575,7 +4575,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2027-05-03 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-04-22 submission deadline)."
     },
     {
       "id": "easychair-saw2026-2026",
@@ -6854,7 +6854,7 @@
       "link": "https://easychair.org/cfp/dfc-americas-2027",
       "place": "Vancouver, Canada",
       "date": {
-        "start": "2027-07-19",
+        "start": "2027-07-20",
         "end": null
       },
       "deadlines": [
@@ -9136,7 +9136,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-11-22T23:59:59+00:00",
+          "when": "2026-12-22T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -9152,7 +9152,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-11-22 submission deadline)."
+      "note": "From EasyChair Smart CFP (2026-12-22 submission deadline)."
     },
     {
       "id": "easychair-wctp26-2026",
@@ -10138,7 +10138,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2027-01-15T23:59:59+00:00",
+          "when": "2027-05-15T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -10154,7 +10154,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2027-01-15 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-05-15 submission deadline)."
     },
     {
       "id": "easychair-spm2027-2027",
@@ -10558,7 +10558,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-11T23:59:59+00:00",
+          "when": "2027-01-15T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -10574,7 +10574,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-11 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-15 submission deadline)."
     },
     {
       "id": "easychair-ifip-wg-11-9-2027-2027",
@@ -16983,7 +16983,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-15T23:59:59+00:00",
+          "when": "2026-12-31T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -16999,7 +16999,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-15 submission deadline)."
+      "note": "From EasyChair Smart CFP (2026-12-31 submission deadline)."
     },
     {
       "id": "easychair-sirm2027-2027",
@@ -21894,7 +21894,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-11-30T23:59:59+00:00",
+          "when": "2026-12-30T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -21910,7 +21910,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-11-30 submission deadline)."
+      "note": "From EasyChair Smart CFP (2026-12-30 submission deadline)."
     },
     {
       "id": "easychair-cpeee-2027-2027",
@@ -21927,7 +21927,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-15T23:59:59+00:00",
+          "when": "2027-01-10T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -21943,7 +21943,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-15 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-10 submission deadline)."
     },
     {
       "id": "easychair-icccs2027-2027",
@@ -25449,39 +25449,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-11-15 submission deadline)."
-    },
-    {
-      "id": "easychair-bei-shantou-2026-2026",
-      "title": "BEI-Shantou-2026",
-      "full_name": "BEI-Asia Pacific International Conference on Frontiers in Bridge Engineering",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/BEI_Shantou_2026",
-      "place": "Shantou, China",
-      "date": {
-        "start": "2026-11-13",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-09-30T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "bridge-engineering",
-        "civil-engineering",
-        "construction",
-        "structural-engineering"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-09-30 submission deadline)."
     },
     {
       "id": "easychair-sie2026-2026",
