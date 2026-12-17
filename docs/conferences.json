@@ -1043,139 +1043,6 @@
     ]
   },
   {
-    "id": "easychair-mixhai-xr-2027-2027",
-    "title": "MixHAI-XR 2027",
-    "full_name": "Human–AI Interaction and Technology-Mediated Human Representation in eXtended Reality",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/MixHAI-XR2027",
-    "place": "Helsinki, Finland",
-    "date": {
-      "start": "2027-02-08",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-14T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "agency-and-responsibility-ai",
-      "cognitive-workload-and-technology-acceptance",
-      "digital-twins-and-avatars",
-      "embodied-interaction-in-xr"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-14 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-cair-2027-2026",
-    "title": "CAIR 2027",
-    "full_name": "Curators in the loop: human-centred AI for the digital curation of cultural heritage collections",
-    "year": 2026,
-    "link": "https://easychair.org/cfp/cair2027",
-    "place": "Lisbon, Portugal",
-    "date": {
-      "start": null,
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-14T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "cultural-heritage",
-      "digital-curation",
-      "human-ai-interaction",
-      "human-in-the-loop"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-14 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-vimpl-2027-2027",
-    "title": "VIMPL 2027",
-    "full_name": "6th Workshop on Value Independence in Modern Programming Languages",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/vimpl-2027",
-    "place": "Kyoto, Japan",
-    "date": {
-      "start": "2027-03-15",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-14T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "programming-languages",
-      "value-independence"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-14 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
     "id": "acm-websci-2027",
     "title": "WebSci",
     "full_name": "19th ACM Web Science Conference",
@@ -3775,51 +3642,6 @@
       "higher-education",
       "sustainable-development",
       "transformation"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-30 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-ircdc-2027-2027",
-    "title": "IRCDC 2027",
-    "full_name": "Transformation Unleashed: Redefining Business Excellence with Purpose and People",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/IRCDC2027",
-    "place": "Mumbai, India",
-    "date": {
-      "start": "2027-03-20",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-30T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "customer-centricity-and-marketing-transformation",
-      "organisational-transformation",
-      "purpose-driven-leadership",
-      "sustainable-business-and-responsible-growth"
     ],
     "sources": [
       "easychair-smart-cfp"
@@ -14630,6 +14452,51 @@
     "topics": []
   },
   {
+    "id": "easychair-ircdc-2027-2027",
+    "title": "IRCDC 2027",
+    "full_name": "Transformation Unleashed: Redefining Business Excellence with Purpose and People",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/IRCDC2027",
+    "place": "Mumbai, India",
+    "date": {
+      "start": "2027-03-20",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-02-28T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "customer-centricity-and-marketing-transformation",
+      "organisational-transformation",
+      "purpose-driven-leadership",
+      "sustainable-business-and-responsible-growth"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-02-28 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": []
+  },
+  {
     "id": "easychair-saxsim2027-2027",
     "title": "SAXSIM2027",
     "full_name": "16. Saxon Simulation Meeting 22.-23.03.2027",
@@ -16201,6 +16068,51 @@
     "topics": []
   },
   {
+    "id": "easychair-srai-2027-2027",
+    "title": "SRAI-2027",
+    "full_name": "Societal resilience in the age of AI",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/SRAI2027",
+    "place": "Amsterdam, Netherlands",
+    "date": {
+      "start": "2027-11-04",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-03-15T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "ai-design-and-governance",
+      "ai-infrastructures-and-digital-autonomy",
+      "democracy-and-societal-futures",
+      "societal-resilience-and-public-values"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-03-15 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": []
+  },
+  {
     "id": "easychair-iciss-2027-2027",
     "title": "ICISS 2027",
     "full_name": "10th International Conference on Information Science and Systems",
@@ -17754,6 +17666,50 @@
     ]
   },
   {
+    "id": "easychair-timted-2027-2027",
+    "title": "TIMTED 2027",
+    "full_name": "International Conference on Current Economic Trends in Emerging and Developing Countries",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/TIMTED-2027",
+    "place": "Timisoara, Romania",
+    "date": {
+      "start": "2027-05-13",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-04-05T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-04-05 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
     "id": "easychair-inbes-2027-2027",
     "title": "INBES'2027",
     "full_name": "The 4th International Network of Biomaterials and Engineering Science",
@@ -18289,50 +18245,6 @@
     "rankings": {},
     "hindex": null,
     "note": "From EasyChair Smart CFP (2027-04-13 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": [
-      "computer science"
-    ]
-  },
-  {
-    "id": "easychair-timted-2027-2027",
-    "title": "TIMTED 2027",
-    "full_name": "International Conference on Current Economic Trends in Emerging and Developing Countries",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/TIMTED-2027",
-    "place": "Timisoara, Romania",
-    "date": {
-      "start": "2027-05-13",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2027-04-15T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "computer-science"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2027-04-15 submission deadline).",
     "reputation": {
       "score": 21,
       "basis": "computed",

@@ -4,18 +4,6 @@ PRODID:-//ConferenceWatcher//conferencewatcher//
 X-WR-CALNAME:ConferenceWatcher -- My Watchlist
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-SUMMARY:AAAI 2027 — Camera-ready deadline
-DTSTART:20261215T115959Z
-DTEND:20261215T115959Z
-DTSTAMP:20261215T115959Z
-UID:aaai27-camera_ready@conferencewatcher
-DESCRIPTION:Conference site: https://aaai.org/conference/aaai/aaai-27/\nRe
- putation score: 92/100\nTopics: computer science\, machine learning\, big 
- data\, large language models\, neural networks\, transformer models\, mult
- i-modal models
-LOCATION:Montréal\, Canada
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:WSDM 2027 — Author notification (short papers)
 DTSTART:20261219T115959Z
 DTEND:20261219T115959Z
@@ -1577,6 +1565,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/dl2027\nReputation
 LOCATION:Amsterdam\, Netherlands
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:TIMTED 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270405T235959Z
+DTEND:20270405T235959Z
+DTSTAMP:20270405T235959Z
+UID:easychair-timted-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/TIMTED-2027\nReputa
+ tion score: 21/100\nTopics: computer science
+LOCATION:Timisoara\, Romania
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Baltic HLT 2027 2027 — submission deadline (EasyChair)
 DTSTART:20270412T235959Z
 DTEND:20270412T235959Z
@@ -1607,16 +1605,6 @@ UID:easychair-aicas-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/AICAS2027\nReputati
  on score: 21/100\nTopics: computer science
 LOCATION:Hangzhou\, China
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TIMTED 2027 2027 — submission deadline (EasyChair)
-DTSTART:20270415T235959Z
-DTEND:20270415T235959Z
-DTSTAMP:20270415T235959Z
-UID:easychair-timted-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/TIMTED-2027\nReputa
- tion score: 21/100\nTopics: computer science
-LOCATION:Timisoara\, Romania
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ICIT27 2027 — submission deadline (EasyChair)

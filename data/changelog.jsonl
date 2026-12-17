@@ -855,3 +855,11 @@
 {"timestamp": "2026-12-16T13:07:42.494607+00:00", "event": "deadline_changed", "conference_id": "easychair-citc-16-2027", "conference": "CITC-16 2027", "deadline_type": "paper", "old": "2027-01-15T23:59:59+00:00", "new": "2027-05-15T23:59:59+00:00"}
 {"timestamp": "2026-12-16T13:07:42.494607+00:00", "event": "removed", "conference_id": "easychair-icsuf-2027-2027", "conference": "ICSUF 2027 2027"}
 {"timestamp": "2026-12-16T13:07:42.494607+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2026-12-17T13:07:17.214645+00:00", "event": "deadline_changed", "conference_id": "easychair-ircdc-2027-2027", "conference": "IRCDC 2027 2027", "deadline_type": "paper", "old": "2026-12-30T23:59:59+00:00", "new": "2027-02-28T23:59:59+00:00"}
+{"timestamp": "2026-12-17T13:07:17.214645+00:00", "event": "added", "conference_id": "easychair-srai-2027-2027", "conference": "SRAI-2027 2027"}
+{"timestamp": "2026-12-17T13:07:17.214645+00:00", "event": "deadline_changed", "conference_id": "easychair-timted-2027-2027", "conference": "TIMTED 2027 2027", "deadline_type": "paper", "old": "2027-04-15T23:59:59+00:00", "new": "2027-04-05T23:59:59+00:00"}
+{"timestamp": "2026-12-17T13:07:17.214645+00:00", "event": "removed", "conference_id": "easychair-mixhai-xr-2027-2027", "conference": "MixHAI-XR 2027 2027"}
+{"timestamp": "2026-12-17T13:07:17.214645+00:00", "event": "removed", "conference_id": "easychair-cair-2027-2026", "conference": "CAIR 2027 2026"}
+{"timestamp": "2026-12-17T13:07:17.214645+00:00", "event": "removed", "conference_id": "easychair-vimpl-2027-2027", "conference": "VIMPL 2027 2027"}
+{"timestamp": "2026-12-17T13:07:17.214645+00:00", "event": "seed_page_changed", "conference_id": "informs-annual", "conference": "INFORMS Annual Meeting", "url": "https://meetings.informs.org/wordpress/annual/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2026-12-17T13:07:17.214645+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}

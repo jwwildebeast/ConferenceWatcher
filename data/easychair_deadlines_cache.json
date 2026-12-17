@@ -1,6 +1,39 @@
 {
-  "fetched_at": "2026-12-16T13:07:40.278257+00:00",
+  "fetched_at": "2026-12-17T13:07:14.828809+00:00",
   "records": [
+    {
+      "id": "easychair-srai-2027-2027",
+      "title": "SRAI-2027",
+      "full_name": "Societal resilience in the age of AI",
+      "year": 2027,
+      "link": "https://easychair.org/cfp/SRAI2027",
+      "place": "Amsterdam, Netherlands",
+      "date": {
+        "start": "2027-11-04",
+        "end": null
+      },
+      "deadlines": [
+        {
+          "type": "paper",
+          "label": "submission deadline (EasyChair)",
+          "when": "2027-03-15T23:59:59+00:00",
+          "timezone_source": "UTC"
+        }
+      ],
+      "tags": [
+        "ai-design-and-governance",
+        "ai-infrastructures-and-digital-autonomy",
+        "democracy-and-societal-futures",
+        "societal-resilience-and-public-values"
+      ],
+      "sources": [
+        "easychair-smart-cfp"
+      ],
+      "basis": "computed",
+      "rankings": {},
+      "hindex": null,
+      "note": "From EasyChair Smart CFP (2027-03-15 submission deadline)."
+    },
     {
       "id": "easychair-emp-meth-26-27-2027",
       "title": "Emp.Meth. 26/27",
@@ -49,7 +82,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2027-04-15T23:59:59+00:00",
+          "when": "2027-04-05T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -62,7 +95,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2027-04-15 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-04-05 submission deadline)."
     },
     {
       "id": "easychair-icehtmc2027-2027",
@@ -8024,7 +8057,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-30T23:59:59+00:00",
+          "when": "2027-02-28T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -8040,7 +8073,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-30 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-02-28 submission deadline)."
     },
     {
       "id": "easychair-cdrf2027-2027",
@@ -19227,39 +19260,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-08-10 submission deadline)."
-    },
-    {
-      "id": "easychair-kgsw-ws-2026-2026",
-      "title": "KGSW-WS-2026",
-      "full_name": "KGSW Workshops, Poster and Demo Sessions",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/KGSWC-WS-2026",
-      "place": "Belgrade, Serbia",
-      "date": {
-        "start": "2026-11-16",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-09-10T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "agentic-ai",
-        "artificial-intelligence-(ai)",
-        "high-performance-computing",
-        "industry-applications"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-09-10 submission deadline)."
     },
     {
       "id": "easychair-sps-srss-2027-2027",
