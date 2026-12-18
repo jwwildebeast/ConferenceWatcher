@@ -215,45 +215,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
 LOCATION:Dublin\, Ireland
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:WebSci 2027 — submission deadline (ACM calendar)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:acm-websci-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://websci27.webscience.org\nReputation s
- core: 21/100\nTopics: computer science
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SDI2027 2026 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-sdi2027-2026-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/SDI2027\nReputation
-  score: 21/100\nTopics: computer science
-LOCATION:Laguna Hills\, California\, United States
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:GLOW in Asia 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-glow-in-asia-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/glowinasia15\nReput
- ation score: 21/100\nTopics: computer science
-LOCATION:Taipei\, Taiwan
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICCECE 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-iccece-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICCECE-2027\nReputa
- tion score: 21/100\nTopics: computer science\, neural networks
-LOCATION:Kolkata\, India
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ESWC 2027 2027 — submission deadline (EasyChair)
 DTSTART:20261217T235959Z
 DTEND:20261217T235959Z

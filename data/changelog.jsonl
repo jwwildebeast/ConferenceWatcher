@@ -863,3 +863,24 @@
 {"timestamp": "2026-12-17T13:07:17.214645+00:00", "event": "removed", "conference_id": "easychair-vimpl-2027-2027", "conference": "VIMPL 2027 2027"}
 {"timestamp": "2026-12-17T13:07:17.214645+00:00", "event": "seed_page_changed", "conference_id": "informs-annual", "conference": "INFORMS Annual Meeting", "url": "https://meetings.informs.org/wordpress/annual/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
 {"timestamp": "2026-12-17T13:07:17.214645+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "deadline_changed", "conference_id": "easychair-ircdc-2027-2027", "conference": "IRCDC 2027 2027", "deadline_type": "paper", "old": "2027-02-28T23:59:59+00:00", "new": "2027-03-06T23:59:59+00:00"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "acm-websci-2027", "conference": "WebSci 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-sdi2027-2026", "conference": "SDI2027 2026"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-ifip-sec-2027-2027", "conference": "IFIP SEC 2027 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-icaiaci-2027-2027", "conference": "ICAIACI-2027 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-uyeice-2026-2026", "conference": "UYEICE-2026 2026"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-icp2027-2027", "conference": "ICP2027 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-icssc-2027-2027", "conference": "ICSSC 2027 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-tosee-2027-2027", "conference": "ToSEE 2027 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-ital2027-2027", "conference": "ITAL2027 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-bw13-2027", "conference": "BW13 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-sand-2027-2027", "conference": "SAND 2027 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-tc-hvacr-2027-2027", "conference": "TC-HVACR 2027 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-glow-in-asia-2027-2027", "conference": "GLOW in Asia 2027 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-websci-27-2027", "conference": "WebSci'27 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-clmpst-2027-2027", "conference": "CLMPST 2027 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-icpt-2027-2027", "conference": "ICPT 2027 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-iccece-2027-2027", "conference": "ICCECE 2027 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-icbdaia27-2027", "conference": "‎‎ICBDAIA27 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "removed", "conference_id": "easychair-aisir-2027-2027", "conference": "AISIR 2027 2027"}
+{"timestamp": "2026-12-18T13:07:22.970792+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}

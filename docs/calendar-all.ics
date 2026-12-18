@@ -215,195 +215,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
 LOCATION:Dublin\, Ireland
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:WebSci 2027 — submission deadline (ACM calendar)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:acm-websci-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://websci27.webscience.org\nReputation s
- core: 21/100\nTopics: computer science
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SDI2027 2026 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-sdi2027-2026-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/SDI2027\nReputation
-  score: 21/100\nTopics: computer science
-LOCATION:Laguna Hills\, California\, United States
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:IFIP SEC 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-ifip-sec-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ifipsec2027\nReputa
- tion score: 21/100
-LOCATION:Linköping\, Sweden
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICAIACI-2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-icaiaci-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICAIACI2027\nReputa
- tion score: 21/100
-LOCATION:Mangalore\, India
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UYEICE-2026 2026 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-uyeice-2026-2026-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/uyeice2026\nReputat
- ion score: 21/100
-LOCATION:Bilaspur\, India
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICP2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-icp2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICP2027\nReputation
-  score: 21/100
-LOCATION:Sendai\, Japan
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICSSC 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-icssc-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICSSC2027\nReputati
- on score: 21/100
-LOCATION:Hammamet\, Tunisia
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ToSEE 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-tosee-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/tosee2027\nReputati
- on score: 21/100
-LOCATION:Opatija\, Croatia
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ITAL2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-ital2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ITAL2027\nReputatio
- n score: 21/100
-LOCATION:Algiers\, Algeria
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BW13 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-bw13-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/BW13\nReputation sc
- ore: 21/100
-LOCATION:Barcelona\, Spain
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SAND 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-sand-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/SAND2027\nReputatio
- n score: 21/100
-LOCATION:Paderborn\, Germany
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TC-HVACR 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-tc-hvacr-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/TC-HVACR2027\nReput
- ation score: 21/100
-LOCATION:Bangkok\, Thailand
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:GLOW in Asia 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-glow-in-asia-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/glowinasia15\nReput
- ation score: 21/100\nTopics: computer science
-LOCATION:Taipei\, Taiwan
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:WebSci'27 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-websci-27-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/WebSci27\nReputatio
- n score: 21/100
-LOCATION:Singapore\, Singapore
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CLMPST 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-clmpst-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/CLMPST2027\nReputat
- ion score: 21/100
-LOCATION:Kobe\, Japan
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICPT 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-icpt-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICPT2027\nReputatio
- n score: 21/100
-LOCATION:Xi'an\, China
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICCECE 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-iccece-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICCECE-2027\nReputa
- tion score: 21/100\nTopics: computer science\, neural networks
-LOCATION:Kolkata\, India
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:‎‎ICBDAIA27 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-icbdaia27-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICBDAIA27\nReputati
- on score: 21/100
-LOCATION:Sofia\, Bulgaria
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AISIR 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261215T235959Z
-DTEND:20261215T235959Z
-DTSTAMP:20261215T235959Z
-UID:easychair-aisir-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/AISIR2027\nReputati
- on score: 21/100
-LOCATION:Auckland\, New Zealand
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:DPH 2027 2027 — submission deadline (EasyChair)
 DTSTART:20261216T235959Z
 DTEND:20261216T235959Z
@@ -2526,7 +2337,7 @@ DTSTAMP:20270204T235959Z
 UID:easychair-i3d-27-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/i3d2027\nReputation
   score: 21/100
-LOCATION:TBA\, Pennsylvania\, United States
+LOCATION:Philadelphia\, Pennsylvania\, United States
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:REQAI'27 2027 — submission deadline (EasyChair)
@@ -3178,16 +2989,6 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/eianordic2027\nRepu
 LOCATION:Tromsø\, Norway
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:IRCDC 2027 2027 — submission deadline (EasyChair)
-DTSTART:20270228T235959Z
-DTEND:20270228T235959Z
-DTSTAMP:20270228T235959Z
-UID:easychair-ircdc-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/IRCDC2027\nReputati
- on score: 21/100
-LOCATION:Mumbai\, India
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:SAXSIM2027 2027 — submission deadline (EasyChair)
 DTSTART:20270228T235959Z
 DTEND:20270228T235959Z
@@ -3462,6 +3263,16 @@ UID:easychair-mlet-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/MLET2026\nReputatio
  n score: 21/100
 LOCATION:Osaka\, Japan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:IRCDC 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270306T235959Z
+DTEND:20270306T235959Z
+DTSTAMP:20270306T235959Z
+UID:easychair-ircdc-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/IRCDC2027\nReputati
+ on score: 21/100
+LOCATION:Mumbai\, India
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:LORI 2027 2027 — submission deadline (EasyChair)
