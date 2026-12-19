@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T13:07:18.709472+00:00",
+  "fetched_at": "2026-12-19T13:06:41.555623+00:00",
   "records": [
     {
       "id": "easychair-srai-2027-2027",
@@ -10034,7 +10034,7 @@
       "link": "https://easychair.org/cfp/a6-b7",
       "place": "New Delhi, India",
       "date": {
-        "start": "2027-01-29",
+        "start": "2027-02-05",
         "end": null
       },
       "deadlines": [
@@ -16708,39 +16708,6 @@
       "note": "From EasyChair Smart CFP (2026-09-06 submission deadline)."
     },
     {
-      "id": "easychair-prism-2026-2026",
-      "title": "PRISM 2026",
-      "full_name": "PRISM International Conference 2026",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/PRISM_2026",
-      "place": "Faridabad, Haryana, India",
-      "date": {
-        "start": "2026-11-17",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-10-15T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "business-&-sustainability",
-        "human-ai-collaboration",
-        "public-policy-&-governance",
-        "technology-&-innovation"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-10-15 submission deadline)."
-    },
-    {
       "id": "easychair-sme-namrc-55-2027",
       "title": "SME NAMRC 55",
       "full_name": "55th North American Manufacturing Research Conference",
@@ -17654,7 +17621,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-11-30T23:59:59+00:00",
+          "when": "2027-02-14T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -17667,7 +17634,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-11-30 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-02-14 submission deadline)."
     },
     {
       "id": "easychair-network-flows-2-0-2027",
@@ -19886,7 +19853,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2027-03-01T23:59:59+00:00",
+          "when": "2027-01-20T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -19902,7 +19869,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2027-03-01 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-20 submission deadline)."
     },
     {
       "id": "easychair-icah27-2027",

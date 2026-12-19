@@ -86,17 +86,6 @@ DESCRIPTION:Conference site: https://2027.ieee-icra.org/\nReputation score
 LOCATION:Seoul\, South Korea
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ICLR 2027 — Final Decisions
-DTSTART:20261217T115959Z
-DTEND:20261217T115959Z
-DTSTAMP:20261217T115959Z
-UID:iclr27-notification@conferencewatcher
-DESCRIPTION:Conference site: https://iclr.cc/Conferences/2027\nReputation 
- score: 51/100\nTopics: computer science\, machine learning\, large languag
- e models\, neural networks\, transformer models\, multi-modal models
-LOCATION:San Francisco\, United States
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Eurographics 2027 — Conditional acceptance or rejection notifica
  tion
 DTSTART:20261218T235959Z
@@ -1176,6 +1165,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/IFSA-EUSFLAT-2027\n
  Reputation score: 21/100\nTopics: computer science\, machine learning\, ne
  ural networks\, transformer models\, multi-modal models
 LOCATION:Bari\, Italy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CIETIA'27 2027 — submission deadline (EasyChair)
+DTSTART:20270214T235959Z
+DTEND:20270214T235959Z
+DTSTAMP:20270214T235959Z
+UID:easychair-cietia-27-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/cietia27\nReputatio
+ n score: 21/100\nTopics: computer science
+LOCATION:Maputo\, Mozambique
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:IH&MMSec 2027 — submission deadline (ACM calendar)

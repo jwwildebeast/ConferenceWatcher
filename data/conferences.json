@@ -1043,51 +1043,6 @@
     ]
   },
   {
-    "id": "easychair-dph-2027-2027",
-    "title": "DPH 2027",
-    "full_name": "12th International Digital Public Health Conference 2027",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/dph2027",
-    "place": "London, UK",
-    "date": {
-      "start": "2027-06-14",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-16T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "artificial-intelligence",
-      "data-science",
-      "digital-health",
-      "innovation"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-16 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
     "id": "easychair-eswc-2027-2027",
     "title": "ESWC 2027",
     "full_name": "24th European Semantic Web Conferenc",
@@ -7832,6 +7787,51 @@
     "topics": []
   },
   {
+    "id": "easychair-aiesc-2027-2027",
+    "title": "AIESC 2027",
+    "full_name": "The International Conference on Artificial Intelligence in Education and Smart Campus (AIESC 2027)",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/AIESC2027",
+    "place": "Tokyo, Japan",
+    "date": {
+      "start": "2027-04-02",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-01-20T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "educational-technology",
+      "generative-ai",
+      "intelligent-agents",
+      "large-language-models-(llms)"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-01-20 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": []
+  },
+  {
     "id": "easychair-histocrypt-2027-2027",
     "title": "HistoCrypt 2027",
     "full_name": "International Conference on Historical Cryptology 2027",
@@ -11844,6 +11844,50 @@
     ]
   },
   {
+    "id": "easychair-cietia-27-2027",
+    "title": "CIETIA'27",
+    "full_name": "1.ª Conferência Internacional sobre Educação, Tecnologias e Inteligência Artificial",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/cietia27",
+    "place": "Maputo, Mozambique",
+    "date": {
+      "start": "2027-04-14",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-02-14T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-02-14 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
     "id": "easychair-odysseus-2027-2027",
     "title": "Odysseus 2027",
     "full_name": "10th International Workshop on Freight Transportation and Logistics",
@@ -14371,51 +14415,6 @@
       "built-environment",
       "construction-management",
       "engineering-and-technology"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2027-03-01 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-aiesc-2027-2027",
-    "title": "AIESC 2027",
-    "full_name": "The International Conference on Artificial Intelligence in Education and Smart Campus (AIESC 2027)",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/AIESC2027",
-    "place": "Tokyo, Japan",
-    "date": {
-      "start": "2027-04-02",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2027-03-01T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "educational-technology",
-      "generative-ai",
-      "intelligent-agents",
-      "large-language-models-(llms)"
     ],
     "sources": [
       "easychair-smart-cfp"

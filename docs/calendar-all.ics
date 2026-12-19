@@ -86,17 +86,6 @@ DESCRIPTION:Conference site: https://2027.ieee-icra.org/\nReputation score
 LOCATION:Seoul\, South Korea
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ICLR 2027 — Final Decisions
-DTSTART:20261217T115959Z
-DTEND:20261217T115959Z
-DTSTAMP:20261217T115959Z
-UID:iclr27-notification@conferencewatcher
-DESCRIPTION:Conference site: https://iclr.cc/Conferences/2027\nReputation 
- score: 51/100\nTopics: computer science\, machine learning\, large languag
- e models\, neural networks\, transformer models\, multi-modal models
-LOCATION:San Francisco\, United States
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Eurographics 2027 — Conditional acceptance or rejection notifica
  tion
 DTSTART:20261218T235959Z
@@ -213,16 +202,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
  core: 21/100\nTopics: computer science\, machine learning\, big data\, neu
  ral networks\, transformer models\, multi-modal models
 LOCATION:Dublin\, Ireland
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DPH 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261216T235959Z
-DTEND:20261216T235959Z
-DTSTAMP:20261216T235959Z
-UID:easychair-dph-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/dph2027\nReputation
-  score: 21/100
-LOCATION:London\, UK
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ESWC 2027 2027 — submission deadline (EasyChair)
@@ -1709,6 +1688,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/IC4e2027\nReputatio
 LOCATION:Fukuoka\, Japan
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:AIESC 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270120T235959Z
+DTEND:20270120T235959Z
+DTSTAMP:20270120T235959Z
+UID:easychair-aiesc-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/AIESC2027\nReputati
+ on score: 21/100
+LOCATION:Tokyo\, Japan
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:HistoCrypt 2027 2027 — submission deadline (EasyChair)
 DTSTART:20270122T235959Z
 DTEND:20270122T235959Z
@@ -2602,6 +2591,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/IFSA-EUSFLAT-2027\n
 LOCATION:Bari\, Italy
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:CIETIA'27 2027 — submission deadline (EasyChair)
+DTSTART:20270214T235959Z
+DTEND:20270214T235959Z
+DTSTAMP:20270214T235959Z
+UID:easychair-cietia-27-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/cietia27\nReputatio
+ n score: 21/100\nTopics: computer science
+LOCATION:Maputo\, Mozambique
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Odysseus 2027 2027 — submission deadline (EasyChair)
 DTSTART:20270214T235959Z
 DTEND:20270214T235959Z
@@ -3162,16 +3161,6 @@ UID:easychair-asc-2027-phd-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/ascdf-4\nReputation
   score: 21/100
 LOCATION:Oklahoma City\, Oklahoma\, United States
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AIESC 2027 2027 — submission deadline (EasyChair)
-DTSTART:20270301T235959Z
-DTEND:20270301T235959Z
-DTSTAMP:20270301T235959Z
-UID:easychair-aiesc-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/AIESC2027\nReputati
- on score: 21/100
-LOCATION:Tokyo\, Japan
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ALLEGET-27 2027 — submission deadline (EasyChair)

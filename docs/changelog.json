@@ -1,5 +1,34 @@
 [
   {
+    "timestamp": "2026-12-19T13:06:43.097442+00:00",
+    "event": "seed_page_changed",
+    "conference_id": "ieee-case",
+    "conference": "IEEE CASE",
+    "url": "https://2026.ieeecase.org/",
+    "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"
+  },
+  {
+    "timestamp": "2026-12-19T13:06:43.097442+00:00",
+    "event": "removed",
+    "conference_id": "easychair-dph-2027-2027",
+    "conference": "DPH 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-19T13:06:43.097442+00:00",
+    "event": "added",
+    "conference_id": "easychair-cietia-27-2027",
+    "conference": "CIETIA'27 2027"
+  },
+  {
+    "timestamp": "2026-12-19T13:06:43.097442+00:00",
+    "event": "deadline_changed",
+    "conference_id": "easychair-aiesc-2027-2027",
+    "conference": "AIESC 2027 2027",
+    "deadline_type": "paper",
+    "old": "2027-03-01T23:59:59+00:00",
+    "new": "2027-01-20T23:59:59+00:00"
+  },
+  {
     "timestamp": "2026-12-18T13:07:22.970792+00:00",
     "event": "seed_page_changed",
     "conference_id": "ieee-case",
@@ -1264,29 +1293,5 @@
     "event": "added",
     "conference_id": "easychair-ccet-2027-2027",
     "conference": "CCET 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-ai-hcd-2027-2027",
-    "conference": "AI-HCD 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-icpadm-2027-2027",
-    "conference": "ICPADM 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-mostart-2027-2027",
-    "conference": "Mostart 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-tark-2027-2027",
-    "conference": "TARK 2027 2027"
   }
 ]
