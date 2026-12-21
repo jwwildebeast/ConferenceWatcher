@@ -1043,274 +1043,6 @@
     ]
   },
   {
-    "id": "easychair-eswc-2027-2027",
-    "title": "ESWC 2027",
-    "full_name": "24th European Semantic Web Conferenc",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/ESWC2027",
-    "place": "Nicosia, Cyprus",
-    "date": {
-      "start": "2027-05-23",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-17T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "knowledge-graphs"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-17 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": [
-      "computer science"
-    ]
-  },
-  {
-    "id": "easychair-norma2027-2027",
-    "title": "NORMA2027",
-    "full_name": "The 11th Nordic Conference on Mathematics Education",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/norma2027",
-    "place": "Tallinn, Estonia",
-    "date": {
-      "start": "2027-06-08",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-17T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "ai-in-mathematics-education",
-      "mathematics-curriculum-and-assessment",
-      "research-based-mathematics-teaching"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-17 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-emp-meth-26-27-2027",
-    "title": "Emp.Meth. 26/27",
-    "full_name": "Empirische Methoden: Forschungswerkstatt WaldXR 2.0 2027",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/empmeth2627",
-    "place": "Mönchengladbach, Germany",
-    "date": {
-      "start": "2027-01-26",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-18T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "digital-transformation",
-      "environmental-education",
-      "extended-reality",
-      "gamification"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-18 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-in2cop2027-2027",
-    "title": "IN2COP2027",
-    "full_name": "International Conference on Co-Creation Processes in Higher Education",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/IN2COP2027",
-    "place": "Bragança, Portugal",
-    "date": {
-      "start": "2027-01-26",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-18T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "cocreation-in-higher-education",
-      "educational-innovation",
-      "regional-development",
-      "university-industry-collaboration"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-18 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-upw-2027-2027",
-    "title": "UPW 2027",
-    "full_name": "ETAPS Understanding Proof Workshop",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/upw2027",
-    "place": "Copenhagen, Denmark",
-    "date": {
-      "start": "2027-04-10",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-18T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "automated-reasoning",
-      "formal-methods",
-      "neurosymbolic-methods",
-      "proof-explanation"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-18 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-iccabs-2027-2027",
-    "title": "ICCABS 2027",
-    "full_name": "15th International Conference on Computational Advances in Bio and Medical Sciences",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/ICCABS2027",
-    "place": "Philadelphia, Pennsylvania, United States",
-    "date": {
-      "start": "2027-02-21",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-18T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "bioinformatics",
-      "biomedical-informatics",
-      "computational-biology",
-      "health-informatics"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-18 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
     "id": "easychair-sccs2027-2027",
     "title": "SCCS2027",
     "full_name": "The 3rd Scientific Conference of the College of Sciences, Al-Nahrain University",
@@ -1334,50 +1066,6 @@
       "computer-science",
       "mathematics",
       "physics"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-20 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": [
-      "computer science"
-    ]
-  },
-  {
-    "id": "easychair-qsys2027-2027",
-    "title": "QSys2027",
-    "full_name": "IEEE International Conference on Quantum Computing and Communication Systems",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/qsys2027",
-    "place": "Dallas Fort-Worth, Texas, United States",
-    "date": {
-      "start": "2027-05-24",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-20T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "computer-science"
     ],
     "sources": [
       "easychair-smart-cfp"
@@ -1492,6 +1180,51 @@
     "topics": []
   },
   {
+    "id": "easychair-ieee-latin-iot-2027-2027",
+    "title": "IEEE Latin-IoT 2027",
+    "full_name": "IEEE Latin American Conference on Internet of Things",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/latinIoT2027",
+    "place": "Santiago, Chile",
+    "date": {
+      "start": "2027-04-28",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2026-12-20T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "cyber-physical-systems",
+      "embedded-systems",
+      "internet-of-things-(iot)",
+      "wireless-communications-and-networking"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2026-12-20 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": []
+  },
+  {
     "id": "easychair-aimce-27-2027",
     "title": "AIMCE'27",
     "full_name": "The 3rd International Workshop on Artificial Intelligence, Mechanical and Civil Engineering",
@@ -1582,98 +1315,6 @@
     "topics": [
       "computer science"
     ]
-  },
-  {
-    "id": "easychair-iccre-2027-2027",
-    "title": "ICCRE 2027",
-    "full_name": "2027 12th International Conference on Control and Robotics Engineering",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/ICCRE2027",
-    "place": "Hong Kong, China",
-    "date": {
-      "start": "2027-05-07",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-20T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "control-science",
-      "pattern-recognition",
-      "robotics-science",
-      "visual-servoing"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-20 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": [
-      "computer science"
-    ]
-  },
-  {
-    "id": "easychair-icaid-2027-2027",
-    "title": "ICAID 2027",
-    "full_name": "The International Conference on Artificial Intelligence and Data Engineering",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/ICAID2027",
-    "place": "Paris, France",
-    "date": {
-      "start": "2027-03-17",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-20T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "ai-security",
-      "ai-theory",
-      "data-engineering",
-      "intelligent-computing"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-20 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
   },
   {
     "id": "easychair-icah27-2027",
@@ -4751,6 +4392,50 @@
     ]
   },
   {
+    "id": "easychair-qsys2027-2027",
+    "title": "QSys2027",
+    "full_name": "IEEE International Conference on Quantum Computing and Communication Systems",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/qsys2027",
+    "place": "Dallas Fort-Worth, Texas, United States",
+    "date": {
+      "start": "2027-05-24",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-01-04T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-science"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-01-04 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
     "id": "easychair-mea-27-2027",
     "title": "MEA'27",
     "full_name": "More Electric Aircraft - Greener Aviation",
@@ -7697,6 +7382,53 @@
     ]
   },
   {
+    "id": "easychair-iccre-2027-2027",
+    "title": "ICCRE 2027",
+    "full_name": "2027 12th International Conference on Control and Robotics Engineering",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/ICCRE2027",
+    "place": "Hong Kong, China",
+    "date": {
+      "start": "2027-05-07",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-01-20T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "control-science",
+      "pattern-recognition",
+      "robotics-science",
+      "visual-servoing"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-01-20 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
     "id": "easychair-ceege-2027-2027",
     "title": "CEEGE 2027",
     "full_name": "2027 10th International Conference on Electrical Engineering and Green Energy",
@@ -7765,6 +7497,51 @@
       "knowledge-management",
       "mobile-learning",
       "user-behavior-modeling"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-01-20 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": []
+  },
+  {
+    "id": "easychair-icaid-2027-2027",
+    "title": "ICAID 2027",
+    "full_name": "The International Conference on Artificial Intelligence and Data Engineering",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/ICAID2027",
+    "place": "Paris, France",
+    "date": {
+      "start": "2027-03-17",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-01-20T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "ai-security",
+      "ai-theory",
+      "data-engineering",
+      "intelligent-computing"
     ],
     "sources": [
       "easychair-smart-cfp"
@@ -8992,53 +8769,6 @@
     ]
   },
   {
-    "id": "easychair-faim2027-2027",
-    "title": "FAIM2027",
-    "full_name": "The 36th International Conference of Flexible Automation and Intelligent Manufacturing",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/faim2027",
-    "place": "Gdańsk, Poland",
-    "date": {
-      "start": "2027-06-20",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2027-01-30T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "automation",
-      "manufacturing",
-      "robotics",
-      "sustainability"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2027-01-30 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": [
-      "computer science"
-    ]
-  },
-  {
     "id": "easychair-netapps2027-2027",
     "title": "NETAPPS2027",
     "full_name": "The 8th International Conference on Network Applications, Protocols and Services",
@@ -10182,6 +9912,53 @@
       "collaboration",
       "interactions",
       "robotics"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-02-01 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "easychair-faim2027-2027",
+    "title": "FAIM2027",
+    "full_name": "The 36th International Conference of Flexible Automation and Intelligent Manufacturing",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/faim2027",
+    "place": "Gdańsk, Poland",
+    "date": {
+      "start": "2027-06-20",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-02-01T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "automation",
+      "manufacturing",
+      "robotics",
+      "sustainability"
     ],
     "sources": [
       "easychair-smart-cfp"

@@ -4,16 +4,6 @@ PRODID:-//ConferenceWatcher//conferencewatcher//
 X-WR-CALNAME:ConferenceWatcher -- My Watchlist
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-SUMMARY:WSDM 2027 — Author notification (short papers)
-DTSTART:20261219T115959Z
-DTEND:20261219T115959Z
-DTSTAMP:20261219T115959Z
-UID:wsdm27-notification@conferencewatcher
-DESCRIPTION:Conference site: https://www.wsdm-conference.org/2027/\nReputa
- tion score: 70/100\nTopics: computer science\, big data
-LOCATION:Hong Kong\, Hong Kong
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ECIR 2027 — Author and early registration deadline
 DTSTART:20261222T115959Z
 DTEND:20261222T115959Z
@@ -42,16 +32,6 @@ UID:ecir27-registration@conferencewatcher
 DESCRIPTION:Conference site: https://www.ecir2027.co.uk/\nReputation score
  : 21/100\nTopics: computer science\, big data
 LOCATION:Southampton\, United Kingdom
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CHI 2027 — Decisions Notification
-DTSTART:20261218T115959Z
-DTEND:20261218T115959Z
-DTSTAMP:20261218T115959Z
-UID:chi27-notification@conferencewatcher
-DESCRIPTION:Conference site: https://chi2027.acm.org/\nReputation score: 3
- 4/100\nTopics: computer science
-LOCATION:Pittsburgh\, United States
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CHI 2027 — Publication-Ready Deadline
@@ -84,17 +64,6 @@ DESCRIPTION:Conference site: https://2027.ieee-icra.org/\nReputation score
  : 34/100\nTopics: computer science\, machine learning\, neural networks\, 
  transformer models\, multi-modal models
 LOCATION:Seoul\, South Korea
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Eurographics 2027 — Conditional acceptance or rejection notifica
- tion
-DTSTART:20261218T235959Z
-DTEND:20261218T235959Z
-DTSTAMP:20261218T235959Z
-UID:eurographics27-notification@conferencewatcher
-DESCRIPTION:Conference site: https://eg2027.isti.cnr.it/\nReputation score
- : 21/100\nTopics: computer science
-LOCATION:Lucca\, Italy
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eurographics 2027 — Revised version deadline
@@ -204,16 +173,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
 LOCATION:Dublin\, Ireland
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ESWC 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261217T235959Z
-DTEND:20261217T235959Z
-DTSTAMP:20261217T235959Z
-UID:easychair-eswc-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ESWC2027\nReputatio
- n score: 21/100\nTopics: computer science
-LOCATION:Nicosia\, Cyprus
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:SCCS2027 2027 — submission deadline (EasyChair)
 DTSTART:20261220T235959Z
 DTEND:20261220T235959Z
@@ -224,16 +183,6 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/sccs2027\nReputatio
 LOCATION:Baghdad\, Iraq
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:QSys2027 2027 — submission deadline (EasyChair)
-DTSTART:20261220T235959Z
-DTEND:20261220T235959Z
-DTSTAMP:20261220T235959Z
-UID:easychair-qsys2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/qsys2027\nReputatio
- n score: 21/100\nTopics: computer science
-LOCATION:Dallas Fort-Worth\, Texas\, United States
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:SLS&OPTIROB 2027 2027 — submission deadline (EasyChair)
 DTSTART:20261220T235959Z
 DTEND:20261220T235959Z
@@ -242,16 +191,6 @@ UID:easychair-sls-optirob-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/Optirob_2027\nReput
  ation score: 21/100\nTopics: computer science
 LOCATION:Venus\, Romania
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICCRE 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261220T235959Z
-DTEND:20261220T235959Z
-DTSTAMP:20261220T235959Z
-UID:easychair-iccre-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICCRE2027\nReputati
- on score: 21/100\nTopics: computer science
-LOCATION:Hong Kong\, China
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MIPRO 2027 2027 — submission deadline (EasyChair)
@@ -570,6 +509,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/noa2027\nReputation
 LOCATION:Bergen\, Norway
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:QSys2027 2027 — submission deadline (EasyChair)
+DTSTART:20270104T235959Z
+DTEND:20270104T235959Z
+DTSTAMP:20270104T235959Z
+UID:easychair-qsys2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/qsys2027\nReputatio
+ n score: 21/100\nTopics: computer science
+LOCATION:Dallas Fort-Worth\, Texas\, United States
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SA4AW 2027 2027 — submission deadline (EasyChair)
 DTSTART:20270105T235959Z
 DTEND:20270105T235959Z
@@ -836,6 +785,16 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/ICMERR2027\nReputat
 LOCATION:Paris\, France
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ICCRE 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270120T235959Z
+DTEND:20270120T235959Z
+DTSTAMP:20270120T235959Z
+UID:easychair-iccre-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/ICCRE2027\nReputati
+ on score: 21/100\nTopics: computer science
+LOCATION:Hong Kong\, China
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Nordic DiGRA 2027 2027 — submission deadline (EasyChair)
 DTSTART:20270124T235959Z
 DTEND:20270124T235959Z
@@ -904,16 +863,6 @@ UID:easychair-wcse-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/WCSE2027\nReputatio
  n score: 21/100\nTopics: computer science
 LOCATION:Seoul\, North Korea
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FAIM2027 2027 — submission deadline (EasyChair)
-DTSTART:20270130T235959Z
-DTEND:20270130T235959Z
-DTSTAMP:20270130T235959Z
-UID:easychair-faim2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/faim2027\nReputatio
- n score: 21/100\nTopics: computer science
-LOCATION:Gdańsk\, Poland
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ICCAD'27 2027 — submission deadline (EasyChair)
@@ -1003,6 +952,16 @@ UID:easychair-introb-27-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/introb27\nReputatio
  n score: 21/100\nTopics: computer science
 LOCATION:Budapest\, Hungary
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FAIM2027 2027 — submission deadline (EasyChair)
+DTSTART:20270201T235959Z
+DTEND:20270201T235959Z
+DTSTAMP:20270201T235959Z
+UID:easychair-faim2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/faim2027\nReputatio
+ n score: 21/100\nTopics: computer science
+LOCATION:Gdańsk\, Poland
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AIX2027 2027 — submission deadline (EasyChair)
