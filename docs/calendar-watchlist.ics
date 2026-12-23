@@ -118,17 +118,6 @@ DESCRIPTION:Conference site: https://warwick.ac.uk/fac/sci/dcs/aamas2027/
 LOCATION:Hanoi\, Vietnam
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:WWW 2027 — Rebuttal Period Start
-DTSTART:20261221T120000Z
-DTEND:20261221T120000Z
-DTSTAMP:20261221T120000Z
-UID:www27-rebuttal_start@conferencewatcher
-DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
- core: 21/100\nTopics: computer science\, machine learning\, big data\, neu
- ral networks\, transformer models\, multi-modal models
-LOCATION:Dublin\, Ireland
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:WWW 2027 — Result Release
 DTSTART:20261222T115959Z
 DTEND:20261222T115959Z
@@ -171,16 +160,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
  core: 21/100\nTopics: computer science\, machine learning\, big data\, neu
  ral networks\, transformer models\, multi-modal models
 LOCATION:Dublin\, Ireland
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SLS&OPTIROB 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261220T235959Z
-DTEND:20261220T235959Z
-DTSTAMP:20261220T235959Z
-UID:easychair-sls-optirob-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/Optirob_2027\nReput
- ation score: 21/100\nTopics: computer science
-LOCATION:Venus\, Romania
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MIPRO 2027 2027 — submission deadline (EasyChair)
@@ -540,16 +519,6 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/ICCTA2027\nReputati
 LOCATION:Vienna\, Australia
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:NPP2027 2027 — submission deadline (EasyChair)
-DTSTART:20270108T235959Z
-DTEND:20270108T235959Z
-DTSTAMP:20270108T235959Z
-UID:easychair-npp2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/npp2027\nReputation
-  score: 21/100\nTopics: computer science
-LOCATION:Oxford\, UK
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:AAMAS-DC'27 2027 — submission deadline (EasyChair)
 DTSTART:20270108T235959Z
 DTEND:20270108T235959Z
@@ -793,6 +762,16 @@ UID:easychair-iccre-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/ICCRE2027\nReputati
  on score: 21/100\nTopics: computer science
 LOCATION:Hong Kong\, China
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NPP2027 2027 — submission deadline (EasyChair)
+DTSTART:20270122T235959Z
+DTEND:20270122T235959Z
+DTSTAMP:20270122T235959Z
+UID:easychair-npp2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/npp2027\nReputation
+  score: 21/100\nTopics: computer science
+LOCATION:Oxford\, UK
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nordic DiGRA 2027 2027 — submission deadline (EasyChair)

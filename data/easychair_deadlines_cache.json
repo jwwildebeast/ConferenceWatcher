@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T13:08:07.292295+00:00",
+  "fetched_at": "2026-12-23T13:07:48.322446+00:00",
   "records": [
     {
       "id": "easychair-leap-hri-2027-2027",
@@ -1208,7 +1208,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-22T23:59:59+00:00",
+          "when": "2026-12-31T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -1224,7 +1224,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-22 submission deadline)."
+      "note": "From EasyChair Smart CFP (2026-12-31 submission deadline)."
     },
     {
       "id": "easychair-icams-2027-2027",
@@ -7140,7 +7140,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2027-01-08T23:59:59+00:00",
+          "when": "2027-01-22T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -7153,7 +7153,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2027-01-08 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-22 submission deadline)."
     },
     {
       "id": "easychair-digital-twin-2027-2026",
@@ -16674,39 +16674,6 @@
       "note": "From EasyChair Smart CFP (2026-11-30 submission deadline)."
     },
     {
-      "id": "easychair-ich-2026-2026",
-      "title": "ICH 2026",
-      "full_name": "InterHeritage: Interfaces for Construction Heritage",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ich2026",
-      "place": "Turin, Italy",
-      "date": {
-        "start": null,
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-10-19T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "construction-history-and-digital-humanities",
-        "cultural-heritage",
-        "information-visualisation-and-data-representation",
-        "interactive-surfaces-and-spaces"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-10-19 submission deadline)."
-    },
-    {
       "id": "easychair-set-iv-2027-2027",
       "title": "SET-IV-2027",
       "full_name": "Entrepreneurship Ahead: AI, Innovation, and Transformative Learning Systems",
@@ -24582,39 +24549,6 @@
       "note": "From EasyChair Smart CFP (2026-07-30 submission deadline)."
     },
     {
-      "id": "easychair-icpe-2026-2026",
-      "title": "ICPE 2026",
-      "full_name": "2026 the 7th International Conference on Power Engineering",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ICPE2026",
-      "place": "Jilin, China",
-      "date": {
-        "start": "2026-11-20",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-10-10T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "electrical-machines",
-        "electromagnetic-compatibility",
-        "energy-systems",
-        "photovoltaics"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-10-10 submission deadline)."
-    },
-    {
       "id": "easychair-mlet-2027-2027",
       "title": "MLET 2027",
       "full_name": "2027 International Conference on Modern Learning and Educational Technology",
@@ -26688,39 +26622,6 @@
       "note": "From EasyChair Smart CFP (2026-07-31 submission deadline)."
     },
     {
-      "id": "easychair-i3da2026-2026",
-      "title": "I3DA2026",
-      "full_name": "Immersive and 3D Audio 2026",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/I3DA2026",
-      "place": "Venice, Italy",
-      "date": {
-        "start": "2026-11-19",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-05-18T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "3d-audio",
-        "acoustics",
-        "digital-twins",
-        "immersive-audio"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-05-18 submission deadline)."
-    },
-    {
       "id": "easychair-iass-iwss-2026-2026",
       "title": "IASS-IWSS 2026",
       "full_name": "IASS 2026 Symposium - IWSS 2026 joint conference, R-Evolution of Shapes: Sustainability, Re-Use, and New Design Paradigms",
@@ -27329,39 +27230,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-04-24 submission deadline)."
-    },
-    {
-      "id": "easychair-iceb2026-2026",
-      "title": "ICEB2026",
-      "full_name": "The 26th International Conference on Electronic Business",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ICEB2026",
-      "place": "Beijing, China",
-      "date": {
-        "start": "2026-07-16",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-04-01T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "artificial-intelligence",
-        "big-data-analytics",
-        "digital-economy",
-        "service-science"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-04-01 submission deadline)."
     },
     {
       "id": "easychair-stiswb2026-2026",
