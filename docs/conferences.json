@@ -1043,230 +1043,6 @@
     ]
   },
   {
-    "id": "easychair-mipro-2027-2027",
-    "title": "MIPRO 2027",
-    "full_name": "50th Jubilee MIPRO ICT and Electronics Convention",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/mipro2027",
-    "place": "Opatija, Croatia",
-    "date": {
-      "start": "2027-05-31",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-21T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "artificial-intelligence",
-      "cybersecurity",
-      "high-performance-computing",
-      "robotics"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-21 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": [
-      "computer science"
-    ]
-  },
-  {
-    "id": "easychair-airc06-2027",
-    "title": "AIRC06",
-    "full_name": "6th Annual International Research Conference",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/airc06",
-    "place": "Lucknow, India",
-    "date": {
-      "start": "2027-02-25",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-21T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "business-and-management"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-21 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-cdrf2027-2027",
-    "title": "CDRF2027",
-    "full_name": "2027 International Conference on Computational Design and Robotic Fabrication",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/CDRF2027",
-    "place": "London, UK",
-    "date": {
-      "start": "2027-07-07",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-21T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "architecture",
-      "computational-design",
-      "digital-construction",
-      "robotic-fabrication"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-21 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-pdsf-2027-2027",
-    "title": "PDSF 2027",
-    "full_name": "Paris Defence and Strategy Forum 2O27",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/PDSF2027",
-    "place": "Paris, France",
-    "date": {
-      "start": "2027-03-08",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-21T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "ai-hmi-cybersecurity-digital-threats",
-      "cognitive-warfare-human-behaviour",
-      "is-defence-crisis-response-geopolitics",
-      "strategy-defence-and-security-innovation"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-21 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-viicpsp-2027-2027",
-    "title": "VIICPSP-2027",
-    "full_name": "VII Conferencia Puertorriqueña de Salud Pública (VII-CPSP)",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/VIICPSP_2027",
-    "place": "San Juan, Puerto Rico",
-    "date": {
-      "start": "2027-04-27",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-21T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "comunidad-y-entornos-saludables",
-      "formación-y-competencias-en-sp",
-      "políticas-y-sistemas-de-salud",
-      "transformación-social-salud-pública"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-21 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
     "id": "easychair-iss-2027-2027",
     "title": "ISS 2027",
     "full_name": "Infox sur Seine 2027",
@@ -1357,29 +1133,29 @@
     "topics": []
   },
   {
-    "id": "easychair-sccs2027-2027",
-    "title": "SCCS2027",
-    "full_name": "The 3rd Scientific Conference of the College of Sciences, Al-Nahrain University",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/sccs2027",
-    "place": "Baghdad, Iraq",
+    "id": "easychair-engineering-advances-2026-2026",
+    "title": "Engineering Advances 2026",
+    "full_name": "Engineering Advances 2026: Third International Conference",
+    "year": 2026,
+    "link": "https://easychair.org/cfp/engineeringadvances2026",
+    "place": "Loni, Ahilyanagar, India",
     "date": {
-      "start": "2027-01-27",
+      "start": "2026-12-30",
       "end": null
     },
     "deadlines": [
       {
         "type": "paper",
         "label": "submission deadline (EasyChair)",
-        "when": "2026-12-24T23:59:59+00:00",
+        "when": "2026-12-25T23:59:59+00:00",
         "timezone_source": "UTC"
       }
     ],
     "tags": [
-      "chemistry",
-      "computer-science",
-      "mathematics",
-      "physics"
+      "computer-engineering",
+      "energy",
+      "engineering",
+      "materials"
     ],
     "sources": [
       "easychair-smart-cfp"
@@ -1387,7 +1163,7 @@
     "basis": "computed",
     "rankings": {},
     "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-24 submission deadline).",
+    "note": "From EasyChair Smart CFP (2026-12-25 submission deadline).",
     "reputation": {
       "score": 21,
       "basis": "computed",
@@ -1399,9 +1175,7 @@
         "hindex_normalized": 0.0
       }
     },
-    "topics": [
-      "computer science"
-    ]
+    "topics": []
   },
   {
     "id": "easychair-emc2-2027",
@@ -4072,6 +3846,53 @@
       }
     },
     "topics": []
+  },
+  {
+    "id": "easychair-sccs2027-2027",
+    "title": "SCCS2027",
+    "full_name": "The 3rd Scientific Conference of the College of Sciences, Al-Nahrain University",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/sccs2027",
+    "place": "Baghdad, Iraq",
+    "date": {
+      "start": "2027-01-27",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-01-05T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "chemistry",
+      "computer-science",
+      "mathematics",
+      "physics"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-01-05 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
   },
   {
     "id": "easychair-ombee27-2027",
@@ -7109,6 +6930,51 @@
     "topics": [
       "computer science"
     ]
+  },
+  {
+    "id": "easychair-aimce-27-2027",
+    "title": "AIMCE'27",
+    "full_name": "The 3rd International Workshop on Artificial Intelligence, Mechanical and Civil Engineering",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/aimce27",
+    "place": "Casablanca, Morocco",
+    "date": {
+      "start": "2027-04-08",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-01-20T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "artificial-intelligence",
+      "civil-engineering",
+      "electrical-engineering",
+      "mechanical-engineering"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-01-20 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": []
   },
   {
     "id": "easychair-iccre-2027-2027",

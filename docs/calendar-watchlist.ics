@@ -4,16 +4,6 @@ PRODID:-//ConferenceWatcher//conferencewatcher//
 X-WR-CALNAME:ConferenceWatcher -- My Watchlist
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-SUMMARY:ECIR 2027 — Author and early registration deadline
-DTSTART:20261222T115959Z
-DTEND:20261222T115959Z
-DTSTAMP:20261222T115959Z
-UID:ecir27-registration@conferencewatcher
-DESCRIPTION:Conference site: https://www.ecir2027.co.uk/\nReputation score
- : 21/100\nTopics: computer science\, big data
-LOCATION:Southampton\, United Kingdom
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ECIR 2027 — Tutorial camera-ready deadline
 DTSTART:20270111T115959Z
 DTEND:20270111T115959Z
@@ -96,17 +86,6 @@ DESCRIPTION:Conference site: https://eg2027.isti.cnr.it/\nReputation score
 LOCATION:Lucca\, Italy
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:AAMAS 2027 — Author notification
-DTSTART:20261222T115959Z
-DTEND:20261222T115959Z
-DTSTAMP:20261222T115959Z
-UID:aamas27-notification@conferencewatcher
-DESCRIPTION:Conference site: https://warwick.ac.uk/fac/sci/dcs/aamas2027/
- \nReputation score: 70/100\nTopics: computer science\, machine learning\, 
- neural networks\, transformer models\, multi-modal models
-LOCATION:Hanoi\, Vietnam
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:AAMAS 2027 — Camera-ready deadline
 DTSTART:20270126T115959Z
 DTEND:20270126T115959Z
@@ -116,17 +95,6 @@ DESCRIPTION:Conference site: https://warwick.ac.uk/fac/sci/dcs/aamas2027/
  \nReputation score: 70/100\nTopics: computer science\, machine learning\, 
  neural networks\, transformer models\, multi-modal models
 LOCATION:Hanoi\, Vietnam
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:WWW 2027 — Result Release
-DTSTART:20261222T115959Z
-DTEND:20261222T115959Z
-DTSTAMP:20261222T115959Z
-UID:www27-review_release@conferencewatcher
-DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
- core: 21/100\nTopics: computer science\, machine learning\, big data\, neu
- ral networks\, transformer models\, multi-modal models
-LOCATION:Dublin\, Ireland
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:WWW 2027 — Rebuttal Period End
@@ -160,26 +128,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
  core: 21/100\nTopics: computer science\, machine learning\, big data\, neu
  ral networks\, transformer models\, multi-modal models
 LOCATION:Dublin\, Ireland
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MIPRO 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261221T235959Z
-DTEND:20261221T235959Z
-DTSTAMP:20261221T235959Z
-UID:easychair-mipro-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/mipro2027\nReputati
- on score: 21/100\nTopics: computer science
-LOCATION:Opatija\, Croatia
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SCCS2027 2027 — submission deadline (EasyChair)
-DTSTART:20261224T235959Z
-DTEND:20261224T235959Z
-DTSTAMP:20261224T235959Z
-UID:easychair-sccs2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/sccs2027\nReputatio
- n score: 21/100\nTopics: computer science
-LOCATION:Baghdad\, Iraq
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:EMC2 2027 — submission deadline (EasyChair)
@@ -496,6 +444,16 @@ UID:easychair-qsys2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/qsys2027\nReputatio
  n score: 21/100\nTopics: computer science
 LOCATION:Dallas Fort-Worth\, Texas\, United States
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SCCS2027 2027 — submission deadline (EasyChair)
+DTSTART:20270105T235959Z
+DTEND:20270105T235959Z
+DTSTAMP:20270105T235959Z
+UID:easychair-sccs2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/sccs2027\nReputatio
+ n score: 21/100\nTopics: computer science
+LOCATION:Baghdad\, Iraq
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SA4AW 2027 2027 — submission deadline (EasyChair)

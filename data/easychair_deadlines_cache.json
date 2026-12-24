@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T13:07:48.322446+00:00",
+  "fetched_at": "2026-12-24T13:07:33.167219+00:00",
   "records": [
     {
       "id": "easychair-leap-hri-2027-2027",
@@ -4045,7 +4045,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-24T23:59:59+00:00",
+          "when": "2027-01-05T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -4061,7 +4061,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-24 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-05 submission deadline)."
     },
     {
       "id": "easychair-in2cop2027-2027",
@@ -11576,37 +11576,6 @@
       "note": "From EasyChair Smart CFP (2026-12-15 submission deadline)."
     },
     {
-      "id": "easychair-sdd-2026-2026",
-      "title": "SDD 2026",
-      "full_name": "Swansea–Delhi Dialogue — An Advanced Research Methods Workshop",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/SDD26",
-      "place": "Online, UK",
-      "date": {
-        "start": "2026-11-24",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-11-22T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "publishing",
-        "research-methods"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-11-22 submission deadline)."
-    },
-    {
       "id": "easychair-ocwic-2027-2027",
       "title": "OCWiC 2027",
       "full_name": "Ohio Celebration of Women in Computing 2027",
@@ -11813,7 +11782,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-20T23:59:59+00:00",
+          "when": "2026-12-25T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -11829,7 +11798,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-20 submission deadline)."
+      "note": "From EasyChair Smart CFP (2026-12-25 submission deadline)."
     },
     {
       "id": "easychair-rmw2027-2027",
@@ -14620,7 +14589,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2026-12-20T23:59:59+00:00",
+          "when": "2027-01-20T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -14636,7 +14605,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-12-20 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-01-20 submission deadline)."
     },
     {
       "id": "easychair-dsmie-2027-2027",
@@ -22850,39 +22819,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-10-15 submission deadline)."
-    },
-    {
-      "id": "easychair-74th-ewgcfm-2026",
-      "title": "74th EWGCFM",
-      "full_name": "74th Euro Working Group for Commodities and Financial Modelling",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ewgcfm74",
-      "place": "La Romana, Dominican Republic",
-      "date": {
-        "start": "2026-11-22",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-07-31T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "asset-pricing",
-        "commodities-and-energy-markets",
-        "corporate-finance",
-        "financial-modelling-and-econometrics"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-07-31 submission deadline)."
     },
     {
       "id": "easychair-comforen2027-2027",
