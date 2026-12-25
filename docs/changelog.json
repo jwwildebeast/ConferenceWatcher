@@ -1,5 +1,52 @@
 [
   {
+    "timestamp": "2026-12-25T13:07:43.095652+00:00",
+    "event": "seed_page_changed",
+    "conference_id": "ieee-case",
+    "conference": "IEEE CASE",
+    "url": "https://2026.ieeecase.org/",
+    "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"
+  },
+  {
+    "timestamp": "2026-12-25T13:07:43.095652+00:00",
+    "event": "removed",
+    "conference_id": "siggraph27",
+    "conference": "SIGGRAPH 2027"
+  },
+  {
+    "timestamp": "2026-12-25T13:07:43.095652+00:00",
+    "event": "removed",
+    "conference_id": "icdar2027",
+    "conference": "ICDAR 2027"
+  },
+  {
+    "timestamp": "2026-12-25T13:07:43.095652+00:00",
+    "event": "removed",
+    "conference_id": "cvpr27",
+    "conference": "CVPR 2027"
+  },
+  {
+    "timestamp": "2026-12-25T13:07:43.095652+00:00",
+    "event": "removed",
+    "conference_id": "naacl27",
+    "conference": "NAACL 2027"
+  },
+  {
+    "timestamp": "2026-12-25T13:07:43.095652+00:00",
+    "event": "removed",
+    "conference_id": "wsdm27",
+    "conference": "WSDM 2027"
+  },
+  {
+    "timestamp": "2026-12-25T13:07:43.095652+00:00",
+    "event": "deadline_changed",
+    "conference_id": "easychair-eems-2027-2027",
+    "conference": "EEMS 2027 2027",
+    "deadline_type": "paper",
+    "old": "2027-01-10T23:59:59+00:00",
+    "new": "2027-03-25T23:59:59+00:00"
+  },
+  {
     "timestamp": "2026-12-24T13:07:37.284577+00:00",
     "event": "seed_page_changed",
     "conference_id": "ieee-case",
@@ -1302,47 +1349,5 @@
     "event": "added",
     "conference_id": "easychair-wordic-27-2027",
     "conference": "WorDic 27 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-pesa-2027-2027",
-    "conference": "PESA 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-icsss2027-2027",
-    "conference": "ICSSS2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-issw36-2027",
-    "conference": "ISSW36 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-aees2027-2027",
-    "conference": "AEES2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-bdai-2027-2027",
-    "conference": "BDAI 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-eamcon-2027-2027",
-    "conference": "EAMCON 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-ismds-2027-2027",
-    "conference": "ISMDS 2027 2027"
   }
 ]

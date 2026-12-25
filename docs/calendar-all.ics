@@ -867,16 +867,6 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/doors2027\nReputati
 LOCATION:Zhytomyr\, Ukraine
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EEMS 2027 2027 — submission deadline (EasyChair)
-DTSTART:20270110T235959Z
-DTEND:20270110T235959Z
-DTSTAMP:20270110T235959Z
-UID:easychair-eems-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/EEMS2027\nReputatio
- n score: 21/100
-LOCATION:Hangzhou\, China
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:BIS 2027 2027 — submission deadline (EasyChair)
 DTSTART:20270110T235959Z
 DTEND:20270110T235959Z
@@ -3474,6 +3464,16 @@ UID:easychair-logic-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/LOGIC_2027\nReputat
  ion score: 21/100
 LOCATION:Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EEMS 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270325T235959Z
+DTEND:20270325T235959Z
+DTSTAMP:20270325T235959Z
+UID:easychair-eems-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/EEMS2027\nReputatio
+ n score: 21/100
+LOCATION:Ningbo\, China
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CCET 2027 2027 — submission deadline (EasyChair)

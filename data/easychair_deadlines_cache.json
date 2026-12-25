@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T13:07:33.167219+00:00",
+  "fetched_at": "2026-12-25T13:07:38.555844+00:00",
   "records": [
     {
       "id": "easychair-leap-hri-2027-2027",
@@ -5940,7 +5940,7 @@
       "full_name": "2027 2nd International Conference on Electromagnetic Engineering & Microwave Systems",
       "year": 2027,
       "link": "https://easychair.org/cfp/EEMS2027",
-      "place": "Hangzhou, China",
+      "place": "Ningbo, China",
       "date": {
         "start": "2027-06-11",
         "end": null
@@ -5949,7 +5949,7 @@
         {
           "type": "paper",
           "label": "submission deadline (EasyChair)",
-          "when": "2027-01-10T23:59:59+00:00",
+          "when": "2027-03-25T23:59:59+00:00",
           "timezone_source": "UTC"
         }
       ],
@@ -5965,7 +5965,7 @@
       "basis": "computed",
       "rankings": {},
       "hindex": null,
-      "note": "From EasyChair Smart CFP (2027-01-10 submission deadline)."
+      "note": "From EasyChair Smart CFP (2027-03-25 submission deadline)."
     },
     {
       "id": "easychair-bdai-2027-2027",
@@ -14512,36 +14512,6 @@
       "note": "From EasyChair Smart CFP (2026-09-30 submission deadline)."
     },
     {
-      "id": "easychair-wsis-2026-2026",
-      "title": "WSIS 2026",
-      "full_name": "Workshop on Secure and Intelligent Systems (in Conjunction with the 19th International Conference on Internet of Things and Smart Spaces)",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/WSIS-2026",
-      "place": "Hanoi, Viet Nam",
-      "date": {
-        "start": "2026-11-23",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-10-08T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "computer-science"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-10-08 submission deadline)."
-    },
-    {
       "id": "easychair-wmt-2026-2026",
       "title": "WMT 2026",
       "full_name": "When Materials Think: Computational Materials for Mobile and Ubiquitous Interaction",
@@ -16963,39 +16933,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-08-24 submission deadline)."
-    },
-    {
-      "id": "easychair-icsic-2026-2026",
-      "title": "ICSIC 2026",
-      "full_name": "The 6th International Computer Sciences and Informatics Conference",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ICSIC2026",
-      "place": "amman, Jordan",
-      "date": {
-        "start": "2026-11-24",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-10-25T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "artificial-intelligence",
-        "computer-vision",
-        "security",
-        "technology-trends"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-10-25 submission deadline)."
     },
     {
       "id": "easychair-icite-2026-2026",
@@ -23686,39 +23623,6 @@
       "note": "From EasyChair Smart CFP (2026-11-04 submission deadline)."
     },
     {
-      "id": "easychair-iceccs2026-2026",
-      "title": "ICECCS2026",
-      "full_name": "The 30th International Conference on Engineering of Complex Computer Systems (Deadline Extended!)",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ICECCS2026",
-      "place": "Brisbane, Australia",
-      "date": {
-        "start": "2026-11-23",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-07-20T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "llms-and-ai-driven-systems",
-        "quantum-software-and-blockchain-applications",
-        "security-reliability-and-dependability",
-        "software-engineering"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-07-20 submission deadline)."
-    },
-    {
       "id": "easychair-rails-2026-2026",
       "title": "RAILS 2026",
       "full_name": "Research Applications in Library and Information Studies 2026",
@@ -26394,39 +26298,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-10-25 submission deadline)."
-    },
-    {
-      "id": "easychair-icsrs-2026-2026",
-      "title": "ICSRS 2026",
-      "full_name": "The 10th International Conference on System Reliability and Safety",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ICSRS2026",
-      "place": "Rome, Italy",
-      "date": {
-        "start": "2026-11-23",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-10-10T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "data-analysis",
-        "machine-learning",
-        "safety-management",
-        "structural-reliability"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-10-10 submission deadline)."
     },
     {
       "id": "easychair-icscge-2026-2026",
