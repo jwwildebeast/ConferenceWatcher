@@ -1,5 +1,55 @@
 [
   {
+    "timestamp": "2026-12-26T13:06:27.239342+00:00",
+    "event": "seed_page_changed",
+    "conference_id": "ieee-case",
+    "conference": "IEEE CASE",
+    "url": "https://2026.ieeecase.org/",
+    "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"
+  },
+  {
+    "timestamp": "2026-12-26T13:06:27.239342+00:00",
+    "event": "removed",
+    "conference_id": "easychair-wistp-2027-2027",
+    "conference": "WISTP 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-26T13:06:27.239342+00:00",
+    "event": "removed",
+    "conference_id": "easychair-iss-2027-2027",
+    "conference": "ISS 2027 2027"
+  },
+  {
+    "timestamp": "2026-12-26T13:06:27.239342+00:00",
+    "event": "added",
+    "conference_id": "siggraph27",
+    "conference": "SIGGRAPH 2027"
+  },
+  {
+    "timestamp": "2026-12-26T13:06:27.239342+00:00",
+    "event": "added",
+    "conference_id": "icdar2027",
+    "conference": "ICDAR 2027"
+  },
+  {
+    "timestamp": "2026-12-26T13:06:27.239342+00:00",
+    "event": "added",
+    "conference_id": "cvpr27",
+    "conference": "CVPR 2027"
+  },
+  {
+    "timestamp": "2026-12-26T13:06:27.239342+00:00",
+    "event": "added",
+    "conference_id": "naacl27",
+    "conference": "NAACL 2027"
+  },
+  {
+    "timestamp": "2026-12-26T13:06:27.239342+00:00",
+    "event": "added",
+    "conference_id": "wsdm27",
+    "conference": "WSDM 2027"
+  },
+  {
     "timestamp": "2026-12-25T13:07:43.095652+00:00",
     "event": "seed_page_changed",
     "conference_id": "ieee-case",
@@ -1292,62 +1342,5 @@
     "deadline_type": "paper",
     "old": "2026-12-10T23:59:59+00:00",
     "new": "2027-01-10T23:59:59+00:00"
-  },
-  {
-    "timestamp": "2026-12-11T13:10:21.507846+00:00",
-    "event": "deadline_changed",
-    "conference_id": "easychair-aipe-2027-2027",
-    "conference": "AIPE 2027 2027",
-    "deadline_type": "paper",
-    "old": "2026-12-10T23:59:59+00:00",
-    "new": "2027-01-05T23:59:59+00:00"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "seed_page_changed",
-    "conference_id": "ieee-case",
-    "conference": "IEEE CASE",
-    "url": "https://2026.ieeecase.org/",
-    "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "seed_page_changed",
-    "conference_id": "wsc",
-    "conference": "WSC",
-    "url": "https://meetings.informs.org/wordpress/wsc2026/call-for-papers/",
-    "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "seed_page_changed",
-    "conference_id": "iise-annual",
-    "conference": "IISE Annual Conference & Expo",
-    "url": "https://www.iise.org/annual/",
-    "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-imri-2028-2028",
-    "conference": "iMRI 2028 2028"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-ogc2027-2027",
-    "conference": "OGC2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-isps-2027-2027",
-    "conference": "ISPS 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-11T03:05:55.363012+00:00",
-    "event": "added",
-    "conference_id": "easychair-wordic-27-2027",
-    "conference": "WorDic 27 2027"
   }
 ]

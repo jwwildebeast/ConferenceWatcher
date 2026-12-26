@@ -967,3 +967,11 @@
 {"timestamp": "2026-12-25T13:07:43.095652+00:00", "event": "removed", "conference_id": "icdar2027", "conference": "ICDAR 2027"}
 {"timestamp": "2026-12-25T13:07:43.095652+00:00", "event": "removed", "conference_id": "siggraph27", "conference": "SIGGRAPH 2027"}
 {"timestamp": "2026-12-25T13:07:43.095652+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2026-12-26T13:06:27.239342+00:00", "event": "added", "conference_id": "wsdm27", "conference": "WSDM 2027"}
+{"timestamp": "2026-12-26T13:06:27.239342+00:00", "event": "added", "conference_id": "naacl27", "conference": "NAACL 2027"}
+{"timestamp": "2026-12-26T13:06:27.239342+00:00", "event": "added", "conference_id": "cvpr27", "conference": "CVPR 2027"}
+{"timestamp": "2026-12-26T13:06:27.239342+00:00", "event": "added", "conference_id": "icdar2027", "conference": "ICDAR 2027"}
+{"timestamp": "2026-12-26T13:06:27.239342+00:00", "event": "added", "conference_id": "siggraph27", "conference": "SIGGRAPH 2027"}
+{"timestamp": "2026-12-26T13:06:27.239342+00:00", "event": "removed", "conference_id": "easychair-iss-2027-2027", "conference": "ISS 2027 2027"}
+{"timestamp": "2026-12-26T13:06:27.239342+00:00", "event": "removed", "conference_id": "easychair-wistp-2027-2027", "conference": "WISTP 2027 2027"}
+{"timestamp": "2026-12-26T13:06:27.239342+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}

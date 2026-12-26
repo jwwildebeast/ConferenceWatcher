@@ -130,26 +130,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
 LOCATION:Dublin\, Ireland
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ISS 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261223T235959Z
-DTEND:20261223T235959Z
-DTSTAMP:20261223T235959Z
-UID:easychair-iss-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ISS2027\nReputation
-  score: 21/100
-LOCATION:Paris\, France
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:WISTP 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261223T235959Z
-DTEND:20261223T235959Z
-DTSTAMP:20261223T235959Z
-UID:easychair-wistp-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/WISTP2027\nReputati
- on score: 21/100
-LOCATION:Djerba\, Tunisia
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Engineering Advances 2026 2026 — submission deadline (EasyChair)
 DTSTART:20261225T235959Z
 DTEND:20261225T235959Z

@@ -212,6 +212,80 @@
     ]
   },
   {
+    "id": "wsdm27",
+    "title": "WSDM",
+    "full_name": "ACM International Conference on Web Search and Data Mining",
+    "year": 2027,
+    "link": "https://www.wsdm-conference.org/2027/",
+    "place": "Hong Kong, Hong Kong",
+    "date": {
+      "start": "2027-02-15",
+      "end": "2027-02-19"
+    },
+    "deadlines": [
+      {
+        "type": "abstract",
+        "label": "Abstract submission (full papers)",
+        "when": "2026-08-18T11:59:59+00:00",
+        "timezone_source": "AoE"
+      },
+      {
+        "type": "paper",
+        "label": "Paper submission (full papers)",
+        "when": "2026-08-25T11:59:59+00:00",
+        "timezone_source": "AoE"
+      },
+      {
+        "type": "notification",
+        "label": "Author notification (full papers)",
+        "when": "2026-11-03T11:59:59+00:00",
+        "timezone_source": "AoE"
+      },
+      {
+        "type": "paper",
+        "label": "Paper submission (short papers)",
+        "when": "2026-11-18T11:59:59+00:00",
+        "timezone_source": "AoE"
+      },
+      {
+        "type": "notification",
+        "label": "Author notification (short papers)",
+        "when": "2026-12-19T11:59:59+00:00",
+        "timezone_source": "AoE"
+      }
+    ],
+    "tags": [
+      "data-mining",
+      "web-search"
+    ],
+    "sources": [
+      "ai-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {
+      "ccf": "B",
+      "core": "A*",
+      "thcpl": "B"
+    },
+    "hindex": null,
+    "note": null,
+    "reputation": {
+      "score": 70,
+      "basis": "computed",
+      "signals": {
+        "core_rank": "A*",
+        "ccf_rank": "B",
+        "rank_base_score": 100,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science",
+      "big data"
+    ]
+  },
+  {
     "id": "3dv27",
     "title": "3DV",
     "full_name": "International Conference on 3D Vision",
@@ -827,6 +901,58 @@
     ]
   },
   {
+    "id": "naacl27",
+    "title": "NAACL",
+    "full_name": "The Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics",
+    "year": 2027,
+    "link": "https://2027.naacl.org/",
+    "place": "San Francisco, USA",
+    "date": {
+      "start": "2027-06-01",
+      "end": "2027-06-05"
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": null,
+        "when": "2026-10-13T11:59:59+00:00",
+        "timezone_source": "AoE"
+      }
+    ],
+    "tags": [
+      "natural-language-processing"
+    ],
+    "sources": [
+      "ai-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {
+      "ccf": "B",
+      "core": "A",
+      "thcpl": "B"
+    },
+    "hindex": 132,
+    "note": "All submissions must be done through ARR. More info <a href='https://2027.naacl.org/'>here</a>.",
+    "reputation": {
+      "score": 73,
+      "basis": "computed",
+      "signals": {
+        "core_rank": "A",
+        "ccf_rank": "B",
+        "rank_base_score": 85,
+        "hindex": 132,
+        "hindex_normalized": 44.0
+      }
+    },
+    "topics": [
+      "computer science",
+      "large language models",
+      "neural networks",
+      "transformer models",
+      "multi-modal models"
+    ]
+  },
+  {
     "id": "www27",
     "title": "WWW",
     "full_name": "The Web Conference",
@@ -915,96 +1041,6 @@
       "transformer models",
       "multi-modal models"
     ]
-  },
-  {
-    "id": "easychair-iss-2027-2027",
-    "title": "ISS 2027",
-    "full_name": "Infox sur Seine 2027",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/ISS2027",
-    "place": "Paris, France",
-    "date": {
-      "start": "2027-03-18",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-23T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "ai-and-disiniformation",
-      "disinformation",
-      "fake-news",
-      "impact-of-disinformation"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-23 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-wistp-2027-2027",
-    "title": "WISTP 2027",
-    "full_name": "15th International Conference on Information Security Theory and Practice",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/WISTP2027",
-    "place": "Djerba, Tunisia",
-    "date": {
-      "start": "2027-03-19",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-23T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "artificial-intelligence",
-      "cryptography",
-      "privacy",
-      "security"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-23 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
   },
   {
     "id": "easychair-engineering-advances-2026-2026",
@@ -20708,6 +20744,136 @@
     "rankings": {},
     "hindex": null,
     "note": "From EasyChair Smart CFP (2028-07-01 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science"
+    ]
+  },
+  {
+    "id": "cvpr27",
+    "title": "CVPR",
+    "full_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "year": 2027,
+    "link": "https://cvpr.thecvf.com/",
+    "place": "Seattle, USA",
+    "date": {
+      "start": "2027-06-19",
+      "end": "2027-06-26"
+    },
+    "deadlines": [],
+    "tags": [
+      "computer-vision",
+      "machine-learning",
+      "optimization-methods",
+      "representation-learning",
+      "robotics"
+    ],
+    "sources": [
+      "ai-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {
+      "ccf": "A",
+      "core": "A*",
+      "thcpl": "A"
+    },
+    "hindex": 450,
+    "note": "Submission deadlines to be announced.",
+    "reputation": {
+      "score": 100,
+      "basis": "computed",
+      "signals": {
+        "core_rank": "A*",
+        "ccf_rank": "A",
+        "rank_base_score": 100,
+        "hindex": 450,
+        "hindex_normalized": 100.0
+      }
+    },
+    "topics": [
+      "computer science",
+      "optimization",
+      "machine learning",
+      "neural networks",
+      "transformer models",
+      "multi-modal models"
+    ]
+  },
+  {
+    "id": "icdar2027",
+    "title": "ICDAR",
+    "full_name": "International Conference on Document Analysis and Recognition",
+    "year": 2027,
+    "link": "https://icdar2027.org/",
+    "place": "Kuala Lumpur, Malaysia",
+    "date": {
+      "start": "2027-08-18",
+      "end": "2027-08-22"
+    },
+    "deadlines": [],
+    "tags": [
+      "computer-vision"
+    ],
+    "sources": [
+      "ai-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {
+      "ccf": "C",
+      "core": "A",
+      "thcpl": "B"
+    },
+    "hindex": null,
+    "note": null,
+    "reputation": {
+      "score": 59,
+      "basis": "computed",
+      "signals": {
+        "core_rank": "A",
+        "ccf_rank": "C",
+        "rank_base_score": 85,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science",
+      "neural networks",
+      "multi-modal models"
+    ]
+  },
+  {
+    "id": "siggraph27",
+    "title": "SIGGRAPH",
+    "full_name": "Conference on Computer Graphics and Interactive Techniques",
+    "year": 2027,
+    "link": "https://www.siggraph.org/",
+    "place": "Anaheim, United States",
+    "date": {
+      "start": "2027-08-08",
+      "end": "2027-08-12"
+    },
+    "deadlines": [],
+    "tags": [
+      "computer-graphics"
+    ],
+    "sources": [
+      "ai-deadlines"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": null,
     "reputation": {
       "score": 21,
       "basis": "computed",

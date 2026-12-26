@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T13:07:38.555844+00:00",
+  "fetched_at": "2026-12-26T13:06:22.989772+00:00",
   "records": [
     {
       "id": "easychair-leap-hri-2027-2027",
@@ -13030,39 +13030,6 @@
       "note": "From EasyChair Smart CFP (2026-10-28 submission deadline)."
     },
     {
-      "id": "easychair-icidst-2026-2026",
-      "title": "ICIDST 2026",
-      "full_name": "3rd International Conference on Intelligent Digital Systems and Sustainable Technology",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/icidst26",
-      "place": "Istanbul, Turkey",
-      "date": {
-        "start": "2026-11-25",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-10-25T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "artificial-intelligence-and-applications",
-        "digital-transformation-and-applications",
-        "innovations-in-sustainable-technology",
-        "modeling-and-simulation-in-systems"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-10-25 submission deadline)."
-    },
-    {
       "id": "easychair-aix2027-2027",
       "title": "AIX2027",
       "full_name": "International Conference on Artificial Intelligence & Information Technology",
@@ -19097,39 +19064,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-11-28 submission deadline)."
-    },
-    {
-      "id": "easychair-iccfn-2026-2026",
-      "title": "ICCFN 2026",
-      "full_name": "The International Conference on Cybertechnology and Future Networks",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ICCFN2026",
-      "place": "Prague, Czechia",
-      "date": {
-        "start": "2026-11-25",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-11-05T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "6g-and-quantum-networks",
-        "ai/machine-learning-and-federated-learning",
-        "business-innovation-and-cybertechnology-entrepreneurship",
-        "cybersecurity/sensitive-data-and-cybertechnology-entrepreneurship"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-11-05 submission deadline)."
     },
     {
       "id": "easychair-iccece-2027-2027",
@@ -25550,36 +25484,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-09-11 submission deadline)."
-    },
-    {
-      "id": "easychair-cans-2026-2026",
-      "title": "CANS 2026",
-      "full_name": "25th International Conference on Cryptology and Network Security",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/cans2026",
-      "place": "Wollongong, Australia",
-      "date": {
-        "start": "2026-11-23",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-06-10T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "privacy-and-data-protection"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-06-10 submission deadline)."
     },
     {
       "id": "easychair-researchdiscovery-2026-2026",
