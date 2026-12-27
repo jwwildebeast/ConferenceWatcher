@@ -975,3 +975,4 @@
 {"timestamp": "2026-12-26T13:06:27.239342+00:00", "event": "removed", "conference_id": "easychair-iss-2027-2027", "conference": "ISS 2027 2027"}
 {"timestamp": "2026-12-26T13:06:27.239342+00:00", "event": "removed", "conference_id": "easychair-wistp-2027-2027", "conference": "WISTP 2027 2027"}
 {"timestamp": "2026-12-26T13:06:27.239342+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2026-12-27T13:06:15.424121+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}

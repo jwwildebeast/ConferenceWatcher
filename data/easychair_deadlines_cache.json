@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T13:06:22.989772+00:00",
+  "fetched_at": "2026-12-27T13:06:13.344643+00:00",
   "records": [
     {
       "id": "easychair-leap-hri-2027-2027",
@@ -9436,39 +9436,6 @@
       "note": "From EasyChair Smart CFP (2026-11-18 submission deadline)."
     },
     {
-      "id": "easychair-iccc-2026-2026",
-      "title": "ICCC 2026",
-      "full_name": "International Conference on Cyberlaw, Cybercrime & Cybersecurity",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ICCC-2026",
-      "place": "New Delhi, India",
-      "date": {
-        "start": "2026-11-25",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-11-05T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "corporate-governance-&-compliance",
-        "cybercrime-methodology-&-enforcement",
-        "legal-systems-&-regulatory-architectures",
-        "sovereignty-&-civilizational-stability"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-11-05 submission deadline)."
-    },
-    {
       "id": "easychair-ng-res-2027-2027",
       "title": "NG-RES 2027",
       "full_name": "International Workshop on Next Generation Real-Time Embedded Systems",
@@ -10958,39 +10925,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2027-01-31 submission deadline)."
-    },
-    {
-      "id": "easychair-icairsc-2026-2026",
-      "title": "ICAIRSC-2026",
-      "full_name": "International Conference on Artificial Intelligence, Robotics, and Smart Computing",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ICAIRSC-2026",
-      "place": "Tiruchirappalli, India",
-      "date": {
-        "start": "2026-11-27",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-11-25T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "artificial-intelligence-and-machine-learning",
-        "computer-vision-and-deep-learning",
-        "robotics-and-automation",
-        "smart-computing-and-iot"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-11-25 submission deadline)."
     },
     {
       "id": "easychair-atlas-2026-2026",
@@ -13772,36 +13706,6 @@
       "note": "From EasyChair Smart CFP (2027-03-14 submission deadline)."
     },
     {
-      "id": "easychair-epect-2026-2026",
-      "title": "EPECT_2026",
-      "full_name": "III Workshop on Energy Poverty and the Clean Energy Transition Emerging Vulnerabilities, Dynamic Evidence and Transformative Solutions",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/EPECT_2026",
-      "place": "Madrid, Spain",
-      "date": {
-        "start": "2026-11-26",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-10-10T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "computer-science"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-10-10 submission deadline)."
-    },
-    {
       "id": "easychair-icaimt2027-2027",
       "title": "ICAIMT2027",
       "full_name": "International Conference on Artificial Intelligence Management and Trends",
@@ -15842,36 +15746,6 @@
       "note": "From EasyChair Smart CFP (2027-04-05 submission deadline)."
     },
     {
-      "id": "easychair-pacc2026-2026",
-      "title": "PACC2026",
-      "full_name": "1st Pan-African Computing Conference",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/PACC2026",
-      "place": "Muldersdrift, South Africa",
-      "date": {
-        "start": "2026-11-26",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-10-04T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "computer-science"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-10-04 submission deadline)."
-    },
-    {
       "id": "easychair-crci-2026-2026",
       "title": "CRCI 2026",
       "full_name": "Cyber Research Conference Ireland",
@@ -16902,39 +16776,6 @@
       "note": "From EasyChair Smart CFP (2026-08-24 submission deadline)."
     },
     {
-      "id": "easychair-icite-2026-2026",
-      "title": "ICITE 2026",
-      "full_name": "2026 International Conference on Information Technology Education",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ICITE-2026",
-      "place": "Bangkok, Thailand",
-      "date": {
-        "start": "2026-11-26",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-09-30T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "computer-science",
-        "information-systems",
-        "information-technology",
-        "multimedia-arts"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-09-30 submission deadline)."
-    },
-    {
       "id": "easychair-sls-optirob-2027-2027",
       "title": "SLS&OPTIROB 2027",
       "full_name": "Space Launching Systems (SLS) & Artificial Inteligence applied in the fields of Aerospace, Robotics, Manufacturing Systems, Mechanical Engineering, Power Energy, Technology of Materials and Neurorehabilitation (OPTIROB)",
@@ -17392,37 +17233,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-09-07 submission deadline)."
-    },
-    {
-      "id": "easychair-eudat-conference26-2026",
-      "title": "EUDAT Conference26",
-      "full_name": "EUDAT Conference 2026",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/eudat-conference-2026",
-      "place": "Prague, Czechia",
-      "date": {
-        "start": "2026-11-25",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-09-06T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "ai-enhanced-data-management",
-        "rdm-solutions"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-09-06 submission deadline)."
     },
     {
       "id": "easychair-sme-namrc-55-2027",
@@ -19001,39 +18811,6 @@
       "note": "From EasyChair Smart CFP (2026-09-30 submission deadline)."
     },
     {
-      "id": "easychair-26thasdc-2026",
-      "title": "26thASDC",
-      "full_name": "The 26th international conference of the college of dentistry",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/26thASDC",
-      "place": "Baghdad, Iraq",
-      "date": {
-        "start": "2026-11-26",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-10-15T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "oral-surgery",
-        "orthodontic-conservative-periodontic-diagnosis",
-        "pedodontic-and-prevention",
-        "prosthodontic"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-10-15 submission deadline)."
-    },
-    {
       "id": "easychair-aigc-2026-2026",
       "title": "AIGC 2026",
       "full_name": "The 4th International Conference on AI-Generated Content",
@@ -20522,72 +20299,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-12-20 submission deadline)."
-    },
-    {
-      "id": "easychair-itnac-2026-2026",
-      "title": "ITNAC 2026",
-      "full_name": "IEEE 2026 36th International Telecommunication Networks and Applications Conference",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/itnac2026",
-      "place": "Melbourne, Australia",
-      "date": {
-        "start": "2026-11-25",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-08-01T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "internet-technologies",
-        "networking",
-        "security",
-        "telecommunication"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-08-01 submission deadline)."
-    },
-    {
-      "id": "easychair-imitec-2026-2026",
-      "title": "IMITEC 2026",
-      "full_name": "6th International Multidisciplinary Information Technology and Engineering Conference",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/imitec2026",
-      "place": "Misty Hills Country Hotel, Muldersdrift, South Africa",
-      "date": {
-        "start": "2026-11-26",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-09-10T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "artificial-intelligence",
-        "data-science",
-        "ict4d",
-        "renewable-energy-technologies"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-09-10 submission deadline)."
     },
     {
       "id": "easychair-mons21-2026",
@@ -22564,36 +22275,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-07-15 submission deadline)."
-    },
-    {
-      "id": "easychair-crisis26-2026",
-      "title": "CRiSIS26",
-      "full_name": "21th International Conference on Risks and Security of Internet and Systems",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/crisis26",
-      "place": "Rabat, Morocco",
-      "date": {
-        "start": "2026-11-25",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-08-20T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "cybersecurity"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-08-20 submission deadline)."
     },
     {
       "id": "easychair-oto-2026-2026",
@@ -24775,39 +24456,6 @@
       "note": "From EasyChair Smart CFP (2026-06-12 submission deadline)."
     },
     {
-      "id": "easychair-2nd-plw-2026",
-      "title": "2nd PLW",
-      "full_name": "2nd Philawson Workshop: Contemporary Views on Social Ontology and Philosophy of Law",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/2ndplw",
-      "place": "Madrid, Spain",
-      "date": {
-        "start": null,
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-04-30T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "legal-theory",
-        "philosophy-of-law",
-        "social-ontology",
-        "vulnerability"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-04-30 submission deadline)."
-    },
-    {
       "id": "easychair-afmc2026-2026",
       "title": "AFMC2026",
       "full_name": "25th Australasian Fluid Mechanics Conference",
@@ -26103,39 +25751,6 @@
       "rankings": {},
       "hindex": null,
       "note": "From EasyChair Smart CFP (2026-06-15 submission deadline)."
-    },
-    {
-      "id": "easychair-icait-2026-2026",
-      "title": "ICAIT 2026",
-      "full_name": "2026 18th International Conference on Advanced Infocomm Technology",
-      "year": 2026,
-      "link": "https://easychair.org/cfp/ICAIT2026",
-      "place": "Auckland, New Zealand",
-      "date": {
-        "start": "2026-11-23",
-        "end": null
-      },
-      "deadlines": [
-        {
-          "type": "paper",
-          "label": "submission deadline (EasyChair)",
-          "when": "2026-09-30T23:59:59+00:00",
-          "timezone_source": "UTC"
-        }
-      ],
-      "tags": [
-        "cloud-computing",
-        "communication",
-        "computer-science",
-        "spectral-analysis"
-      ],
-      "sources": [
-        "easychair-smart-cfp"
-      ],
-      "basis": "computed",
-      "rankings": {},
-      "hindex": null,
-      "note": "From EasyChair Smart CFP (2026-09-30 submission deadline)."
     },
     {
       "id": "easychair-raai2026-2026",
