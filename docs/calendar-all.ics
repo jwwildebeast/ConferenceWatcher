@@ -130,98 +130,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
 LOCATION:Dublin\, Ireland
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Engineering Advances 2026 2026 — submission deadline (EasyChair)
-DTSTART:20261225T235959Z
-DTEND:20261225T235959Z
-DTSTAMP:20261225T235959Z
-UID:easychair-engineering-advances-2026-2026-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/engineeringadvances
- 2026\nReputation score: 21/100
-LOCATION:Loni\, Ahilyanagar\, India
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:EMC2 2027 — submission deadline (EasyChair)
-DTSTART:20261225T235959Z
-DTEND:20261225T235959Z
-DTSTAMP:20261225T235959Z
-UID:easychair-emc2-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/emc2-12\nReputation
-  score: 21/100\nTopics: computer science
-LOCATION:Montréal\, Canada
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICSMMAI-2027 2027 — submission deadline (EasyChair)
-DTSTART:20261225T235959Z
-DTEND:20261225T235959Z
-DTSTAMP:20261225T235959Z
-UID:easychair-icsmmai-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICSMMAI-2027\nReput
- ation score: 21/100
-LOCATION:Bangkok\, Thailand
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICCAR 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261225T235959Z
-DTEND:20261225T235959Z
-DTSTAMP:20261225T235959Z
-UID:easychair-iccar-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICCAR2027\nReputati
- on score: 21/100\nTopics: computer science\, neural networks
-LOCATION:Nanchang\, China
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AIRC 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261225T235959Z
-DTEND:20261225T235959Z
-DTSTAMP:20261225T235959Z
-UID:easychair-airc-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/AIRC2027\nReputatio
- n score: 21/100
-LOCATION:Tempe\, Arizona\, United States
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICMLC 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261225T235959Z
-DTEND:20261225T235959Z
-DTSTAMP:20261225T235959Z
-UID:easychair-icmlc-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICMLC2027\nReputati
- on score: 21/100\nTopics: computer science\, machine learning\, neural net
- works\, transformer models\, multi-modal models
-LOCATION:Hong Kong\, China
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CSTE2027 2027 — submission deadline (EasyChair)
-DTSTART:20261225T235959Z
-DTEND:20261225T235959Z
-DTSTAMP:20261225T235959Z
-UID:easychair-cste2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/CSTE2027\nReputatio
- n score: 21/100
-LOCATION:Wuhan\, China
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICMRE 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261225T235959Z
-DTEND:20261225T235959Z
-DTSTAMP:20261225T235959Z
-UID:easychair-icmre-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICMRE2027\nReputati
- on score: 21/100\nTopics: computer science
-LOCATION:Grimstad\, Norway
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICSIM 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261225T235959Z
-DTEND:20261225T235959Z
-DTSTAMP:20261225T235959Z
-UID:easychair-icsim-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICSIM2027\nReputati
- on score: 21/100\nTopics: computer science\, software development and arch
- itecture
-LOCATION:Tokyo\, Japan
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:MESH - 2027 2027 — submission deadline (EasyChair)
 DTSTART:20261228T235959Z
 DTEND:20261228T235959Z
@@ -4363,6 +4271,16 @@ UID:easychair-eamcon-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/eamcon_2027\nReputa
  tion score: 21/100
 LOCATION:Thailand\, Thailand
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WARMS-2027 2027 — submission deadline (EasyChair)
+DTSTART:20270531T235959Z
+DTEND:20270531T235959Z
+DTSTAMP:20270531T235959Z
+UID:easychair-warms-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/warms2027\nReputati
+ on score: 21/100
+LOCATION:Al Ain\, UAE
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ICEHTMC2027 2027 — submission deadline (EasyChair)

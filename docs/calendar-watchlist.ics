@@ -130,58 +130,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
 LOCATION:Dublin\, Ireland
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EMC2 2027 — submission deadline (EasyChair)
-DTSTART:20261225T235959Z
-DTEND:20261225T235959Z
-DTSTAMP:20261225T235959Z
-UID:easychair-emc2-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/emc2-12\nReputation
-  score: 21/100\nTopics: computer science
-LOCATION:Montréal\, Canada
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICCAR 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261225T235959Z
-DTEND:20261225T235959Z
-DTSTAMP:20261225T235959Z
-UID:easychair-iccar-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICCAR2027\nReputati
- on score: 21/100\nTopics: computer science\, neural networks
-LOCATION:Nanchang\, China
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICMLC 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261225T235959Z
-DTEND:20261225T235959Z
-DTSTAMP:20261225T235959Z
-UID:easychair-icmlc-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICMLC2027\nReputati
- on score: 21/100\nTopics: computer science\, machine learning\, neural net
- works\, transformer models\, multi-modal models
-LOCATION:Hong Kong\, China
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICMRE 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261225T235959Z
-DTEND:20261225T235959Z
-DTSTAMP:20261225T235959Z
-UID:easychair-icmre-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICMRE2027\nReputati
- on score: 21/100\nTopics: computer science
-LOCATION:Grimstad\, Norway
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICSIM 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261225T235959Z
-DTEND:20261225T235959Z
-DTSTAMP:20261225T235959Z
-UID:easychair-icsim-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICSIM2027\nReputati
- on score: 21/100\nTopics: computer science\, software development and arch
- itecture
-LOCATION:Tokyo\, Japan
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:rePiT2027 2027 — submission deadline (EasyChair)
 DTSTART:20261229T235959Z
 DTEND:20261229T235959Z

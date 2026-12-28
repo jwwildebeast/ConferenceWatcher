@@ -976,3 +976,14 @@
 {"timestamp": "2026-12-26T13:06:27.239342+00:00", "event": "removed", "conference_id": "easychair-wistp-2027-2027", "conference": "WISTP 2027 2027"}
 {"timestamp": "2026-12-26T13:06:27.239342+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
 {"timestamp": "2026-12-27T13:06:15.424121+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "added", "conference_id": "easychair-warms-2027-2027", "conference": "WARMS-2027 2027"}
+{"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "removed", "conference_id": "easychair-engineering-advances-2026-2026", "conference": "Engineering Advances 2026 2026"}
+{"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "removed", "conference_id": "easychair-emc2-2027", "conference": "EMC2 2027"}
+{"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "removed", "conference_id": "easychair-icsmmai-2027-2027", "conference": "ICSMMAI-2027 2027"}
+{"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "removed", "conference_id": "easychair-iccar-2027-2027", "conference": "ICCAR 2027 2027"}
+{"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "removed", "conference_id": "easychair-airc-2027-2027", "conference": "AIRC 2027 2027"}
+{"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "removed", "conference_id": "easychair-icmlc-2027-2027", "conference": "ICMLC 2027 2027"}
+{"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "removed", "conference_id": "easychair-cste2027-2027", "conference": "CSTE2027 2027"}
+{"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "removed", "conference_id": "easychair-icmre-2027-2027", "conference": "ICMRE 2027 2027"}
+{"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "removed", "conference_id": "easychair-icsim-2027-2027", "conference": "ICSIM 2027 2027"}
+{"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
