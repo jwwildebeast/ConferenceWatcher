@@ -987,3 +987,4 @@
 {"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "removed", "conference_id": "easychair-icmre-2027-2027", "conference": "ICMRE 2027 2027"}
 {"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "removed", "conference_id": "easychair-icsim-2027-2027", "conference": "ICSIM 2027 2027"}
 {"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2026-12-29T13:08:16.585144+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}

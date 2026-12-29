@@ -1,5 +1,13 @@
 [
   {
+    "timestamp": "2026-12-29T13:08:16.585144+00:00",
+    "event": "seed_page_changed",
+    "conference_id": "ieee-case",
+    "conference": "IEEE CASE",
+    "url": "https://2026.ieeecase.org/",
+    "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"
+  },
+  {
     "timestamp": "2026-12-28T13:08:47.464092+00:00",
     "event": "seed_page_changed",
     "conference_id": "ieee-case",
@@ -1312,14 +1320,5 @@
     "event": "removed",
     "conference_id": "easychair-ica-india-2027-2027",
     "conference": "ICA India 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-13T13:08:17.872517+00:00",
-    "event": "deadline_changed",
-    "conference_id": "easychair-engineering-advances-2026-2026",
-    "conference": "Engineering Advances 2026 2026",
-    "deadline_type": "paper",
-    "old": "2026-12-12T23:59:59+00:00",
-    "new": "2026-12-20T23:59:59+00:00"
   }
 ]
