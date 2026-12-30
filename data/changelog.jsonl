@@ -988,3 +988,27 @@
 {"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "removed", "conference_id": "easychair-icsim-2027-2027", "conference": "ICSIM 2027 2027"}
 {"timestamp": "2026-12-28T13:08:47.464092+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
 {"timestamp": "2026-12-29T13:08:16.585144+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-cimei-27-2027", "conference": "CIMEI '27 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-icmlc-2027-2027", "conference": "ICMLC 2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-iccar-2027-2027", "conference": "ICCAR 2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-icmre-2027-2027", "conference": "ICMRE 2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-nexgrid2k27-2027", "conference": "NEXGRID2K27 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-airc-2027-2027", "conference": "AIRC 2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-icarsc-2027-2027", "conference": "ICARSC 2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-cste2027-2027", "conference": "CSTE2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-tdi-2027-2027", "conference": "TDI 2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-eesp-2027-2027", "conference": "EESP 2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-recomb-arch-2027-2027", "conference": "RECOMB-Arch 2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-ieee-dsc-2027-2027", "conference": "IEEE DSC 2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-smt2027-2027", "conference": "SMT2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-icmhi-2027-2027", "conference": "ICMHI 2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-entrenova-2027-2027", "conference": "ENTRENOVA 2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-heart2027-2027", "conference": "HEART2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-ccf-icss-2027-2027", "conference": "CCF ICSS 2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-scisec-2027-2027", "conference": "SciSec 2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-inred2027-2027", "conference": "INRED2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-mobile4medicine-27-2027", "conference": "mobile4medicine-27 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-xxicica2027-2027", "conference": "XXICICA2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "added", "conference_id": "easychair-matters-2027-2027", "conference": "MATTERS 2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "removed", "conference_id": "easychair-smt-2027-2027", "conference": "SMT 2027 2027"}
+{"timestamp": "2026-12-30T13:07:34.083465+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
