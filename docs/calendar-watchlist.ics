@@ -140,17 +140,6 @@ DESCRIPTION:Conference site: https://easychair.org/cfp/rePiT2027\nReputati
 LOCATION:つくば市\, Japan
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ICDIP 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261230T235959Z
-DTEND:20261230T235959Z
-DTSTAMP:20261230T235959Z
-UID:easychair-icdip-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICDIP2027\nReputati
- on score: 21/100\nTopics: computer science\, neural networks\, multi-modal
-  models
-LOCATION:Beijing\, China
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:MLCC 2027 2027 — submission deadline (EasyChair)
 DTSTART:20261230T235959Z
 DTEND:20261230T235959Z
@@ -1130,6 +1119,17 @@ UID:easychair-iccc-2027-2027-paper@conferencewatcher
 DESCRIPTION:Conference site: https://easychair.org/cfp/ICCC_2027\nReputati
  on score: 21/100\nTopics: computer science\, neural networks
 LOCATION:Kraków\, Poland
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ICDIP 2027 2027 — submission deadline (EasyChair)
+DTSTART:20270215T235959Z
+DTEND:20270215T235959Z
+DTSTAMP:20270215T235959Z
+UID:easychair-icdip-2027-2027-paper@conferencewatcher
+DESCRIPTION:Conference site: https://easychair.org/cfp/ICDIP2027\nReputati
+ on score: 21/100\nTopics: computer science\, neural networks\, multi-modal
+  models
+LOCATION:Beijing\, China
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CHASE 2027 — submission deadline (ACM calendar)

@@ -1043,51 +1043,6 @@
     ]
   },
   {
-    "id": "easychair-mesh-2027-2027",
-    "title": "MESH - 2027",
-    "full_name": "3rd International Conference on Management, Engineering, Sciences, and Humanities 2027",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/mesh2027",
-    "place": "Hanoi, Viet Nam",
-    "date": {
-      "start": "2027-01-27",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-28T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "engineering-and-technologies",
-      "humanities-and-education",
-      "management-and-business-administration",
-      "sciences-and-general-studies"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-28 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
     "id": "easychair-repit2027-2027",
     "title": "rePiT2027",
     "full_name": "第13回 実践的IT教育シンポジウム rePiT 2027 in つくば",
@@ -1222,141 +1177,6 @@
     "topics": []
   },
   {
-    "id": "easychair-aaiee-2027-2027",
-    "title": "AAIEE 2027",
-    "full_name": "2027 IEEE 3rd International Symposium on the Application of Artificial Intelligence in Electrical Engineering",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/AAIEE2027",
-    "place": "Guangzhou, China",
-    "date": {
-      "start": "2027-04-23",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-30T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "artificial-intelligence",
-      "intelligent-grid-operation",
-      "optimize-insulation-design",
-      "uav-intelligent-inspection"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-30 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-aeees2027-2027",
-    "title": "AEEES2027",
-    "full_name": "2027 9th Asia Energy and Electrical Engineering Symposium",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/AEEES2027",
-    "place": "Chengdu, China",
-    "date": {
-      "start": "2027-03-19",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-30T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "distribution",
-      "electrical-machines",
-      "energy-systems",
-      "power-generation"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-30 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-ceepe2027-2027",
-    "title": "CEEPE2027",
-    "full_name": "2027 10th International Conference on Energy, Electrical and Power Engineering",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/CEEPE2027",
-    "place": "Tianjin, China",
-    "date": {
-      "start": "2027-04-16",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-30T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "ai-technologies",
-      "high-voltage",
-      "insulation-technology",
-      "power-electronics"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-30 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
     "id": "easychair-sps-srss-2027-2027",
     "title": "SPS-SRSS 2027",
     "full_name": "International Conference on Supporting the Private Sector: A Shared Responsibility for a Stable Society",
@@ -1400,100 +1220,6 @@
       }
     },
     "topics": []
-  },
-  {
-    "id": "easychair-iciea-2027-2027",
-    "title": "ICIEA 2027",
-    "full_name": "2027 14th International Conference on Industrial Engineering and Applications",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/ICIEA2027",
-    "place": "Bangkok, Thailand",
-    "date": {
-      "start": "2027-04-18",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-30T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "electronic-devices",
-      "industrial-automation",
-      "information-industry",
-      "manufacturing-systems"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-30 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-icdip-2027-2027",
-    "title": "ICDIP 2027",
-    "full_name": "The 19th International Conference on Digital Image Processing",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/ICDIP2027",
-    "place": "Beijing, China",
-    "date": {
-      "start": "2027-04-16",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-30T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "computer-vision",
-      "graphics",
-      "image-analysis",
-      "signal-processing"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-30 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": [
-      "computer science",
-      "neural networks",
-      "multi-modal models"
-    ]
   },
   {
     "id": "easychair-mlcc-2027-2027",
@@ -1841,50 +1567,6 @@
       "intercultural-communication",
       "online-communication",
       "virtual-exchange"
-    ],
-    "sources": [
-      "easychair-smart-cfp"
-    ],
-    "basis": "computed",
-    "rankings": {},
-    "hindex": null,
-    "note": "From EasyChair Smart CFP (2026-12-31 submission deadline).",
-    "reputation": {
-      "score": 21,
-      "basis": "computed",
-      "signals": {
-        "core_rank": null,
-        "ccf_rank": null,
-        "rank_base_score": 30,
-        "hindex": 0,
-        "hindex_normalized": 0.0
-      }
-    },
-    "topics": []
-  },
-  {
-    "id": "easychair-icap2027-2027",
-    "title": "ICAP2027",
-    "full_name": "17th International Conference on Archaeological Prospection",
-    "year": 2027,
-    "link": "https://easychair.org/cfp/icap2027",
-    "place": "Brno, Czechia",
-    "date": {
-      "start": "2027-09-06",
-      "end": null
-    },
-    "deadlines": [
-      {
-        "type": "paper",
-        "label": "submission deadline (EasyChair)",
-        "when": "2026-12-31T23:59:59+00:00",
-        "timezone_source": "UTC"
-      }
-    ],
-    "tags": [
-      "archaeogeophysics",
-      "archaeological-prospection",
-      "archaeology"
     ],
     "sources": [
       "easychair-smart-cfp"
@@ -6336,6 +6018,50 @@
     ]
   },
   {
+    "id": "easychair-icap2027-2027",
+    "title": "ICAP2027",
+    "full_name": "17th International Conference on Archaeological Prospection",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/icap2027",
+    "place": "Brno, Czechia",
+    "date": {
+      "start": "2027-09-06",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-01-20T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "archaeogeophysics",
+      "archaeological-prospection",
+      "archaeology"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-01-20 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": []
+  },
+  {
     "id": "easychair-iccrt-2027-2027",
     "title": "ICCRT 2027",
     "full_name": "2027 5th International Conference on Control and Robot Technology",
@@ -7543,6 +7269,51 @@
     "topics": []
   },
   {
+    "id": "easychair-ceepe2027-2027",
+    "title": "CEEPE2027",
+    "full_name": "2027 10th International Conference on Energy, Electrical and Power Engineering",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/CEEPE2027",
+    "place": "Tianjin, China",
+    "date": {
+      "start": "2027-04-16",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-01-25T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "ai-technologies",
+      "high-voltage",
+      "insulation-technology",
+      "power-electronics"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-01-25 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": []
+  },
+  {
     "id": "easychair-icet-2027-2027",
     "title": "ICET 2027",
     "full_name": "2027 10th International Conference on Electronics Technology",
@@ -8132,6 +7903,51 @@
     "topics": []
   },
   {
+    "id": "easychair-aaiee-2027-2027",
+    "title": "AAIEE 2027",
+    "full_name": "2027 IEEE 3rd International Symposium on the Application of Artificial Intelligence in Electrical Engineering",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/AAIEE2027",
+    "place": "Guangzhou, China",
+    "date": {
+      "start": "2027-04-23",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-01-30T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "artificial-intelligence",
+      "intelligent-grid-operation",
+      "optimize-insulation-design",
+      "uav-intelligent-inspection"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-01-30 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": []
+  },
+  {
     "id": "easychair-wcse-2027-2027",
     "title": "WCSE 2027",
     "full_name": "2027 the 17th International Workshop on Computer Science and Engineering",
@@ -8177,6 +7993,96 @@
     "topics": [
       "computer science"
     ]
+  },
+  {
+    "id": "easychair-aeees2027-2027",
+    "title": "AEEES2027",
+    "full_name": "2027 9th Asia Energy and Electrical Engineering Symposium",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/AEEES2027",
+    "place": "Chengdu, China",
+    "date": {
+      "start": "2027-03-19",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-01-30T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "distribution",
+      "electrical-machines",
+      "energy-systems",
+      "power-generation"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-01-30 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": []
+  },
+  {
+    "id": "easychair-iciea-2027-2027",
+    "title": "ICIEA 2027",
+    "full_name": "2027 14th International Conference on Industrial Engineering and Applications",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/ICIEA2027",
+    "place": "Bangkok, Thailand",
+    "date": {
+      "start": "2027-04-18",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-01-30T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "electronic-devices",
+      "industrial-automation",
+      "information-industry",
+      "manufacturing-systems"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-01-30 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": []
   },
   {
     "id": "easychair-iceit-2027-2027",
@@ -12292,6 +12198,55 @@
       }
     },
     "topics": []
+  },
+  {
+    "id": "easychair-icdip-2027-2027",
+    "title": "ICDIP 2027",
+    "full_name": "The 19th International Conference on Digital Image Processing",
+    "year": 2027,
+    "link": "https://easychair.org/cfp/ICDIP2027",
+    "place": "Beijing, China",
+    "date": {
+      "start": "2027-04-16",
+      "end": null
+    },
+    "deadlines": [
+      {
+        "type": "paper",
+        "label": "submission deadline (EasyChair)",
+        "when": "2027-02-15T23:59:59+00:00",
+        "timezone_source": "UTC"
+      }
+    ],
+    "tags": [
+      "computer-vision",
+      "graphics",
+      "image-analysis",
+      "signal-processing"
+    ],
+    "sources": [
+      "easychair-smart-cfp"
+    ],
+    "basis": "computed",
+    "rankings": {},
+    "hindex": null,
+    "note": "From EasyChair Smart CFP (2027-02-15 submission deadline).",
+    "reputation": {
+      "score": 21,
+      "basis": "computed",
+      "signals": {
+        "core_rank": null,
+        "ccf_rank": null,
+        "rank_base_score": 30,
+        "hindex": 0,
+        "hindex_normalized": 0.0
+      }
+    },
+    "topics": [
+      "computer science",
+      "neural networks",
+      "multi-modal models"
+    ]
   },
   {
     "id": "easychair-sip-2027-2027",
