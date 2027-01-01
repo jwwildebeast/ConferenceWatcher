@@ -1020,3 +1020,15 @@
 {"timestamp": "2026-12-31T13:07:54.349234+00:00", "event": "deadline_changed", "conference_id": "easychair-icdip-2027-2027", "conference": "ICDIP 2027 2027", "deadline_type": "paper", "old": "2026-12-30T23:59:59+00:00", "new": "2027-02-15T23:59:59+00:00"}
 {"timestamp": "2026-12-31T13:07:54.349234+00:00", "event": "removed", "conference_id": "easychair-mesh-2027-2027", "conference": "MESH - 2027 2027"}
 {"timestamp": "2026-12-31T13:07:54.349234+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2027-01-01T13:07:25.007893+00:00", "event": "deadline_changed", "conference_id": "easychair-aamas-dc-27-2027", "conference": "AAMAS-DC'27 2027", "deadline_type": "paper", "old": "2027-01-08T23:59:59+00:00", "new": "2026-12-31T23:59:59+00:00"}
+{"timestamp": "2027-01-01T13:07:25.007893+00:00", "event": "added", "conference_id": "easychair-icgee-2027-2027", "conference": "ICGEE 2027 2027"}
+{"timestamp": "2027-01-01T13:07:25.007893+00:00", "event": "added", "conference_id": "easychair-aemst-2027-2027", "conference": "AEMST 2027 2027"}
+{"timestamp": "2027-01-01T13:07:25.007893+00:00", "event": "added", "conference_id": "easychair-ciac-2027-2027", "conference": "CIAC 2027 2027"}
+{"timestamp": "2027-01-01T13:07:25.007893+00:00", "event": "added", "conference_id": "easychair-ieee-sse-2027-2027", "conference": "IEEE SSE 2027 2027"}
+{"timestamp": "2027-01-01T13:07:25.007893+00:00", "event": "added", "conference_id": "easychair-stids-2027-2027", "conference": "STIDS 2027 2027"}
+{"timestamp": "2027-01-01T13:07:25.007893+00:00", "event": "added", "conference_id": "easychair-ijcime2027-2027", "conference": "IJCIME2027 2027"}
+{"timestamp": "2027-01-01T13:07:25.007893+00:00", "event": "added", "conference_id": "easychair-acm-goodit-27-2027", "conference": "ACM GoodIT'27 2027"}
+{"timestamp": "2027-01-01T13:07:25.007893+00:00", "event": "deadline_changed", "conference_id": "easychair-xxicica2027-2027", "conference": "XXICICA2027 2027", "deadline_type": "paper", "old": "2027-07-12T23:59:59+00:00", "new": "2027-06-12T23:59:59+00:00"}
+{"timestamp": "2027-01-01T13:07:25.007893+00:00", "event": "removed", "conference_id": "easychair-repit2027-2027", "conference": "rePiT2027 2027"}
+{"timestamp": "2027-01-01T13:07:25.007893+00:00", "event": "seed_page_changed", "conference_id": "iise-annual", "conference": "IISE Annual Conference & Expo", "url": "https://www.iise.org/annual/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2027-01-01T13:07:25.007893+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
