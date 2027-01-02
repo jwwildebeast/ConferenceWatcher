@@ -1032,3 +1032,9 @@
 {"timestamp": "2027-01-01T13:07:25.007893+00:00", "event": "removed", "conference_id": "easychair-repit2027-2027", "conference": "rePiT2027 2027"}
 {"timestamp": "2027-01-01T13:07:25.007893+00:00", "event": "seed_page_changed", "conference_id": "iise-annual", "conference": "IISE Annual Conference & Expo", "url": "https://www.iise.org/annual/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
 {"timestamp": "2027-01-01T13:07:25.007893+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}
+{"timestamp": "2027-01-02T13:06:11.324702+00:00", "event": "removed", "conference_id": "easychair-icecrf-2027-2027", "conference": "ICECRF-2027 2027"}
+{"timestamp": "2027-01-02T13:06:11.324702+00:00", "event": "removed", "conference_id": "easychair-icdtm-27-2027", "conference": "ICDTM'27 2027"}
+{"timestamp": "2027-01-02T13:06:11.324702+00:00", "event": "removed", "conference_id": "easychair-sps-srss-2027-2027", "conference": "SPS-SRSS 2027 2027"}
+{"timestamp": "2027-01-02T13:06:11.324702+00:00", "event": "removed", "conference_id": "easychair-mlcc-2027-2027", "conference": "MLCC 2027 2027"}
+{"timestamp": "2027-01-02T13:06:11.324702+00:00", "event": "removed", "conference_id": "easychair-icccs2027-2027", "conference": "ICCCS2027 2027"}
+{"timestamp": "2027-01-02T13:06:11.324702+00:00", "event": "seed_page_changed", "conference_id": "ieee-case", "conference": "IEEE CASE", "url": "https://2026.ieeecase.org/", "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"}

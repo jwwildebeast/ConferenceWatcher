@@ -130,17 +130,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
 LOCATION:Dublin\, Ireland
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:MLCC 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261230T235959Z
-DTEND:20261230T235959Z
-DTSTAMP:20261230T235959Z
-UID:easychair-mlcc-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/MLCC2027\nReputatio
- n score: 21/100\nTopics: computer science\, machine learning\, big data\, 
- neural networks\, multi-modal models
-LOCATION:Chongqing\, China
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:automation 2027 2027 — submission deadline (EasyChair)
 DTSTART:20261231T235959Z
 DTEND:20261231T235959Z

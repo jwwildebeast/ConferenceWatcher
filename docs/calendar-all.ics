@@ -130,57 +130,6 @@ DESCRIPTION:Conference site: https://www2027.thewebconf.org/\nReputation s
 LOCATION:Dublin\, Ireland
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ICECRF-2027 2027 — submission deadline (EasyChair)
-DTSTART:20261230T235959Z
-DTEND:20261230T235959Z
-DTSTAMP:20261230T235959Z
-UID:easychair-icecrf-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/vu_icecrf2027\nRepu
- tation score: 21/100
-LOCATION:Gwalior\, India
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICDTM'27 2027 — submission deadline (EasyChair)
-DTSTART:20261230T235959Z
-DTEND:20261230T235959Z
-DTSTAMP:20261230T235959Z
-UID:easychair-icdtm-27-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICDTM_27\nReputatio
- n score: 21/100
-LOCATION:Settat\, Morocco
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SPS-SRSS 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261230T235959Z
-DTEND:20261230T235959Z
-DTSTAMP:20261230T235959Z
-UID:easychair-sps-srss-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/glj21\nReputation s
- core: 21/100
-LOCATION:Wasit\, Iraq
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MLCC 2027 2027 — submission deadline (EasyChair)
-DTSTART:20261230T235959Z
-DTEND:20261230T235959Z
-DTSTAMP:20261230T235959Z
-UID:easychair-mlcc-2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/MLCC2027\nReputatio
- n score: 21/100\nTopics: computer science\, machine learning\, big data\, 
- neural networks\, multi-modal models
-LOCATION:Chongqing\, China
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICCCS2027 2027 — submission deadline (EasyChair)
-DTSTART:20261230T235959Z
-DTEND:20261230T235959Z
-DTSTAMP:20261230T235959Z
-UID:easychair-icccs2027-2027-paper@conferencewatcher
-DESCRIPTION:Conference site: https://easychair.org/cfp/ICCCS2027\nReputati
- on score: 21/100
-LOCATION:Shenzhen\, China
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:FMF-AI 2027 2027 — submission deadline (EasyChair)
 DTSTART:20261231T235959Z
 DTEND:20261231T235959Z

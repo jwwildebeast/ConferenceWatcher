@@ -1,5 +1,43 @@
 [
   {
+    "timestamp": "2027-01-02T13:06:11.324702+00:00",
+    "event": "seed_page_changed",
+    "conference_id": "ieee-case",
+    "conference": "IEEE CASE",
+    "url": "https://2026.ieeecase.org/",
+    "note": "page text changed -- verify deadlines by hand in seed_conferences.yml"
+  },
+  {
+    "timestamp": "2027-01-02T13:06:11.324702+00:00",
+    "event": "removed",
+    "conference_id": "easychair-icccs2027-2027",
+    "conference": "ICCCS2027 2027"
+  },
+  {
+    "timestamp": "2027-01-02T13:06:11.324702+00:00",
+    "event": "removed",
+    "conference_id": "easychair-mlcc-2027-2027",
+    "conference": "MLCC 2027 2027"
+  },
+  {
+    "timestamp": "2027-01-02T13:06:11.324702+00:00",
+    "event": "removed",
+    "conference_id": "easychair-sps-srss-2027-2027",
+    "conference": "SPS-SRSS 2027 2027"
+  },
+  {
+    "timestamp": "2027-01-02T13:06:11.324702+00:00",
+    "event": "removed",
+    "conference_id": "easychair-icdtm-27-2027",
+    "conference": "ICDTM'27 2027"
+  },
+  {
+    "timestamp": "2027-01-02T13:06:11.324702+00:00",
+    "event": "removed",
+    "conference_id": "easychair-icecrf-2027-2027",
+    "conference": "ICECRF-2027 2027"
+  },
+  {
     "timestamp": "2027-01-01T13:07:25.007893+00:00",
     "event": "seed_page_changed",
     "conference_id": "ieee-case",
@@ -1308,41 +1346,5 @@
     "event": "removed",
     "conference_id": "easychair-atlas-2026-2026",
     "conference": "ATLAS 2026 2026"
-  },
-  {
-    "timestamp": "2026-12-14T13:11:03.570179+00:00",
-    "event": "removed",
-    "conference_id": "easychair-ixpug-workshop-at-hpc-asia-2027-2027",
-    "conference": "IXPUG Workshop at HPC Asia 2027 2027"
-  },
-  {
-    "timestamp": "2026-12-14T13:11:03.570179+00:00",
-    "event": "removed",
-    "conference_id": "easychair-ws-t-2027-2027",
-    "conference": "WS&T-2027 2027"
-  },
-  {
-    "timestamp": "2026-12-14T13:11:03.570179+00:00",
-    "event": "removed",
-    "conference_id": "neurips26",
-    "conference": "NeurIPS 2026"
-  },
-  {
-    "timestamp": "2026-12-14T13:11:03.570179+00:00",
-    "event": "added",
-    "conference_id": "easychair-hap-27-2027",
-    "conference": "HAP'27 2027"
-  },
-  {
-    "timestamp": "2026-12-14T13:11:03.570179+00:00",
-    "event": "added",
-    "conference_id": "easychair-icehtmc2027-2027",
-    "conference": "ICEHTMC2027 2027"
-  },
-  {
-    "timestamp": "2026-12-14T13:11:03.570179+00:00",
-    "event": "added",
-    "conference_id": "easychair-2027-rapdasa-ami-conference-2027",
-    "conference": "2027 RAPDASA-AMI Conference 2027"
   }
 ]
